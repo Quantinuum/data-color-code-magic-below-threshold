@@ -1,0 +1,582 @@
+{
+ "case": "strict_1915",
+ "p": 0.0008,
+ "fault_sites": 602,
+ "single_faults_tested": 3338,
+ "single_faults_causing_accepted_failure": [],
+ "noisy_shots": 64000000,
+ "failing_configurations": 39,
+ "faults_per_failing_configuration": {
+  "2": 36,
+  "3": 3
+ },
+ "minimal_failing_subset_sizes": {
+  "2": 36,
+  "3": 3
+ },
+ "distinct_minimal_failing_pairs": [
+  [
+   {
+    "site": 0,
+    "kind": "X_ERROR",
+    "qubits": [
+     "9"
+    ],
+    "choice": 0
+   },
+   {
+    "site": 283,
+    "kind": "DEPOLARIZE1",
+    "qubits": [
+     "9"
+    ],
+    "choice": 2
+   }
+  ],
+  [
+   {
+    "site": 0,
+    "kind": "X_ERROR",
+    "qubits": [
+     "9"
+    ],
+    "choice": 0
+   },
+   {
+    "site": 358,
+    "kind": "X_ERROR",
+    "qubits": [
+     "13"
+    ],
+    "choice": 0
+   }
+  ],
+  [
+   {
+    "site": 0,
+    "kind": "X_ERROR",
+    "qubits": [
+     "9"
+    ],
+    "choice": 0
+   },
+   {
+    "site": 451,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "9",
+     "10"
+    ],
+    "choice": 14
+   }
+  ],
+  [
+   {
+    "site": 21,
+    "kind": "X_ERROR",
+    "qubits": [
+     "0"
+    ],
+    "choice": 0
+   },
+   {
+    "site": 66,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "34",
+     "9"
+    ],
+    "choice": 2
+   }
+  ],
+  [
+   {
+    "site": 21,
+    "kind": "X_ERROR",
+    "qubits": [
+     "0"
+    ],
+    "choice": 0
+   },
+   {
+    "site": 69,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "30",
+     "9"
+    ],
+    "choice": 14
+   }
+  ],
+  [
+   {
+    "site": 32,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "35",
+     "9"
+    ],
+    "choice": 0
+   },
+   {
+    "site": 197,
+    "kind": "DEPOLARIZE1",
+    "qubits": [
+     "9"
+    ],
+    "choice": 0
+   }
+  ],
+  [
+   {
+    "site": 32,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "35",
+     "9"
+    ],
+    "choice": 3
+   },
+   {
+    "site": 451,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "9",
+     "10"
+    ],
+    "choice": 11
+   }
+  ],
+  [
+   {
+    "site": 32,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "35",
+     "9"
+    ],
+    "choice": 13
+   },
+   {
+    "site": 358,
+    "kind": "X_ERROR",
+    "qubits": [
+     "13"
+    ],
+    "choice": 0
+   }
+  ],
+  [
+   {
+    "site": 36,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "29",
+     "9"
+    ],
+    "choice": 0
+   },
+   {
+    "site": 451,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "9",
+     "10"
+    ],
+    "choice": 11
+   }
+  ],
+  [
+   {
+    "site": 60,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "19",
+     "9"
+    ],
+    "choice": 0
+   },
+   {
+    "site": 358,
+    "kind": "X_ERROR",
+    "qubits": [
+     "13"
+    ],
+    "choice": 0
+   }
+  ],
+  [
+   {
+    "site": 66,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "34",
+     "9"
+    ],
+    "choice": 1
+   },
+   {
+    "site": 358,
+    "kind": "X_ERROR",
+    "qubits": [
+     "13"
+    ],
+    "choice": 0
+   }
+  ],
+  [
+   {
+    "site": 66,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "34",
+     "9"
+    ],
+    "choice": 2
+   },
+   {
+    "site": 79,
+    "kind": "DEPOLARIZE1",
+    "qubits": [
+     "0"
+    ],
+    "choice": 2
+   }
+  ],
+  [
+   {
+    "site": 66,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "34",
+     "9"
+    ],
+    "choice": 2
+   },
+   {
+    "site": 86,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "0",
+     "4"
+    ],
+    "choice": 2
+   }
+  ],
+  [
+   {
+    "site": 66,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "34",
+     "9"
+    ],
+    "choice": 2
+   },
+   {
+    "site": 86,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "0",
+     "4"
+    ],
+    "choice": 5
+   }
+  ],
+  [
+   {
+    "site": 66,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "34",
+     "9"
+    ],
+    "choice": 2
+   },
+   {
+    "site": 86,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "0",
+     "4"
+    ],
+    "choice": 8
+   }
+  ],
+  [
+   {
+    "site": 66,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "34",
+     "9"
+    ],
+    "choice": 14
+   },
+   {
+    "site": 297,
+    "kind": "DEPOLARIZE1",
+    "qubits": [
+     "34"
+    ],
+    "choice": 0
+   }
+  ],
+  [
+   {
+    "site": 67,
+    "kind": "DEPOLARIZE1",
+    "qubits": [
+     "9"
+    ],
+    "choice": 2
+   },
+   {
+    "site": 86,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "0",
+     "4"
+    ],
+    "choice": 2
+   }
+  ],
+  [
+   {
+    "site": 67,
+    "kind": "DEPOLARIZE1",
+    "qubits": [
+     "9"
+    ],
+    "choice": 2
+   },
+   {
+    "site": 87,
+    "kind": "Z_ERROR",
+    "qubits": [
+     "4"
+    ],
+    "choice": 0
+   }
+  ],
+  [
+   {
+    "site": 67,
+    "kind": "DEPOLARIZE1",
+    "qubits": [
+     "9"
+    ],
+    "choice": 2
+   },
+   {
+    "site": 125,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "0",
+     "32"
+    ],
+    "choice": 11
+   }
+  ],
+  [
+   {
+    "site": 69,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "30",
+     "9"
+    ],
+    "choice": 2
+   },
+   {
+    "site": 446,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "30",
+     "14"
+    ],
+    "choice": 4
+   }
+  ],
+  [
+   {
+    "site": 69,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "30",
+     "9"
+    ],
+    "choice": 13
+   },
+   {
+    "site": 490,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "9",
+     "15"
+    ],
+    "choice": 11
+   }
+  ],
+  [
+   {
+    "site": 69,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "30",
+     "9"
+    ],
+    "choice": 14
+   },
+   {
+    "site": 121,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "0",
+     "20"
+    ],
+    "choice": 11
+   }
+  ],
+  [
+   {
+    "site": 69,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "30",
+     "9"
+    ],
+    "choice": 14
+   },
+   {
+    "site": 247,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "4",
+     "25"
+    ],
+    "choice": 11
+   }
+  ],
+  [
+   {
+    "site": 69,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "30",
+     "9"
+    ],
+    "choice": 14
+   },
+   {
+    "site": 332,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "0",
+     "4"
+    ],
+    "choice": 14
+   }
+  ],
+  [
+   {
+    "site": 92,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "34",
+     "26"
+    ],
+    "choice": 2
+   },
+   {
+    "site": 419,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "31",
+     "3"
+    ],
+    "choice": 8
+   }
+  ],
+  [
+   {
+    "site": 93,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "32",
+     "26"
+    ],
+    "choice": 14
+   },
+   {
+    "site": 419,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "31",
+     "3"
+    ],
+    "choice": 8
+   }
+  ],
+  [
+   {
+    "site": 443,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "34",
+     "18"
+    ],
+    "choice": 6
+   },
+   {
+    "site": 523,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "33",
+     "34"
+    ],
+    "choice": 5
+   }
+  ],
+  [
+   {
+    "site": 451,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "9",
+     "10"
+    ],
+    "choice": 6
+   },
+   {
+    "site": 501,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "27",
+     "13"
+    ],
+    "choice": 4
+   }
+  ],
+  [
+   {
+    "site": 459,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "34",
+     "17"
+    ],
+    "choice": 14
+   },
+   {
+    "site": 490,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "9",
+     "15"
+    ],
+    "choice": 6
+   }
+  ]
+ ]
+}

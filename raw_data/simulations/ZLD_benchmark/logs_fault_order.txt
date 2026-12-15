@@ -1,0 +1,27 @@
+nohup: ignoring input
+sites 361 | single faults tested 2457 | single faults that fail: 0
+failing configurations in 64000000 noisy shots: 68 | faults per config {2: 22, 3: 43, 4: 3} | minimal subset sizes {2: 23, 3: 42, 4: 3}
+  minimal failing pair: [('X_ERROR', ('12',)), ('DEPOLARIZE2', ('26', '1'))]
+  minimal failing pair: [('X_ERROR', ('12',)), ('DEPOLARIZE2', ('26', '4'))]
+  minimal failing pair: [('DEPOLARIZE2', ('4', '6')), ('DEPOLARIZE2', ('22', '14'))]
+  minimal failing pair: [('DEPOLARIZE2', ('14', '6')), ('DEPOLARIZE2', ('28', '16'))]
+  minimal failing pair: [('DEPOLARIZE2', ('14', '6')), ('DEPOLARIZE1', ('13',))]
+  minimal failing pair: [('DEPOLARIZE2', ('14', '6')), ('DEPOLARIZE2', ('22', '14'))]
+  minimal failing pair: [('DEPOLARIZE2', ('17', '12')), ('DEPOLARIZE2', ('26', '1'))]
+  minimal failing pair: [('DEPOLARIZE2', ('24', '3')), ('DEPOLARIZE2', ('14', '18'))]
+  minimal failing pair: [('DEPOLARIZE2', ('16', '18')), ('DEPOLARIZE2', ('34', '3'))]
+  minimal failing pair: [('DEPOLARIZE2', ('16', '18')), ('DEPOLARIZE2', ('34', '3'))]
+  minimal failing pair: [('DEPOLARIZE2', ('16', '18')), ('DEPOLARIZE2', ('3', '30'))]
+  minimal failing pair: [('DEPOLARIZE2', ('14', '18')), ('DEPOLARIZE2', ('0', '30'))]
+  minimal failing pair: [('DEPOLARIZE2', ('14', '18')), ('DEPOLARIZE2', ('3', '29'))]
+  minimal failing pair: [('DEPOLARIZE2', ('14', '18')), ('DEPOLARIZE2', ('3', '29'))]
+  minimal failing pair: [('DEPOLARIZE2', ('14', '18')), ('DEPOLARIZE2', ('34', '3'))]
+  minimal failing pair: [('DEPOLARIZE2', ('26', '4')), ('DEPOLARIZE2', ('12', '29'))]
+  minimal failing pair: [('DEPOLARIZE2', ('0', '30')), ('DEPOLARIZE2', ('17', '14'))]
+sites 575 | single faults tested 3101 | single faults that fail: 0
+failing configurations in 64000000 noisy shots: 12 | faults per config {2: 5, 3: 6, 4: 1} | minimal subset sizes {2: 5, 3: 6, 4: 1}
+  minimal failing pair: [('DEPOLARIZE2', ('30', '32')), ('DEPOLARIZE2', ('2', '36'))]
+  minimal failing pair: [('DEPOLARIZE2', ('24', '32')), ('X_ERROR', ('36',))]
+  minimal failing pair: [('DEPOLARIZE1', ('30',)), ('X_ERROR', ('36',))]
+  minimal failing pair: [('DEPOLARIZE2', ('30', '34')), ('X_ERROR', ('36',))]
+  minimal failing pair: [('DEPOLARIZE2', ('30', '34')), ('DEPOLARIZE2', ('2', '36'))]

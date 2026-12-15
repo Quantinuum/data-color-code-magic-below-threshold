@@ -1,0 +1,296 @@
+# run2.best.tsim from <workspace>/helios-emulator-2/New_states/run2.best.tsim
+# best:     p_acc = 0.82800 | LER = 7.911e-07 +- 6.9e-08 | shots = 200000000 | <workspace>/circuit-search-play/FTSwarmResearch/runs/run2/.worktrees/researcher-21/circuit.tsim
+# baseline: p_acc = 0.803 | LER = 7.7e-07 +- 5e-08 | shots = 400000000 | task/circuit.tsim
+# [[17,1,5]] logical T-state preparation.
+#
+# 1) The redundant {5,8,12,15} X-check copy on ancillas {20,38} is deleted (the pair {48,56} measures
+#    the identical support with the identical cat split).
+#
+# 2) The weight-8 X-check on ancillas {21,29} (support {0,1,2,5,6,8,9,10}) is deleted.  The circuit's
+#    10 X-checks span only rank 8 over GF(2), so two of them are linearly dependent.  A check's parity
+#    bit under a data error E is |supp n E| mod 2, which is linear in the support; so a check whose
+#    support is the XOR of other checks' supports returns a bit those checks already determine, for
+#    every data error.  It therefore contributes no data-error detection -- only the noise of its own
+#    10 CX and 2 resets, and the detection of its own internal faults.  Rank is still 8 afterwards
+#    ({34,58} still pins the S5 direction).
+#
+# 3) Each of the two weight-17 V_L = (X_L+Y_L)/sqrt(2) cat blocks is reduced from a 3-qubit cat to a
+#    2-qubit cat: members 19 and 62 are removed and their six data CX are redistributed over the two
+#    remaining members of their own copy.  Both copies keep the identical partition, so the two blocks
+#    still apply X*X = I to every data qubit.  This saves 2 ancillas, 4 cat CX, 2 resets and 2 accept
+#    constraints.  The redistribution was chosen jointly with the instruction order so that the
+#    schedule is nearly unchanged (depth 28).
+#
+# 3b) The two copies no longer use the same partition.  Validity only requires that each copy drive
+#    every data qubit exactly once, so which member of a copy drives which data qubit is a free
+#    34-bit knob.  It was optimised jointly with the instruction order: copy A splits
+#    {0,1,2,3,4,6,8,9,15} / {5,7,10,11,12,13,14,16} and copy B {1,2,4,5,6,8,9,15} /
+#    {0,3,7,10,11,12,13,14,16}.  Both copies are balanced 9/8, and the two readings no longer share
+#    the same hook supports.  pacc-cost 196 -> 188 at depth 28.
+#
+# 4) The instruction order is annealed to minimise idling, using only transpositions of two CX that
+#    share a data qubit in the same role and are either both check CX or both encoder CX.  This keeps
+#    every ancilla's internal target order frozen (no hook-error set changes) and never moves a check
+#    CX past an encoder CX on its data qubit (so what each check sees is unchanged).  Idling costs
+#    Z_ERROR(d*1.89e-4) per empty layer; charged idle = N*depth - sum_q(first_q) - sum_q(nops_q).
+#
+# 45 qubits, 159 CX, 35 T/T_DAG, 28 M, depth 28, fault-causing idle 259.
+H 15
+H 13
+H 33
+H 34
+H 10
+H 6
+H 46
+H 52
+H 3
+H 59
+CX 6 16
+H 9
+CX 52 51
+CX 15 5
+CX 3 2
+CX 6 5
+CX 46 43
+H 0
+H 1
+H 48
+CX 34 58
+H 14
+CX 13 4
+CX 1 15
+H 47
+CX 0 6
+CX 2 7
+H 17
+CX 0 2
+CX 0 16
+CX 4 8
+H 60
+CX 4 12
+CX 13 11
+CX 48 56
+CX 9 11
+CX 16 7
+T_DAG 7
+CX 10 5
+H 27
+CX 5 12
+T_DAG 12
+T_DAG 5
+CX 60 61
+CX 11 15
+T_DAG 15
+CX 17 18
+CX 14 3
+H 49
+T_DAG 3
+CX 3 6
+CX 15 8
+CX 14 1
+CX 10 13
+CX 17 3
+T_DAG 8
+CX 17 8
+H 36
+CX 1 6
+CX 1 4
+CX 2 6
+CX 4 6
+CX 36 50
+T_DAG 16
+T 6
+CX 59 26
+CX 2 6
+T_DAG 14
+CX 61 3
+CX 47 54
+CX 3 26
+T 3
+T_DAG 11
+CX 4 6
+CX 18 12
+T_DAG 2
+CX 34 3
+CX 60 5
+CX 27 31
+CX 33 3
+CX 0 6
+CX 60 8
+CX 18 7
+CX 61 12
+T_DAG 10
+CX 17 2
+CX 27 3
+T_DAG 13
+CX 3 41
+CX 61 11
+CX 61 10
+CX 3 43
+T_DAG 9
+CX 17 9
+H 22
+CX 60 2
+CX 1 6
+CX 47 3
+T 2
+CX 22 2
+H 35
+T_DAG 4
+T 8
+CX 61 7
+CX 2 59
+T_DAG 1
+CX 17 4
+CX 18 14
+CX 60 9
+T 9
+CX 58 2
+CX 36 8
+CX 8 42
+CX 18 5
+T_DAG 6
+CX 18 11
+T 12
+CX 18 10
+CX 49 57
+CX 61 16
+CX 18 16
+T_DAG 0
+CX 60 4
+CX 8 46
+CX 61 14
+T 11
+CX 17 6
+T 4
+T 5
+CX 4 26
+CX 17 1
+CX 5 59
+CX 9 43
+CX 11 26
+CX 60 6
+CX 17 0
+T 16
+CX 61 0
+T 10
+T 6
+T 14
+CX 60 15
+CX 17 15
+CX 22 6
+CX 48 8
+CX 18 13
+CX 56 5
+CX 60 1
+CX 58 12
+CX 2 40
+CX 31 6
+T 1
+CX 34 4
+CX 61 13
+CX 50 4
+T 0
+CX 17 18
+CX 5 51
+T 7
+CX 34 10
+CX 22 14
+CX 33 7
+T 15
+CX 35 4
+CX 4 42
+CX 15 59
+CX 4 46
+CX 50 15
+CX 22 16
+CX 60 61
+T 13
+CX 4 52
+CX 6 41
+CX 58 11
+CX 7 43
+CX 12 46
+CX 16 26
+CX 13 59
+CX 48 12
+CX 49 8
+CX 58 16
+CX 31 16
+CX 34 15
+CX 6 40
+CX 33 14
+H 60
+CX 34 58
+CX 57 9
+CX 36 1
+H 22
+CX 15 42
+CX 54 2
+M 60
+CX 27 0
+CX 27 31
+CX 56 15
+M 58
+CX 48 56
+CX 35 10
+M 31
+CX 57 15
+CX 35 1
+CX 49 11
+CX 1 42
+CX 36 50
+H 48
+CX 10 43
+CX 1 51
+CX 33 16
+CX 14 40
+CX 47 14
+CX 35 13
+CX 0 41
+H 35
+CX 16 41
+H 36
+CX 0 46
+CX 54 0
+H 17
+CX 59 26
+M 17
+M 18
+H 59
+M 56
+CX 12 52
+M 36
+CX 16 40
+CX 52 51
+CX 49 57
+CX 47 54
+M 40
+H 52
+CX 46 43
+H 33
+M 61
+H 34
+H 46
+M 46
+M 52
+H 47
+M 48
+H 49
+M 59
+M 26
+M 50
+H 27
+M 57
+M 34
+M 47
+M 27
+M 42
+M 43
+M 41
+M 33
+M 54
+M 51
+M 49
+M 35
+M 22

@@ -1,0 +1,27 @@
+{
+  "kind": "state",
+  "case": "cult_1915_balanced_rotating",
+  "code": "1915",
+  "circuit": "state/cult_1915_balanced_rotating.tsim",
+  "p": 0.0008,
+  "noise": {
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "init_error_on_all_qubits": true,
+  "seed": 20261304,
+  "shots": 20000000,
+  "accepted": 10516706,
+  "discard_rate": 0.4741647,
+  "logical_failures": 4,
+  "infidelity": 3.803472303970464e-07,
+  "infidelity_interval95": [
+    1.0363182850235647e-07,
+    9.738396829286815e-07
+  ],
+  "fallback_shots": 0,
+  "source": "Emulator_simulations/Results_cultivation/cult_1915_balanced_rotating_allinit_p8e-4_N20000000_seed20261304.json (evaluate_front_1715.py)"
+}

@@ -1,0 +1,30 @@
+{
+  "kind": "gate_1T_x1",
+  "case": "zld_1915_1r1_swap",
+  "code": "1915",
+  "resource": "state/zld_1915_1r1_swap.tsim",
+  "input": "native_plus",
+  "schedule": "aligned",
+  "p": 0.0008,
+  "noise": {
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1.0000000000000002e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "seed": 20262002,
+  "shots": 1000000,
+  "accepted": 741665,
+  "discard_rate": 0.258335,
+  "input_discard_rate": 0.08605499999999999,
+  "resource_discard_rate": 0.18859099999999995,
+  "scored_shots": 741800,
+  "logical_failures": 7,
+  "logical_error_rate": 9.436505796710703e-06,
+  "interval95": [
+    3.793972896522565e-06,
+    1.944271124691322e-05
+  ],
+  "seconds": 97.36474507395178
+}

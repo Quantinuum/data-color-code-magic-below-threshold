@@ -1,0 +1,27 @@
+{
+  "kind": "state",
+  "case": "zld_1915_1r1_swap",
+  "code": "1915",
+  "circuit": "state/zld_1915_1r1_swap.tsim",
+  "p": 0.0008,
+  "noise": {
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1.0000000000000002e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "init_error_on_all_qubits": true,
+  "seed": 20261711,
+  "shots": 20000000,
+  "accepted": 16224022,
+  "discard_rate": 0.1887989,
+  "logical_failures": 73,
+  "infidelity": 4.4995008019589714e-06,
+  "infidelity_interval95": [
+    3.5268919744835978e-06,
+    5.657443452740588e-06
+  ],
+  "fallback_shots": 0,
+  "seconds": 156.27212199103087
+}

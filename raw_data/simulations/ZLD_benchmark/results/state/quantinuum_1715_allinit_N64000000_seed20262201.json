@@ -1,0 +1,43 @@
+{
+  "kind": "state",
+  "case": "quantinuum_1715",
+  "code": "1715",
+  "circuit": "state/quantinuum_1715.tsim",
+  "p": 0.0008,
+  "noise_model": "standard",
+  "noise": {
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1.0000000000000002e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "init_error_on_all_qubits": true,
+  "seed": 20262201,
+  "shots": 64000000,
+  "accepted": 48538060,
+  "discard_rate": 0.24159281249999998,
+  "logical_failures": 418,
+  "infidelity": 8.611798658619649e-06,
+  "infidelity_interval95": [
+    7.805915341765504e-06,
+    9.47829097968332e-06
+  ],
+  "raw_accepted": 48538420,
+  "raw_failures": 2410137,
+  "raw_infidelity": 0.04965421206541128,
+  "raw_infidelity_interval95": [
+    0.04959311695263706,
+    0.04971536089770524
+  ],
+  "detected_accepted": 46128284,
+  "detected_failures": 1,
+  "detected_discard_rate": 0.2792455625,
+  "detected_infidelity": 2.1678673327626928e-08,
+  "detected_infidelity_interval95": [
+    5.488564885123833e-10,
+    1.2078583102998002e-07
+  ],
+  "fallback_shots": 11311,
+  "seconds": 1154.4178591750097
+}

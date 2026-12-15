@@ -1,0 +1,92 @@
+[
+  {
+    "batch": 0,
+    "name": "kickback_t_2round_ch_batch_0",
+    "status": "COMPLETED",
+    "total_shots": 10000,
+    "acceptance_rate": 0.845,
+    "fidelity": 1.0,
+    "results_file": "job_results/results_kickback_t_2round_ch_batch_0.json"
+  },
+  {
+    "batch": 1,
+    "name": "kickback_t_2round_ch_batch_1",
+    "status": "COMPLETED",
+    "total_shots": 10000,
+    "acceptance_rate": 0.8429,
+    "fidelity": 1.0,
+    "results_file": "job_results/results_kickback_t_2round_ch_batch_1.json"
+  },
+  {
+    "batch": 2,
+    "name": "kickback_t_2round_ch_batch_2",
+    "status": "COMPLETED",
+    "total_shots": 10000,
+    "acceptance_rate": 0.8428,
+    "fidelity": 1.0,
+    "results_file": "job_results/results_kickback_t_2round_ch_batch_2.json"
+  },
+  {
+    "batch": 3,
+    "name": "kickback_t_2round_ch_batch_3",
+    "status": "COMPLETED",
+    "total_shots": 10000,
+    "acceptance_rate": 0.843,
+    "fidelity": 1.0,
+    "results_file": "job_results/results_kickback_t_2round_ch_batch_3.json"
+  },
+  {
+    "batch": 4,
+    "name": "kickback_t_2round_ch_batch_4",
+    "status": "COMPLETED",
+    "total_shots": 10000,
+    "acceptance_rate": 0.8389,
+    "fidelity": 1.0,
+    "results_file": "job_results/results_kickback_t_2round_ch_batch_4.json"
+  },
+  {
+    "batch": 5,
+    "name": "kickback_t_2round_ch_batch_5",
+    "status": "COMPLETED",
+    "total_shots": 10000,
+    "acceptance_rate": 0.8455,
+    "fidelity": 1.0,
+    "results_file": "job_results/results_kickback_t_2round_ch_batch_5.json"
+  },
+  {
+    "batch": 6,
+    "name": "kickback_t_2round_ch_batch_6",
+    "status": "COMPLETED",
+    "total_shots": 10000,
+    "acceptance_rate": 0.8416,
+    "fidelity": 1.0,
+    "results_file": "job_results/results_kickback_t_2round_ch_batch_6.json"
+  },
+  {
+    "batch": 7,
+    "name": "kickback_t_2round_ch_batch_7",
+    "status": "COMPLETED",
+    "total_shots": 10000,
+    "acceptance_rate": 0.8456,
+    "fidelity": 1.0,
+    "results_file": "job_results/results_kickback_t_2round_ch_batch_7.json"
+  },
+  {
+    "batch": 8,
+    "name": "kickback_t_2round_ch_batch_8",
+    "status": "COMPLETED",
+    "total_shots": 10000,
+    "acceptance_rate": 0.8408,
+    "fidelity": 1.0,
+    "results_file": "job_results/results_kickback_t_2round_ch_batch_8.json"
+  },
+  {
+    "batch": 9,
+    "name": "kickback_t_2round_ch_batch_9",
+    "status": "COMPLETED",
+    "total_shots": 10000,
+    "acceptance_rate": 0.8389,
+    "fidelity": 1.0,
+    "results_file": "job_results/results_kickback_t_2round_ch_batch_9.json"
+  }
+]

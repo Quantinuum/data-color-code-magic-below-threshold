@@ -1,0 +1,312 @@
+{
+  "description": "Frontier (K=512) failures [Z-basis, X-basis] on the complete memory shots with the device-unaware DEM. Keys are 'window_commit' of the windowed decoder, or 'global' for a single window over the full record.",
+  "noise_model": {
+    "code_capacity_p": 0.001,
+    "two_qubit_depolarizing_p2": 0.001,
+    "description": "Noiseless block preparation, then independent X_j, Y_j, Z_j and X_aZ_b (a != b) errors on each block, each with probability p; two-qubit depolarizing noise with total probability p2 after every physical two-qubit gate between blocks. No measurement, idling or single-qubit-gate errors; no verification detectors."
+  },
+  "source": "Frontier (K = 512, Delta = 1e9) decoding of the complete memory shots with the device-unaware DEMs raw_data/memory_dems/*_device_unaware.dem; results file <workspace>/correlated-decoding/Guppy-GPU-decoding/analysis/results/window_frontier_guppytseqdem.json. Detection events from raw_data/memory_hardware/ and the DEMs of both models in raw_data/memory_dems/.",
+  "datasets": [
+    {
+      "code": "steane",
+      "injections": 40,
+      "shots": [
+        998,
+        1002
+      ],
+      "frontier_failures": {
+        "global": [
+          10,
+          11
+        ],
+        "3_1": [
+          9,
+          8
+        ],
+        "4_1": [
+          8,
+          9
+        ],
+        "6_1": [
+          8,
+          14
+        ],
+        "8_2": [
+          8,
+          12
+        ],
+        "12_3": [
+          10,
+          11
+        ]
+      },
+      "detection_events": {
+        "Z": {
+          "shots": 998,
+          "check_detectors": 123,
+          "hardware_events": 2395,
+          "circuit_level": 3.137949605008687,
+          "device_unaware": 11.1229471736904
+        },
+        "X": {
+          "shots": 1002,
+          "check_detectors": 123,
+          "hardware_events": 2485,
+          "circuit_level": 3.1616358387244343,
+          "device_unaware": 11.21547906502437
+        }
+      }
+    },
+    {
+      "code": "steane",
+      "injections": 80,
+      "shots": [
+        996,
+        998
+      ],
+      "frontier_failures": {
+        "global": [
+          13,
+          24
+        ],
+        "3_1": [
+          12,
+          18
+        ],
+        "4_1": [
+          13,
+          15
+        ],
+        "6_1": [
+          13,
+          20
+        ],
+        "8_2": [
+          14,
+          23
+        ],
+        "12_3": [
+          14,
+          25
+        ]
+      },
+      "detection_events": {
+        "Z": {
+          "shots": 996,
+          "check_detectors": 243,
+          "hardware_events": 4831,
+          "circuit_level": 6.278087802585535,
+          "device_unaware": 22.244063607069428
+        },
+        "X": {
+          "shots": 998,
+          "check_detectors": 243,
+          "hardware_events": 5026,
+          "circuit_level": 6.301774036301284,
+          "device_unaware": 22.336595498403398
+        }
+      }
+    },
+    {
+      "code": "488",
+      "injections": 40,
+      "shots": [
+        1976,
+        1977
+      ],
+      "frontier_failures": {
+        "global": [
+          2,
+          15
+        ],
+        "3_1": [
+          2,
+          15
+        ],
+        "4_1": [
+          2,
+          13
+        ],
+        "6_1": [
+          2,
+          14
+        ],
+        "8_2": [
+          3,
+          15
+        ],
+        "12_3": [
+          2,
+          15
+        ]
+      },
+      "detection_events": {
+        "Z": {
+          "shots": 1976,
+          "check_detectors": 328,
+          "hardware_events": 21780,
+          "circuit_level": 13.18078143533749,
+          "device_unaware": 62.25351573414584
+        },
+        "X": {
+          "shots": 1977,
+          "check_detectors": 328,
+          "hardware_events": 22383,
+          "circuit_level": 13.291363607489712,
+          "device_unaware": 62.76510536971897
+        }
+      }
+    },
+    {
+      "code": "488",
+      "injections": 80,
+      "shots": [
+        1451,
+        1479
+      ],
+      "frontier_failures": {
+        "global": [
+          5,
+          22
+        ],
+        "3_1": [
+          8,
+          26
+        ],
+        "4_1": [
+          7,
+          29
+        ],
+        "6_1": [
+          8,
+          23
+        ],
+        "8_2": [
+          6,
+          22
+        ],
+        "12_3": [
+          7,
+          23
+        ]
+      },
+      "detection_events": {
+        "Z": {
+          "shots": 1451,
+          "check_detectors": 648,
+          "hardware_events": 32416,
+          "circuit_level": 26.36270781609029,
+          "device_unaware": 124.3504097188571
+        },
+        "X": {
+          "shots": 1479,
+          "check_detectors": 648,
+          "hardware_events": 34158,
+          "circuit_level": 26.473289988242513,
+          "device_unaware": 124.86199935443021
+        }
+      }
+    },
+    {
+      "code": "666",
+      "injections": 40,
+      "shots": [
+        1786,
+        1805
+      ],
+      "frontier_failures": {
+        "global": [
+          5,
+          19
+        ],
+        "3_1": [
+          8,
+          23
+        ],
+        "4_1": [
+          8,
+          20
+        ],
+        "6_1": [
+          4,
+          18
+        ],
+        "8_2": [
+          4,
+          17
+        ],
+        "12_3": [
+          5,
+          17
+        ]
+      },
+      "detection_events": {
+        "Z": {
+          "shots": 1786,
+          "check_detectors": 369,
+          "hardware_events": 26013,
+          "circuit_level": 17.471594824035062,
+          "device_unaware": 78.32490154011842
+        },
+        "X": {
+          "shots": 1805,
+          "check_detectors": 369,
+          "hardware_events": 27608,
+          "circuit_level": 17.614632118040287,
+          "device_unaware": 78.96700513832435
+        }
+      }
+    },
+    {
+      "code": "666",
+      "injections": 80,
+      "shots": [
+        1319,
+        1334
+      ],
+      "frontier_failures": {
+        "global": [
+          8,
+          25
+        ],
+        "3_1": [
+          9,
+          23
+        ],
+        "4_1": [
+          10,
+          22
+        ],
+        "6_1": [
+          8,
+          22
+        ],
+        "8_2": [
+          9,
+          25
+        ],
+        "12_3": [
+          8,
+          25
+        ]
+      },
+      "detection_events": {
+        "Z": {
+          "shots": 1319,
+          "check_detectors": 729,
+          "hardware_events": 39749,
+          "circuit_level": 34.942139209945395,
+          "device_unaware": 156.42221223079747
+        },
+        "X": {
+          "shots": 1334,
+          "check_detectors": 729,
+          "hardware_events": 40129,
+          "circuit_level": 35.08517650395062,
+          "device_unaware": 157.06431582900336
+        }
+      }
+    }
+  ],
+  "detection_events_description": "Per basis: complete shots, check detectors per shot (verification detectors excluded), detection events in the hardware data, and the expected number of detection events per shot under each DEM (sum over check detectors of the probability that the detector fires)."
+}

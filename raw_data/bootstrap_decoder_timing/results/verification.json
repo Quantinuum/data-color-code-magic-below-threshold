@@ -1,0 +1,113 @@
+{
+  "status": "passed",
+  "datasets": [
+    {
+      "file": "488_t_n_160_escalation_cap_1.json",
+      "shots": 500,
+      "decodes": 79192,
+      "samples": 237576,
+      "ambiguous_decodes": 74,
+      "mismatching_decodes": 0,
+      "output_sha256": {
+        "decodes.csv.gz": "c70d1b63ef5ae8f4285d5eee02ca5d454e88b3abd6a9bb2a685e9c7784e314aa",
+        "shots.csv": "081bd4ec85c9a49fc471fdcb4ec9e685110cd15bf1b0fc4a4d0f66615916949c",
+        "raw_shot_samples.csv": "89fa2a8046080904bcc57479fd59e19991be94eb187694cefd7d74564de7f5ed",
+        "summary.json": "5614fe368c03f6133693f23b552f8873c8b31e9d5b5c284f24f7bc1de15db68f"
+      },
+      "status": "passed"
+    },
+    {
+      "file": "488_t_n_40_escalation_cap_1.json",
+      "shots": 2000,
+      "decodes": 87065,
+      "samples": 261195,
+      "ambiguous_decodes": 82,
+      "mismatching_decodes": 0,
+      "output_sha256": {
+        "decodes.csv.gz": "7cab75cd609d0ad92d4270e9c7c0887ca7357ea7165287db6a72fa116370f292",
+        "shots.csv": "7120ccabb665e62da1a4a7743acccf277b5ba800fe43f43c6a1b6b7829a8672f",
+        "raw_shot_samples.csv": "bddbcdf2f87689820c290ece942007ce6c0f02c310dace410945a71b9d478dab",
+        "summary.json": "84c9fd3021b147f012818cfabc9727a0a461c6a90324a3282385fc6a4a004cc0"
+      },
+      "status": "passed"
+    },
+    {
+      "file": "488_t_n_80_escalation_cap_1.json",
+      "shots": 1000,
+      "decodes": 82376,
+      "samples": 247128,
+      "ambiguous_decodes": 101,
+      "mismatching_decodes": 0,
+      "output_sha256": {
+        "decodes.csv.gz": "d5f2384c9967112b8b130a02c399aabf01a42396810ce71de54be4cb3732b2a9",
+        "shots.csv": "64368d528edefd1306241f599caefa4bbb5ef57bc125051367a6ae5271494dbe",
+        "raw_shot_samples.csv": "753025a883d3021772d2eaab0af1ba8f9a377be6cd44c026930c57cee54d0d13",
+        "summary.json": "2492fc606b1afe68cb1ec7e33bf1725247e25dbf443fffd02d7c2f2698142f71"
+      },
+      "status": "passed"
+    },
+    {
+      "file": "666_t_n_40_escalation_cap_1.json",
+      "shots": 705,
+      "decodes": 31008,
+      "samples": 93024,
+      "ambiguous_decodes": 27,
+      "mismatching_decodes": 0,
+      "output_sha256": {
+        "decodes.csv.gz": "33b0e418fb4a5608cc80f408700e1901e2d4a5ec05797c80ea66bd160b4c54c9",
+        "shots.csv": "e5a2b28fa618c82748c0ead3109fb4d7f7a343f054eb417e57db271d2a5192f6",
+        "raw_shot_samples.csv": "9ce4fe0d833284432e7c2be798bcb72253753be1d48275b6d7aea26e089f14e4",
+        "summary.json": "16d499ffbb99b4251738c14f65d91ca7a94c12e26d67839736b5aa3f0318642e"
+      },
+      "status": "passed"
+    },
+    {
+      "file": "steane_t_n_160_escalation_cap_1.json",
+      "shots": 500,
+      "decodes": 81338,
+      "samples": 244014,
+      "ambiguous_decodes": 43,
+      "mismatching_decodes": 0,
+      "output_sha256": {
+        "decodes.csv.gz": "cd689219007acd9b4d8ada41b3357a120ea14537f5c6bd0a0019c483da06d9d9",
+        "shots.csv": "47989ab5a6c7adc43b1aaff63706f61b19a99b8fd00a9e3ee16dd619ad8c81e9",
+        "raw_shot_samples.csv": "d74429cab04c513afb7dec973b2d1f9d4a238e083d6c016daaa70a16b61f9a69",
+        "summary.json": "298eb20038f37f3acee10ddce3e521a8c6bdee5f4138a7c1701139f3bdd06887"
+      },
+      "status": "passed"
+    },
+    {
+      "file": "steane_t_n_40_escalation_cap_1.json",
+      "shots": 2000,
+      "decodes": 85915,
+      "samples": 257745,
+      "ambiguous_decodes": 31,
+      "mismatching_decodes": 0,
+      "output_sha256": {
+        "decodes.csv.gz": "9e16f8416ecb057aa24becc563c72f3cb63448f28ffa02d2edb522580568795d",
+        "shots.csv": "c12436102ccc58371ec2b05e08c6c558a9bdcd7367f3b7772fdef02b73863632",
+        "raw_shot_samples.csv": "ec5d9b16b4559e2ce610363952acb7c1e21f8e9617a4b686187b07f0af74a0da",
+        "summary.json": "fc513727dd2cdc410c5c371905ab16502def2f43b3f55afbfe86a97898bdb851"
+      },
+      "status": "passed"
+    },
+    {
+      "file": "steane_t_n_80_escalation_cap_1.json",
+      "shots": 1000,
+      "decodes": 82972,
+      "samples": 248916,
+      "ambiguous_decodes": 32,
+      "mismatching_decodes": 0,
+      "output_sha256": {
+        "decodes.csv.gz": "62a3adc8c54c7c0e4192fbfbdb1c62a4644c4c8abbe8f7718462017b2621e342",
+        "shots.csv": "ab3e2693f8a57ab11783c11c41052d57e525861a3b95309e3b6a49bcda22b27d",
+        "raw_shot_samples.csv": "c86e771205b64eb330da6f5fe77da90e04d8f713a81d03990084ce96b9588a9b",
+        "summary.json": "fb1bef9d926423f7867cdd25fb56f9d4300eb457e4fb62a80e0032c3eb8e296c"
+      },
+      "status": "passed"
+    }
+  ],
+  "total_shots": 7705,
+  "total_decodes": 529866,
+  "total_measured_samples": 1589598
+}

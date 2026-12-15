@@ -1,0 +1,30 @@
+{
+  "kind": "gate_1T_x1",
+  "case": "front_1715_02",
+  "code": "1715",
+  "resource": "state/front_1715_02.tsim",
+  "input": "native_plus",
+  "schedule": "aligned",
+  "p": 0.0008,
+  "noise": {
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1.0000000000000002e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "seed": 20262104,
+  "shots": 1000000,
+  "accepted": 731659,
+  "discard_rate": 0.26834100000000005,
+  "input_discard_rate": 0.06266499999999997,
+  "resource_discard_rate": 0.21948599999999996,
+  "scored_shots": 731659,
+  "logical_failures": 15,
+  "logical_error_rate": 2.0501353772727458e-05,
+  "interval95": [
+    1.1474496026118977e-05,
+    3.38136402261243e-05
+  ],
+  "seconds": 96.55329037096817
+}

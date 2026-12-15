@@ -1,0 +1,27 @@
+{
+  "kind": "gate_1T_x1",
+  "case": "zld_1915_2r2",
+  "code": "1915",
+  "resource": "state/zld_1915_2r2.tsim",
+  "input": "native_plus",
+  "p": 0.0008,
+  "noise": {
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "seed": 20261505,
+  "shots": 190000,
+  "accepted": 113677,
+  "discard_rate": 0.40169999999999995,
+  "scored_shots": 113678,
+  "logical_failures": 92,
+  "logical_error_rate": 0.0008093034712081494,
+  "interval95": [
+    0.0006524611434964826,
+    0.0009924479177898223
+  ],
+  "source": "Emulator_simulations/Results_gate_1T/1T_x1_nativeplus_1915_ZLD_2r2_N190000_seed20261505.json (single_t_x1.py)"
+}

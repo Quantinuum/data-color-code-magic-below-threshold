@@ -1,0 +1,42 @@
+{
+  "kind": "state",
+  "case": "round14_1715_s2",
+  "code": "1715",
+  "circuit": "state/round14_1715_s2.tsim",
+  "p": 0.0008,
+  "noise": {
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1.0000000000000002e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "init_error_on_all_qubits": true,
+  "seed": 20262201,
+  "shots": 64000000,
+  "accepted": 51798694,
+  "discard_rate": 0.19064540625000004,
+  "logical_failures": 68,
+  "infidelity": 1.3127744108760733e-06,
+  "infidelity_interval95": [
+    1.0194208369063686e-06,
+    1.6642540834359626e-06
+  ],
+  "raw_accepted": 51798694,
+  "raw_failures": 1097223,
+  "raw_infidelity": 0.021182445256245262,
+  "raw_infidelity_interval95": [
+    0.02114324958446489,
+    0.021221694454369337
+  ],
+  "detected_accepted": 50701492,
+  "detected_failures": 21,
+  "detected_discard_rate": 0.20778918749999997,
+  "detected_infidelity": 4.141889946749496e-07,
+  "detected_infidelity_interval95": [
+    2.563895334978583e-07,
+    6.331318065932508e-07
+  ],
+  "fallback_shots": 2,
+  "seconds": 427.31138475902844
+}

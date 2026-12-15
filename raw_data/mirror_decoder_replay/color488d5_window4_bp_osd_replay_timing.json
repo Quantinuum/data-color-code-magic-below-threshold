@@ -1,0 +1,303 @@
+{
+ "schema": "guppy-qec.mirror-frontier-replay-timing.v1",
+ "code": "color488d5",
+ "window_size_blocks": 4,
+ "dem": "guppy_qec.dems.get_t_sequence_dem(code, s_gate_schedule, num_leading_blocks), default error rates",
+ "decoder": "qldpc.decoders.<decoder_spec>(...).build_observable_decoder via guppy_qec.decoders.decode_t_sequence_windows",
+ "timing_definition": "wall-clock time of each decode_observables call (time.perf_counter_ns); window DEM and decoder construction excluded; one untimed warm-up decode per built decoder. decode_ms_per_t = per-shot decode total / number of T injections.",
+ "concurrent_processes": 10,
+ "chunk_size": 10,
+ "limit": null,
+ "appended_utc": [],
+ "per_call_times_file": "color488d5_window4_bp_osd_replay_timing_call_ms.npz",
+ "environment": {
+  "python": "3.13.14",
+  "machine": "arm64",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "qldpc": "0.4.1",
+  "backends": {
+   "frontier": "0.1.0",
+   "tesseract-decoder": "0.1.1.dev20260910235247",
+   "ldpc": "2.4.1"
+  }
+ },
+ "results": {
+  "n_t_40": {
+   "inputs": [
+    {
+     "file": "color_488_d5_t_n_40_escalation_cap_1_shots500_20261023.json",
+     "sha256": "30ff3e0c5be4582bfcfe8590c1ffc4c74f9d53e54a907db4992c03686451e8cb",
+     "completed_shots": 483,
+     "previously_decoded": 0
+    },
+    {
+     "file": "color_488_d5_t_n_40_escalation_cap_1_shots1500_20261026.json",
+     "sha256": "9382c4d739a56f3dcaae84c8d8d279a72cb484a34a9260dd8f36077ca01efc7d",
+     "completed_shots": 1475,
+     "previously_decoded": 0
+    }
+   ],
+   "completed_shots": 1958,
+   "online_errors": 17,
+   "bootstrap_replay_agree": 1958,
+   "decoders": {
+    "bp_osd": {
+     "decoder_spec": {
+      "qldpc_decoder": "bp_osd",
+      "kwargs": {}
+     },
+     "agree": 1860,
+     "final_only": 0,
+     "earlier": 98,
+     "errors_low": 10,
+     "errors_high": 108,
+     "error_per_t_low": 0.00012768130745658836,
+     "error_per_t_high": 0.0013789581205311543,
+     "decode_calls": 86152,
+     "decode_ms_per_call": {
+      "median": 0.026041,
+      "mean": 8.389406595935093,
+      "p05": 0.022583,
+      "p95": 129.94700449999996,
+      "p99": 146.02095567000003,
+      "min": 0.021125,
+      "max": 191.355833
+     },
+     "decode_ms_per_shot": {
+      "median": 284.3690615000001,
+      "mean": 369.13389022114404,
+      "p05": 2.9292692000000007,
+      "p95": 1102.50155415,
+      "p99": 1494.9315299,
+      "min": 1.0170419999999998,
+      "max": 2338.7113679999998
+     },
+     "decode_ms_per_t": {
+      "median": 7.109226537500003,
+      "mean": 9.2283472555286,
+      "p05": 0.07323173000000002,
+      "p95": 27.56253885375,
+      "p99": 37.3732882475,
+      "min": 0.025426049999999995,
+      "max": 58.4677842
+     },
+     "distinct_window_models": 25,
+     "window_model_detectors": [
+      8,
+      16,
+      24,
+      32
+     ],
+     "window_model_error_mechanisms": [
+      17,
+      323,
+      935,
+      1275
+     ],
+     "batches": [
+      {
+       "run_utc": "2026-11-18T16:51:13Z",
+       "inputs": [
+        {
+         "file": "color_488_d5_t_n_40_escalation_cap_1_shots500_20261023.json",
+         "sha256": "30ff3e0c5be4582bfcfe8590c1ffc4c74f9d53e54a907db4992c03686451e8cb",
+         "completed_shots": 483,
+         "previously_decoded": 0
+        },
+        {
+         "file": "color_488_d5_t_n_40_escalation_cap_1_shots1500_20261026.json",
+         "sha256": "9382c4d739a56f3dcaae84c8d8d279a72cb484a34a9260dd8f36077ca01efc7d",
+         "completed_shots": 1475,
+         "previously_decoded": 0
+        }
+       ],
+       "shots": 1958,
+       "concurrent_processes": 10,
+       "decode_ms_per_call": {
+        "median": 0.026041,
+        "mean": 8.389406595935093,
+        "p05": 0.022583,
+        "p95": 129.94700449999996,
+        "p99": 146.02095567000003,
+        "min": 0.021125,
+        "max": 191.355833
+       },
+       "replay_wall_s": 133.43643962498754,
+       "model_and_decoder_builds_ms_total_all_workers": 540953.7275047041
+      }
+     ]
+    }
+   }
+  },
+  "n_t_80": {
+   "inputs": [
+    {
+     "file": "color_488_d5_t_n_80_escalation_cap_1_shots1000_20261026.json",
+     "sha256": "817d4a68789c3b6e31369d060f6ceedffc2275967195dee94eefb792fa3357e4",
+     "completed_shots": 963,
+     "previously_decoded": 0
+    }
+   ],
+   "completed_shots": 963,
+   "online_errors": 20,
+   "bootstrap_replay_agree": 963,
+   "decoders": {
+    "bp_osd": {
+     "decoder_spec": {
+      "qldpc_decoder": "bp_osd",
+      "kwargs": {}
+     },
+     "agree": 867,
+     "final_only": 0,
+     "earlier": 96,
+     "errors_low": 8,
+     "errors_high": 104,
+     "error_per_t_low": 0.00010384215991692627,
+     "error_per_t_high": 0.0013499480789200414,
+     "decode_calls": 80892,
+     "decode_ms_per_call": {
+      "median": 0.025208,
+      "mean": 8.71616916158582,
+      "p05": 0.022375,
+      "p95": 130.38668545,
+      "p99": 143.60903693999998,
+      "min": 0.020875,
+      "max": 173.678916
+     },
+     "decode_ms_per_shot": {
+      "median": 664.2966279999999,
+      "mean": 732.1582095732086,
+      "p05": 8.7846076,
+      "p95": 1718.7347647999995,
+      "p99": 2385.1193186799997,
+      "min": 1.902587,
+      "max": 3114.671497
+     },
+     "decode_ms_per_t": {
+      "median": 8.303707849999999,
+      "mean": 9.151977619665109,
+      "p05": 0.10980759499999998,
+      "p95": 21.484184559999996,
+      "p99": 29.813991483499997,
+      "min": 0.0237823375,
+      "max": 38.9333937125
+     },
+     "distinct_window_models": 0,
+     "window_model_detectors": [],
+     "window_model_error_mechanisms": [],
+     "batches": [
+      {
+       "run_utc": "2026-11-18T16:51:13Z",
+       "inputs": [
+        {
+         "file": "color_488_d5_t_n_80_escalation_cap_1_shots1000_20261026.json",
+         "sha256": "817d4a68789c3b6e31369d060f6ceedffc2275967195dee94eefb792fa3357e4",
+         "completed_shots": 963,
+         "previously_decoded": 0
+        }
+       ],
+       "shots": 963,
+       "concurrent_processes": 10,
+       "decode_ms_per_call": {
+        "median": 0.025208,
+        "mean": 8.71616916158582,
+        "p05": 0.022375,
+        "p95": 130.38668545,
+        "p99": 143.60903693999998,
+        "min": 0.020875,
+        "max": 173.678916
+       },
+       "replay_wall_s": 74.96448870899621,
+       "model_and_decoder_builds_ms_total_all_workers": 0
+      }
+     ]
+    }
+   }
+  },
+  "n_t_160": {
+   "inputs": [
+    {
+     "file": "color_488_d5_t_n_160_escalation_cap_1_shots500_20261105.json",
+     "sha256": "ed71fca7532a4cdb645c9c2cd27262c7ee63b08ae42a2c3646923b288b013e7f",
+     "completed_shots": 466,
+     "previously_decoded": 0
+    }
+   ],
+   "completed_shots": 466,
+   "online_errors": 15,
+   "bootstrap_replay_agree": 466,
+   "decoders": {
+    "bp_osd": {
+     "decoder_spec": {
+      "qldpc_decoder": "bp_osd",
+      "kwargs": {}
+     },
+     "agree": 376,
+     "final_only": 0,
+     "earlier": 90,
+     "errors_low": 8,
+     "errors_high": 98,
+     "error_per_t_low": 0.00010729613733905579,
+     "error_per_t_high": 0.0013143776824034335,
+     "decode_calls": 76424,
+     "decode_ms_per_call": {
+      "median": 0.024708,
+      "mean": 8.59964730218256,
+      "p05": 0.022292,
+      "p95": 129.63849549999998,
+      "p99": 143.46406425,
+      "min": 0.021,
+      "max": 267.574167
+     },
+     "decode_ms_per_shot": {
+      "median": 1331.1854615000002,
+      "mean": 1410.34215755794,
+      "p05": 417.70957674999994,
+      "p95": 2705.3973212500005,
+      "p99": 3628.891453650001,
+      "min": 19.24709,
+      "max": 3924.88321
+     },
+     "decode_ms_per_t": {
+      "median": 8.319909134375001,
+      "mean": 8.814638484737124,
+      "p05": 2.6106848546875,
+      "p95": 16.9087332578125,
+      "p99": 22.680571585312506,
+      "min": 0.1202943125,
+      "max": 24.5305200625
+     },
+     "distinct_window_models": 0,
+     "window_model_detectors": [],
+     "window_model_error_mechanisms": [],
+     "batches": [
+      {
+       "run_utc": "2026-11-18T16:51:13Z",
+       "inputs": [
+        {
+         "file": "color_488_d5_t_n_160_escalation_cap_1_shots500_20261105.json",
+         "sha256": "ed71fca7532a4cdb645c9c2cd27262c7ee63b08ae42a2c3646923b288b013e7f",
+         "completed_shots": 466,
+         "previously_decoded": 0
+        }
+       ],
+       "shots": 466,
+       "concurrent_processes": 10,
+       "decode_ms_per_call": {
+        "median": 0.024708,
+        "mean": 8.59964730218256,
+        "p05": 0.022292,
+        "p95": 129.63849549999998,
+        "p99": 143.46406425,
+        "min": 0.021,
+        "max": 267.574167
+       },
+       "replay_wall_s": 72.79028391698375,
+       "model_and_decoder_builds_ms_total_all_workers": 0
+      }
+     ]
+    }
+   }
+  }
+ }
+}

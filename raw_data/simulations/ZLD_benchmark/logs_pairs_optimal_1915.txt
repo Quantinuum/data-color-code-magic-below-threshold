@@ -1,0 +1,280 @@
+optimal_1915_reset: 3101 single faults, 4789741 pairs tested, 279 failing pairs, total probability 1.063e-06
+   [{'site': 45, 'kind': 'DEPOLARIZE2', 'qubits': ('9', '22'), 'choice': 1}, {'site': 387, 'kind': 'DEPOLARIZE2', 'qubits': ('35', '8'), 'choice': 12}] 2.84e-09
+   [{'site': 45, 'kind': 'DEPOLARIZE2', 'qubits': ('9', '22'), 'choice': 12}, {'site': 387, 'kind': 'DEPOLARIZE2', 'qubits': ('35', '8'), 'choice': 12}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 1}, {'site': 146, 'kind': 'X_ERROR', 'qubits': ('36',), 'choice': 0}] 4.27e-08
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 1}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 1}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 13}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 1}, {'site': 148, 'kind': 'DEPOLARIZE2', 'qubits': ('33', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 1}, {'site': 157, 'kind': 'DEPOLARIZE2', 'qubits': ('23', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 1}, {'site': 163, 'kind': 'DEPOLARIZE2', 'qubits': ('32', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 1}, {'site': 258, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 1}, {'site': 258, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 1}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 1}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 1}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 1}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 1}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 12}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 1}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 13}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 1}, {'site': 260, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 1}, {'site': 301, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 1}, {'site': 302, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 1}, {'site': 388, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '1'), 'choice': 11}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 1}, {'site': 398, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '4'), 'choice': 11}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 1}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 10}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 1}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 14}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 3}, {'site': 146, 'kind': 'X_ERROR', 'qubits': ('36',), 'choice': 0}] 4.27e-08
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 3}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 3}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 13}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 3}, {'site': 148, 'kind': 'DEPOLARIZE2', 'qubits': ('33', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 3}, {'site': 157, 'kind': 'DEPOLARIZE2', 'qubits': ('23', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 3}, {'site': 163, 'kind': 'DEPOLARIZE2', 'qubits': ('32', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 3}, {'site': 258, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 1}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 3}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 12}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 3}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 13}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 3}, {'site': 260, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 3}, {'site': 301, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 3}, {'site': 302, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 3}, {'site': 388, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '1'), 'choice': 11}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 3}, {'site': 398, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '4'), 'choice': 11}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 3}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 10}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 3}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 14}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 6}, {'site': 146, 'kind': 'X_ERROR', 'qubits': ('36',), 'choice': 0}] 4.27e-08
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 6}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 6}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 13}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 6}, {'site': 148, 'kind': 'DEPOLARIZE2', 'qubits': ('33', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 6}, {'site': 157, 'kind': 'DEPOLARIZE2', 'qubits': ('23', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 6}, {'site': 163, 'kind': 'DEPOLARIZE2', 'qubits': ('32', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 6}, {'site': 258, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 6}, {'site': 258, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 1}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 6}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 6}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 1}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 6}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 12}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 6}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 13}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 6}, {'site': 260, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 6}, {'site': 301, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 6}, {'site': 302, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 6}, {'site': 388, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '1'), 'choice': 11}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 6}, {'site': 398, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '4'), 'choice': 11}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 6}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 10}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 6}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 14}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 7}, {'site': 146, 'kind': 'X_ERROR', 'qubits': ('36',), 'choice': 0}] 4.27e-08
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 7}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 7}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 13}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 7}, {'site': 148, 'kind': 'DEPOLARIZE2', 'qubits': ('33', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 7}, {'site': 157, 'kind': 'DEPOLARIZE2', 'qubits': ('23', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 7}, {'site': 163, 'kind': 'DEPOLARIZE2', 'qubits': ('32', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 7}, {'site': 258, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 7}, {'site': 258, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 1}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 7}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 7}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 1}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 7}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 12}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 7}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 13}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 7}, {'site': 260, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 7}, {'site': 301, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 7}, {'site': 302, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 7}, {'site': 388, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '1'), 'choice': 11}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 7}, {'site': 398, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '4'), 'choice': 11}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 7}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 10}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 7}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 14}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 10}, {'site': 146, 'kind': 'X_ERROR', 'qubits': ('36',), 'choice': 0}] 4.27e-08
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 10}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 10}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 13}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 10}, {'site': 148, 'kind': 'DEPOLARIZE2', 'qubits': ('33', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 10}, {'site': 157, 'kind': 'DEPOLARIZE2', 'qubits': ('23', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 10}, {'site': 163, 'kind': 'DEPOLARIZE2', 'qubits': ('32', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 10}, {'site': 258, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 1}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 10}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 12}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 10}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 13}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 10}, {'site': 260, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 10}, {'site': 301, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 10}, {'site': 302, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 10}, {'site': 388, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '1'), 'choice': 11}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 10}, {'site': 398, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '4'), 'choice': 11}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 10}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 10}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 10}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 14}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 12}, {'site': 146, 'kind': 'X_ERROR', 'qubits': ('36',), 'choice': 0}] 4.27e-08
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 12}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 12}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 13}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 12}, {'site': 148, 'kind': 'DEPOLARIZE2', 'qubits': ('33', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 12}, {'site': 157, 'kind': 'DEPOLARIZE2', 'qubits': ('23', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 12}, {'site': 163, 'kind': 'DEPOLARIZE2', 'qubits': ('32', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 12}, {'site': 258, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 12}, {'site': 258, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 1}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 12}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 12}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 1}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 12}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 12}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 12}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 13}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 12}, {'site': 260, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 12}, {'site': 301, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 12}, {'site': 302, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 12}, {'site': 388, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '1'), 'choice': 11}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 12}, {'site': 398, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '4'), 'choice': 11}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 12}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 10}] 2.84e-09
+   [{'site': 47, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '32'), 'choice': 12}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 14}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 7}, {'site': 163, 'kind': 'DEPOLARIZE2', 'qubits': ('32', '36'), 'choice': 12}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 10}, {'site': 146, 'kind': 'X_ERROR', 'qubits': ('36',), 'choice': 0}] 4.27e-08
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 10}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 10}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 13}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 10}, {'site': 148, 'kind': 'DEPOLARIZE2', 'qubits': ('33', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 10}, {'site': 157, 'kind': 'DEPOLARIZE2', 'qubits': ('23', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 10}, {'site': 163, 'kind': 'DEPOLARIZE2', 'qubits': ('32', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 10}, {'site': 258, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 4.44e-10
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 10}, {'site': 258, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 1}] 4.44e-10
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 10}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 10}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 1}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 10}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 12}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 10}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 13}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 10}, {'site': 260, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 4.44e-10
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 10}, {'site': 301, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 10}, {'site': 302, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 10}, {'site': 388, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '1'), 'choice': 11}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 10}, {'site': 398, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '4'), 'choice': 11}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 10}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 10}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 10}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 14}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 12}, {'site': 163, 'kind': 'DEPOLARIZE2', 'qubits': ('32', '36'), 'choice': 12}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 13}, {'site': 146, 'kind': 'X_ERROR', 'qubits': ('36',), 'choice': 0}] 4.27e-08
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 13}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 13}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 13}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 13}, {'site': 148, 'kind': 'DEPOLARIZE2', 'qubits': ('33', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 13}, {'site': 157, 'kind': 'DEPOLARIZE2', 'qubits': ('23', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 13}, {'site': 163, 'kind': 'DEPOLARIZE2', 'qubits': ('32', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 13}, {'site': 258, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 4.44e-10
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 13}, {'site': 258, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 1}] 4.44e-10
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 13}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 13}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 1}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 13}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 12}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 13}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 13}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 13}, {'site': 260, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 4.44e-10
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 13}, {'site': 301, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 13}, {'site': 302, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 13}, {'site': 388, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '1'), 'choice': 11}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 13}, {'site': 398, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '4'), 'choice': 11}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 13}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 10}] 2.84e-09
+   [{'site': 49, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '32'), 'choice': 13}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 14}] 2.84e-09
+   [{'site': 54, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '24'), 'choice': 13}, {'site': 163, 'kind': 'DEPOLARIZE2', 'qubits': ('32', '36'), 'choice': 12}] 2.84e-09
+   [{'site': 55, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '22'), 'choice': 3}, {'site': 414, 'kind': 'DEPOLARIZE2', 'qubits': ('3', '24'), 'choice': 12}] 2.84e-09
+   [{'site': 55, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '22'), 'choice': 7}, {'site': 414, 'kind': 'DEPOLARIZE2', 'qubits': ('3', '24'), 'choice': 12}] 2.84e-09
+   [{'site': 55, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '22'), 'choice': 12}, {'site': 387, 'kind': 'DEPOLARIZE2', 'qubits': ('35', '8'), 'choice': 12}] 2.84e-09
+   [{'site': 55, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '22'), 'choice': 13}, {'site': 387, 'kind': 'DEPOLARIZE2', 'qubits': ('35', '8'), 'choice': 12}] 2.84e-09
+   [{'site': 62, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 146, 'kind': 'X_ERROR', 'qubits': ('36',), 'choice': 0}] 6.67e-09
+   [{'site': 62, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 0}] 4.44e-10
+   [{'site': 62, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 13}] 4.44e-10
+   [{'site': 62, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 148, 'kind': 'DEPOLARIZE2', 'qubits': ('33', '36'), 'choice': 0}] 4.44e-10
+   [{'site': 62, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 157, 'kind': 'DEPOLARIZE2', 'qubits': ('23', '36'), 'choice': 0}] 4.44e-10
+   [{'site': 62, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 163, 'kind': 'DEPOLARIZE2', 'qubits': ('32', '36'), 'choice': 0}] 4.44e-10
+   [{'site': 62, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 258, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 1}] 6.94e-11
+   [{'site': 62, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 1}] 4.44e-10
+   [{'site': 62, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 12}] 4.44e-10
+   [{'site': 62, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 13}] 4.44e-10
+   [{'site': 62, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 260, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 6.94e-11
+   [{'site': 62, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 301, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 6.94e-11
+   [{'site': 62, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 302, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 6.94e-11
+   [{'site': 62, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 388, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '1'), 'choice': 11}] 4.44e-10
+   [{'site': 62, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 398, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '4'), 'choice': 11}] 4.44e-10
+   [{'site': 62, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 10}] 4.44e-10
+   [{'site': 62, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 14}] 4.44e-10
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 0}, {'site': 146, 'kind': 'X_ERROR', 'qubits': ('36',), 'choice': 0}] 4.27e-08
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 0}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 0}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 13}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 0}, {'site': 148, 'kind': 'DEPOLARIZE2', 'qubits': ('33', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 0}, {'site': 157, 'kind': 'DEPOLARIZE2', 'qubits': ('23', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 0}, {'site': 163, 'kind': 'DEPOLARIZE2', 'qubits': ('32', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 0}, {'site': 258, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 1}] 4.44e-10
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 0}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 1}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 0}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 12}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 0}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 13}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 0}, {'site': 260, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 4.44e-10
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 0}, {'site': 301, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 0}, {'site': 302, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 0}, {'site': 388, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '1'), 'choice': 11}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 0}, {'site': 398, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '4'), 'choice': 11}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 0}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 10}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 0}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 14}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 1}, {'site': 146, 'kind': 'X_ERROR', 'qubits': ('36',), 'choice': 0}] 4.27e-08
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 1}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 1}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 13}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 1}, {'site': 148, 'kind': 'DEPOLARIZE2', 'qubits': ('33', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 1}, {'site': 157, 'kind': 'DEPOLARIZE2', 'qubits': ('23', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 1}, {'site': 163, 'kind': 'DEPOLARIZE2', 'qubits': ('32', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 1}, {'site': 258, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 4.44e-10
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 1}, {'site': 258, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 1}] 4.44e-10
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 1}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 1}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 12}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 1}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 13}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 1}, {'site': 260, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 4.44e-10
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 1}, {'site': 301, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 1}, {'site': 302, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 1}, {'site': 388, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '1'), 'choice': 11}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 1}, {'site': 398, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '4'), 'choice': 11}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 1}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 10}] 2.84e-09
+   [{'site': 63, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '30'), 'choice': 1}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 14}] 2.84e-09
+   [{'site': 65, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 146, 'kind': 'X_ERROR', 'qubits': ('36',), 'choice': 0}] 6.67e-09
+   [{'site': 65, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 0}] 4.44e-10
+   [{'site': 65, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 13}] 4.44e-10
+   [{'site': 65, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 148, 'kind': 'DEPOLARIZE2', 'qubits': ('33', '36'), 'choice': 0}] 4.44e-10
+   [{'site': 65, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 157, 'kind': 'DEPOLARIZE2', 'qubits': ('23', '36'), 'choice': 0}] 4.44e-10
+   [{'site': 65, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 163, 'kind': 'DEPOLARIZE2', 'qubits': ('32', '36'), 'choice': 0}] 4.44e-10
+   [{'site': 65, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 258, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 6.94e-11
+   [{'site': 65, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 0}] 4.44e-10
+   [{'site': 65, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 1}] 4.44e-10
+   [{'site': 65, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 12}] 4.44e-10
+   [{'site': 65, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 260, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 6.94e-11
+   [{'site': 65, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 301, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 6.94e-11
+   [{'site': 65, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 302, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 6.94e-11
+   [{'site': 65, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 388, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '1'), 'choice': 11}] 4.44e-10
+   [{'site': 65, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 398, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '4'), 'choice': 11}] 4.44e-10
+   [{'site': 65, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 10}] 4.44e-10
+   [{'site': 65, 'kind': 'DEPOLARIZE1', 'qubits': ('30',), 'choice': 0}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 14}] 4.44e-10
+   [{'site': 67, 'kind': 'DEPOLARIZE1', 'qubits': ('24',), 'choice': 0}, {'site': 414, 'kind': 'DEPOLARIZE2', 'qubits': ('3', '24'), 'choice': 12}] 4.44e-10
+   [{'site': 72, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '24'), 'choice': 0}, {'site': 414, 'kind': 'DEPOLARIZE2', 'qubits': ('3', '24'), 'choice': 12}] 2.84e-09
+   [{'site': 72, 'kind': 'DEPOLARIZE2', 'qubits': ('4', '24'), 'choice': 1}, {'site': 414, 'kind': 'DEPOLARIZE2', 'qubits': ('3', '24'), 'choice': 12}] 2.84e-09
+   [{'site': 73, 'kind': 'DEPOLARIZE1', 'qubits': ('24',), 'choice': 1}, {'site': 414, 'kind': 'DEPOLARIZE2', 'qubits': ('3', '24'), 'choice': 12}] 4.44e-10
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 4}, {'site': 146, 'kind': 'X_ERROR', 'qubits': ('36',), 'choice': 0}] 4.27e-08
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 4}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 4}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 13}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 4}, {'site': 148, 'kind': 'DEPOLARIZE2', 'qubits': ('33', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 4}, {'site': 157, 'kind': 'DEPOLARIZE2', 'qubits': ('23', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 4}, {'site': 163, 'kind': 'DEPOLARIZE2', 'qubits': ('32', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 4}, {'site': 258, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 4.44e-10
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 4}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 4}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 1}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 4}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 12}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 4}, {'site': 260, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 4.44e-10
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 4}, {'site': 301, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 4}, {'site': 302, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 4}, {'site': 388, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '1'), 'choice': 11}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 4}, {'site': 398, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '4'), 'choice': 11}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 4}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 10}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 4}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 14}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 9}, {'site': 146, 'kind': 'X_ERROR', 'qubits': ('36',), 'choice': 0}] 4.27e-08
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 9}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 9}, {'site': 147, 'kind': 'DEPOLARIZE2', 'qubits': ('25', '36'), 'choice': 13}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 9}, {'site': 148, 'kind': 'DEPOLARIZE2', 'qubits': ('33', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 9}, {'site': 157, 'kind': 'DEPOLARIZE2', 'qubits': ('23', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 9}, {'site': 163, 'kind': 'DEPOLARIZE2', 'qubits': ('32', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 9}, {'site': 258, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 4.44e-10
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 9}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 0}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 9}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 1}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 9}, {'site': 259, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 12}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 9}, {'site': 260, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 0}] 4.44e-10
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 9}, {'site': 301, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 9}, {'site': 302, 'kind': 'DEPOLARIZE1', 'qubits': ('36',), 'choice': 2}] 4.44e-10
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 9}, {'site': 388, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '1'), 'choice': 11}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 9}, {'site': 398, 'kind': 'DEPOLARIZE2', 'qubits': ('36', '4'), 'choice': 11}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 9}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 10}] 2.84e-09
+   [{'site': 79, 'kind': 'DEPOLARIZE2', 'qubits': ('30', '34'), 'choice': 9}, {'site': 440, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '36'), 'choice': 14}] 2.84e-09
+   [{'site': 142, 'kind': 'DEPOLARIZE2', 'qubits': ('33', '31'), 'choice': 1}, {'site': 404, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '5'), 'choice': 10}] 2.84e-09
+   [{'site': 149, 'kind': 'DEPOLARIZE2', 'qubits': ('19', '24'), 'choice': 13}, {'site': 414, 'kind': 'DEPOLARIZE2', 'qubits': ('3', '24'), 'choice': 12}] 2.84e-09
+   [{'site': 156, 'kind': 'DEPOLARIZE2', 'qubits': ('23', '31'), 'choice': 10}, {'site': 404, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '5'), 'choice': 10}] 2.84e-09
+   [{'site': 156, 'kind': 'DEPOLARIZE2', 'qubits': ('23', '31'), 'choice': 13}, {'site': 404, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '5'), 'choice': 10}] 2.84e-09
+   [{'site': 206, 'kind': 'DEPOLARIZE2', 'qubits': ('16', '9'), 'choice': 5}, {'site': 239, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '20'), 'choice': 9}] 2.84e-09
+   [{'site': 206, 'kind': 'DEPOLARIZE2', 'qubits': ('16', '9'), 'choice': 9}, {'site': 239, 'kind': 'DEPOLARIZE2', 'qubits': ('2', '20'), 'choice': 5}] 2.84e-09
+   [{'site': 383, 'kind': 'DEPOLARIZE2', 'qubits': ('23', '0'), 'choice': 6}, {'site': 404, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '5'), 'choice': 3}] 2.84e-09
+   [{'site': 383, 'kind': 'DEPOLARIZE2', 'qubits': ('23', '0'), 'choice': 6}, {'site': 414, 'kind': 'DEPOLARIZE2', 'qubits': ('3', '24'), 'choice': 0}] 2.84e-09
+   [{'site': 383, 'kind': 'DEPOLARIZE2', 'qubits': ('23', '0'), 'choice': 6}, {'site': 456, 'kind': 'DEPOLARIZE2', 'qubits': ('24', '5'), 'choice': 4}] 2.84e-09
+   [{'site': 397, 'kind': 'DEPOLARIZE2', 'qubits': ('21', '17'), 'choice': 2}, {'site': 418, 'kind': 'DEPOLARIZE2', 'qubits': ('9', '15'), 'choice': 6}] 2.84e-09
+   [{'site': 418, 'kind': 'DEPOLARIZE2', 'qubits': ('9', '15'), 'choice': 6}, {'site': 425, 'kind': 'DEPOLARIZE2', 'qubits': ('17', '30'), 'choice': 11}] 2.84e-09
+   [{'site': 418, 'kind': 'DEPOLARIZE2', 'qubits': ('9', '15'), 'choice': 6}, {'site': 436, 'kind': 'DEPOLARIZE2', 'qubits': ('14', '34'), 'choice': 6}] 2.84e-09
+   [{'site': 418, 'kind': 'DEPOLARIZE2', 'qubits': ('9', '15'), 'choice': 6}, {'site': 439, 'kind': 'DEPOLARIZE2', 'qubits': ('22', '11'), 'choice': 2}] 2.84e-09
+   [{'site': 418, 'kind': 'DEPOLARIZE2', 'qubits': ('9', '15'), 'choice': 6}, {'site': 446, 'kind': 'DEPOLARIZE2', 'qubits': ('33', '11'), 'choice': 12}] 2.84e-09
+   [{'site': 418, 'kind': 'DEPOLARIZE2', 'qubits': ('9', '15'), 'choice': 6}, {'site': 446, 'kind': 'DEPOLARIZE2', 'qubits': ('33', '11'), 'choice': 14}] 2.84e-09
+   [{'site': 418, 'kind': 'DEPOLARIZE2', 'qubits': ('9', '15'), 'choice': 6}, {'site': 459, 'kind': 'DEPOLARIZE2', 'qubits': ('34', '17'), 'choice': 12}] 2.84e-09
+   [{'site': 418, 'kind': 'DEPOLARIZE2', 'qubits': ('9', '15'), 'choice': 6}, {'site': 459, 'kind': 'DEPOLARIZE2', 'qubits': ('34', '17'), 'choice': 14}] 2.84e-09

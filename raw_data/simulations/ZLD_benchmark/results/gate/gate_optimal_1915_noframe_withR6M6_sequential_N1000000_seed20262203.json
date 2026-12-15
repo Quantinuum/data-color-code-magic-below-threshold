@@ -1,0 +1,30 @@
+{
+  "kind": "gate_1T_x1",
+  "case": "optimal_1915_noframe",
+  "code": "1915",
+  "resource": "state/optimal_1915_noframe.tsim",
+  "input": "native_plus",
+  "schedule": "sequential",
+  "p": 0.0008,
+  "noise": {
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1.0000000000000002e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "seed": 20262203,
+  "shots": 1000000,
+  "accepted": 773921,
+  "discard_rate": 0.22607900000000003,
+  "input_discard_rate": 0.08591000000000004,
+  "resource_discard_rate": 0.15338700000000005,
+  "scored_shots": 773921,
+  "logical_failures": 126,
+  "logical_error_rate": 0.0001628073149585035,
+  "interval95": [
+    0.00013562459712129405,
+    0.0001938398422303932
+  ],
+  "seconds": 121.22109179303516
+}

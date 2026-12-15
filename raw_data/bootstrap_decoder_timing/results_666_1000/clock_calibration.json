@@ -1,0 +1,14 @@
+{
+  "clock": "macOS clock_gettime_nsec_np(CLOCK_MONOTONIC_RAW=4)",
+  "empty_pair_ns": {
+    "count": 2000,
+    "min": 0.0,
+    "median": 0.0,
+    "mean": 14.1945,
+    "p95": 42.0,
+    "p99": 42.0,
+    "max": 1625.0
+  },
+  "warmup_pairs_omitted": 100,
+  "subtracted_from_samples": false
+}

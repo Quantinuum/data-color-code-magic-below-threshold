@@ -1,0 +1,30 @@
+{
+  "kind": "gate_1T_x1",
+  "case": "zld_1715_1r1",
+  "code": "1715",
+  "resource": "state/zld_1715_1r1.tsim",
+  "input": "native_plus",
+  "schedule": "sequential",
+  "p": 0.0008,
+  "noise": {
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1.0000000000000002e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "seed": 20262114,
+  "shots": 1000000,
+  "accepted": 727958,
+  "discard_rate": 0.272042,
+  "input_discard_rate": 0.063218,
+  "resource_discard_rate": 0.22296700000000003,
+  "scored_shots": 727958,
+  "logical_failures": 343,
+  "logical_error_rate": 0.0004711810296747889,
+  "interval95": [
+    0.00042264038721932735,
+    0.0005237658992478272
+  ],
+  "seconds": 107.34694379998837
+}

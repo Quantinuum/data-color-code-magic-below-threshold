@@ -1,0 +1,28 @@
+{
+  "file": "666_t_n_640_escalation_cap_1.json",
+  "sha256": "a1f2b894c3de8aec7cc43263ebb3395219b8f3c3fdf4737ab2126ceefcb915e3",
+  "size_bytes": 14578988,
+  "code": "666",
+  "num_t": 640,
+  "escalation_cap": 1,
+  "shots": 150,
+  "completed_shots": 138,
+  "aborted_shots": 12,
+  "decodes": 91837,
+  "warmup_rounds_forward": 2,
+  "length_counts": {
+    "644": 138,
+    "426": 1,
+    "248": 1,
+    "47": 1,
+    "373": 1,
+    "126": 1,
+    "336": 1,
+    "390": 1,
+    "402": 1,
+    "318": 1,
+    "14": 1,
+    "92": 1,
+    "193": 1
+  }
+}

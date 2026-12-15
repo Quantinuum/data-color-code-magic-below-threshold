@@ -1,0 +1,27 @@
+{
+  "kind": "state",
+  "case": "steane",
+  "code": "steane",
+  "circuit": "state/steane.tsim",
+  "p": 0.0008,
+  "noise": {
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "init_error_on_all_qubits": false,
+  "seed": 20260932,
+  "shots": 20000000,
+  "accepted": 19362709,
+  "discard_rate": 0.03186454999999999,
+  "logical_failures": 564,
+  "infidelity": 2.9128155569553828e-05,
+  "infidelity_interval95": [
+    2.677354195306203e-05,
+    3.16343567889701e-05
+  ],
+  "fallback_shots": 68568,
+  "source": "Emulator_simulations/Results_steane/steane_repo_helperinit_p8e-4_N20000000_seed20260932.json (evaluate_front_1715.py)"
+}

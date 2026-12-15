@@ -1,0 +1,137 @@
+{
+  "file": "666_t_n_640_escalation_cap_1.json",
+  "sha256": "5af44a82ab9465f2a5afe20bb1c30a1e0a2e8f59a2a960032e8ea0408415c966",
+  "size_bytes": 24402682,
+  "code": "666",
+  "num_t": 640,
+  "escalation_cap": 1,
+  "shots": 58,
+  "completed_shots": 53,
+  "aborted_shots": 5,
+  "decodes": 35352,
+  "warmup_rounds_forward": 2,
+  "length_counts": {
+    "644": 53,
+    "426": 1,
+    "248": 1,
+    "47": 1,
+    "373": 1,
+    "126": 1
+  },
+  "compile_and_link_ns": 73858328000,
+  "native_process_and_collection_ns": 8323425542,
+  "repeats": 3,
+  "warmup_shots": 58,
+  "decode_us": {
+    "count": 106056,
+    "min": 8.292,
+    "median": 15.5,
+    "mean": 31.849394914007696,
+    "p95": 35.21925,
+    "p99": 520.7225499999972,
+    "max": 6640.916
+  },
+  "completed_shot_decode_sum_ms": {
+    "count": 53,
+    "min": 9.888178,
+    "median": 18.861806,
+    "mean": 20.076156396226416,
+    "p95": 33.2598546,
+    "p99": 35.16485284,
+    "max": 35.501635
+  },
+  "completed_shot_elapsed_ms": {
+    "count": 159,
+    "min": 21.988292,
+    "median": 33.332875,
+    "mean": 34.706367201257855,
+    "p95": 48.06174999999999,
+    "p99": 50.445875,
+    "max": 50.469958
+  },
+  "shot_initialization_us": {
+    "count": 174,
+    "min": 2.25,
+    "median": 3.625,
+    "mean": 4.158310344827586,
+    "p95": 6.779399999999999,
+    "p99": 8.923640000000002,
+    "max": 14.167
+  },
+  "ambiguous_decodes": 84,
+  "ambiguity_involved_decodes": 84,
+  "ambiguous_shots": 42,
+  "escalated_decodes": 500,
+  "erased_decodes": 109,
+  "mismatching_decodes": 0,
+  "groups": {
+    "ambiguous_fallback": {
+      "decodes": 84,
+      "decode_us": {
+        "count": 252,
+        "min": 87.625,
+        "median": 209.5205,
+        "mean": 522.4907103174603,
+        "p95": 2180.13505,
+        "p99": 4883.235090000001,
+        "max": 5196.125
+      }
+    },
+    "escalated_rescue": {
+      "decodes": 391,
+      "decode_us": {
+        "count": 1173,
+        "min": 136.709,
+        "median": 1037.375,
+        "mean": 1251.0655456095483,
+        "p95": 2748.3665999999976,
+        "p99": 5755.883279999975,
+        "max": 6640.916
+      }
+    },
+    "in_budget": {
+      "decodes": 34852,
+      "decode_us": {
+        "count": 104556,
+        "min": 8.292,
+        "median": 15.5,
+        "mean": 16.69977776502544,
+        "p95": 29.375,
+        "p99": 46.042,
+        "max": 109.333
+      }
+    },
+    "no_explanation_fallback": {
+      "decodes": 25,
+      "decode_us": {
+        "count": 75,
+        "min": 146.541,
+        "median": 419.709,
+        "mean": 434.53225333333336,
+        "p95": 1045.6082,
+        "p99": 1397.95092,
+        "max": 1407.417
+      }
+    }
+  },
+  "shot_groups_ms": {
+    "with_ambiguity": {
+      "count": 42,
+      "min": 3.113794,
+      "median": 21.948859499999998,
+      "mean": 21.531945047619047,
+      "p95": 34.35433755,
+      "p99": 35.236095219999996,
+      "max": 35.501635
+    },
+    "without_ambiguity": {
+      "count": 16,
+      "min": 9.888178,
+      "median": 12.852359,
+      "mean": 13.878684,
+      "p95": 20.287102500000003,
+      "p99": 23.7078141,
+      "max": 24.562992
+    }
+  }
+}

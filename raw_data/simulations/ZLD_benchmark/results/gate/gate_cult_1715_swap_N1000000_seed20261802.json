@@ -1,0 +1,27 @@
+{
+  "kind": "gate_1T_x1",
+  "case": "cult_1715_swap",
+  "code": "1715",
+  "resource": "state/cult_1715_swap.tsim",
+  "input": "native_plus",
+  "p": 0.0008,
+  "noise": {
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1.0000000000000002e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "seed": 20261802,
+  "shots": 1000000,
+  "accepted": 622528,
+  "discard_rate": 0.37747200000000003,
+  "scored_shots": 622528,
+  "logical_failures": 513,
+  "logical_error_rate": 0.0008240593194201707,
+  "interval95": [
+    0.0007543088943465541,
+    0.000898520317904372
+  ],
+  "seconds": 293.1612388299545
+}

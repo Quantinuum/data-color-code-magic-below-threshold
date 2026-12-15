@@ -1,0 +1,30 @@
+{
+  "kind": "gate_1T_x1",
+  "case": "cult_1915_balanced_rotating",
+  "code": "1915",
+  "resource": "state/cult_1915_balanced_rotating.tsim",
+  "input": "native_plus",
+  "schedule": "sequential",
+  "p": 0.0008,
+  "noise": {
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1.0000000000000002e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "seed": 20262124,
+  "shots": 1000000,
+  "accepted": 480147,
+  "discard_rate": 0.519853,
+  "input_discard_rate": 0.08643699999999999,
+  "resource_discard_rate": 0.47428099999999995,
+  "scored_shots": 480147,
+  "logical_failures": 1135,
+  "logical_error_rate": 0.002363859401391657,
+  "interval95": [
+    0.002228469442795642,
+    0.0025053089106324596
+  ],
+  "seconds": 585.5693493790459
+}

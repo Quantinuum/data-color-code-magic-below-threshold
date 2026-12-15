@@ -1,0 +1,42 @@
+{
+  "kind": "state",
+  "case": "optimal_1915_noframe",
+  "code": "1915",
+  "circuit": "state/optimal_1915_noframe.tsim",
+  "p": 0.0008,
+  "noise": {
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1.0000000000000002e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "init_error_on_all_qubits": true,
+  "seed": 20262201,
+  "shots": 64000000,
+  "accepted": 54214681,
+  "discard_rate": 0.15289560937500002,
+  "logical_failures": 32,
+  "infidelity": 5.902460257951162e-07,
+  "infidelity_interval95": [
+    4.0372787862892324e-07,
+    8.332511739559363e-07
+  ],
+  "raw_accepted": 54214681,
+  "raw_failures": 1059524,
+  "raw_infidelity": 0.019543119694829525,
+  "raw_infidelity_interval95": [
+    0.019506289236370766,
+    0.019580001469692045
+  ],
+  "detected_accepted": 53155159,
+  "detected_failures": 2,
+  "detected_discard_rate": 0.16945064062500004,
+  "detected_infidelity": 3.7625698758609674e-08,
+  "detected_infidelity_interval95": [
+    4.556646707997943e-09,
+    1.3591695428350505e-07
+  ],
+  "fallback_shots": 0,
+  "seconds": 433.450249704998
+}

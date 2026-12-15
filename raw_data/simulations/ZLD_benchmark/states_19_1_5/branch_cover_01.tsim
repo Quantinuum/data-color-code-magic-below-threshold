@@ -1,0 +1,629 @@
+# FRONT-01__tag-p1full_nv_pr_a0_i0_f3k_g15_w4_exact_circuit.tsim from <workspace>/helios-emulator-2/New_states_19_1_5/FRONT-01__tag-p1full_nv_pr_a0_i0_f3k_g15_w4_exact_circuit.tsim
+# branch_1915_p1full_nv_pr_a0_i0_f3k_g15_w4 exact |T_L> circuit — imported from <workspace>/Documents/error-prop/agent_exercise/branch_cover_circuit/1915/phase1/sweep/branch_1915_p1full_nv_pr_a0_i0_f3k_g15_w4.qasm
+# QASM→tsim + data-qubit reorder to PCM convention. T-count=39.
+H 65
+H 62
+H 63
+H 64
+H 53
+H 54
+H 45
+H 46
+H 47
+H 48
+H 49
+H 34
+H 35
+H 36
+H 37
+H 38
+H 32
+H 29
+H 30
+H 31
+H 21
+H 22
+H 23
+H 24
+H 0
+H 4
+H 5
+H 8
+H 9
+H 10
+H 11
+H 13
+H 16
+H 17
+CX 46 58
+CX 38 50
+CX 21 40
+CX 24 41
+CX 29 18
+CX 22 12
+CX 0 25
+CX 17 14
+CX 9 6
+CX 5 3
+H 19
+CX 8 40
+CX 34 12
+CX 23 18
+CX 0 1
+CX 22 3
+CX 14 7
+CX 9 15
+CX 19 20
+CX 8 2
+CX 10 12
+CX 11 18
+CX 0 5
+X 3
+CX 4 2
+CX 8 12
+CX 13 10
+CX 16 18
+H 3
+CX 7 4
+CX 21 8
+CX 0 12
+CX 5 2
+CX 13 9
+CX 29 16
+CX 6 18
+S_DAG 3
+CX 8 40
+CX 21 10
+CX 23 13
+CX 0 25
+X 5
+X 9
+CX 18 39
+CX 16 14
+S_DAG 3
+H 29
+M 29
+CX 32 8
+CX 18 17
+CX 21 2
+CX 10 6
+CX 4 0
+X 13
+H 5
+H 9
+M 25
+X 16
+H 3
+M 40
+CX 30 8
+CX 18 39
+X 17
+CX 24 2
+CX 22 0
+CX 23 6
+X 10
+H 13
+S_DAG 5
+S_DAG 9
+H 21
+M 21
+H 16
+T_DAG 3
+CX 32 8
+CX 30 12
+H 17
+CX 0 18
+X 6
+H 10
+S_DAG 13
+S_DAG 5
+S_DAG 9
+S_DAG 16
+H 3
+M 39
+CX 8 11
+CX 12 15
+CX 30 2
+H 32
+M 32
+S_DAG 17
+CX 4 18
+H 6
+S_DAG 10
+S_DAG 13
+H 5
+H 9
+S_DAG 16
+S 3
+CX 34 15
+CX 11 41
+X 8
+CX 23 12
+CX 2 1
+H 30
+M 30
+S_DAG 17
+S_DAG 6
+S_DAG 10
+H 13
+T_DAG 5
+T_DAG 9
+H 16
+CX 11 7
+X 15
+CX 34 12
+H 8
+H 23
+M 23
+CX 22 1
+X 2
+H 17
+S_DAG 6
+H 10
+T_DAG 13
+H 5
+H 9
+T_DAG 16
+X 7
+CX 24 11
+H 15
+X 12
+S 8
+X 1
+H 2
+H 22
+M 22
+T_DAG 17
+H 6
+T_DAG 10
+H 13
+S 5
+S 9
+H 16
+H 34
+M 34
+H 7
+S_DAG 15
+H 12
+CX 11 18
+S_DAG 8
+H 1
+S_DAG 2
+H 17
+T_DAG 6
+H 10
+S 13
+S 16
+S_DAG 7
+S_DAG 15
+S_DAG 12
+CX 14 18
+H 8
+S_DAG 1
+S_DAG 2
+S 17
+H 6
+S 10
+S_DAG 7
+H 15
+S_DAG 12
+T 18
+T_DAG 8
+S_DAG 1
+H 2
+S 6
+CZ 20 10
+H 7
+T_DAG 15
+H 12
+CX 14 18
+H 8
+H 1
+T_DAG 2
+S_DAG 10
+T_DAG 7
+H 15
+T_DAG 12
+CX 24 14
+CX 11 18
+S 8
+T_DAG 1
+H 2
+H 10
+CX 11 41
+H 7
+S 15
+X 14
+H 12
+CX 4 18
+H 1
+S 2
+T 10
+X 11
+S 7
+H 14
+S 12
+CX 0 18
+X 4
+S 1
+H 10
+M 41
+H 11
+S_DAG 14
+CX 24 18
+X 0
+H 4
+S 10
+S_DAG 11
+X 18
+S_DAG 14
+H 0
+S_DAG 4
+H 24
+M 24
+S 10
+S_DAG 11
+H 18
+H 14
+S_DAG 0
+S_DAG 4
+H 10
+H 11
+S_DAG 18
+T_DAG 14
+S_DAG 0
+H 4
+X 10
+T_DAG 11
+H 14
+S_DAG 18
+H 0
+T_DAG 4
+CX 36 10
+H 11
+S 14
+H 18
+T_DAG 0
+H 4
+CX 10 42
+CX 54 10
+S 11
+T_DAG 18
+H 0
+S 4
+CX 47 10
+CZ 20 11
+H 18
+S 0
+CX 47 60
+CX 48 10
+S_DAG 11
+CZ 20 12
+S 18
+CZ 19 0
+CX 48 55
+CX 49 10
+H 11
+S_DAG 12
+CZ 20 13
+S_DAG 0
+CZ 19 1
+CX 49 56
+CX 10 52
+T 11
+H 12
+S_DAG 13
+CZ 20 14
+H 0
+S_DAG 1
+CZ 19 2
+CX 49 59
+CX 53 52
+CX 54 10
+H 11
+T 12
+H 13
+S_DAG 14
+CZ 20 15
+T 0
+H 1
+S_DAG 2
+CZ 19 3
+CX 10 61
+S 11
+H 12
+T 13
+H 14
+S_DAG 15
+CZ 20 16
+H 0
+T 1
+H 2
+S_DAG 3
+CZ 19 4
+CX 65 61
+CX 62 61
+S 12
+H 13
+T 14
+H 15
+S_DAG 16
+CZ 20 17
+S 11
+S 0
+H 1
+T 2
+H 3
+S_DAG 4
+CZ 19 5
+CX 64 61
+S 13
+H 14
+T 15
+H 16
+S_DAG 17
+CZ 20 18
+S 12
+H 11
+S 1
+H 2
+T 3
+H 4
+S_DAG 5
+CZ 19 6
+S 0
+S 14
+H 15
+T 16
+H 17
+S_DAG 18
+S 13
+H 12
+X 11
+S 2
+H 3
+T 4
+H 5
+S_DAG 6
+CZ 19 7
+S 1
+H 0
+CX 11 26
+S 15
+H 16
+T 17
+H 18
+S 14
+H 13
+X 12
+S 3
+H 4
+T 5
+H 6
+S_DAG 7
+CZ 19 8
+S 2
+H 1
+X 0
+CX 31 11
+CX 12 26
+S 16
+H 17
+T 18
+S 15
+H 14
+X 13
+CX 0 27
+S 4
+H 5
+T 6
+H 7
+S_DAG 8
+CZ 19 9
+S 3
+H 2
+X 1
+CX 46 11
+CX 12 43
+CX 31 33
+S 17
+H 18
+S 16
+H 15
+X 14
+CX 13 27
+CX 1 28
+S 5
+H 6
+T 7
+H 8
+S_DAG 9
+CX 19 20
+S 4
+H 3
+X 2
+CX 11 61
+CX 48 12
+CX 31 0
+CX 14 26
+S 18
+S 17
+H 16
+X 15
+CX 36 13
+S 6
+H 7
+T 8
+H 9
+M 20
+H 19
+M 19
+S 5
+H 4
+X 3
+CX 49 12
+CX 35 14
+CX 37 13
+CX 38 0
+CX 31 2
+CX 15 26
+S 18
+H 17
+X 16
+CX 3 28
+S 7
+H 8
+T 9
+S 6
+H 5
+X 4
+CX 12 52
+CX 49 13
+CX 37 51
+CX 38 1
+CX 14 42
+CX 0 44
+CX 35 16
+CX 15 27
+H 18
+X 17
+CX 31 3
+S 8
+H 9
+S 7
+H 6
+X 5
+CX 49 56
+CX 45 44
+CX 1 43
+CX 38 2
+CX 37 15
+CX 17 26
+CX 4 27
+X 18
+S 9
+S_DAG 8
+H 7
+X 6
+CX 49 57
+CX 14 44
+CX 48 15
+CX 2 43
+CX 37 3
+CX 4 28
+CX 6 27
+S 9
+H 8
+X 7
+M 56
+CX 49 0
+CX 48 55
+CX 46 14
+CX 15 52
+CX 1 44
+CX 37 5
+CX 38 4
+CX 17 28
+CX 36 6
+CX 31 7
+H 9
+X 8
+CX 53 52
+CX 16 44
+CX 49 4
+CX 38 50
+CX 35 17
+CX 37 6
+CX 18 28
+CX 8 26
+X 9
+M 55
+CX 49 57
+CX 46 16
+CX 5 44
+H 38
+M 38
+CX 6 42
+CX 35 18
+CX 36 9
+CX 8 27
+M 26
+M 50
+H 53
+M 53
+CX 49 59
+CX 47 16
+CX 45 44
+CX 6 43
+CX 7 42
+CX 8 28
+M 27
+H 35
+M 35
+H 36
+M 36
+M 57
+CX 16 61
+CX 47 17
+CX 46 7
+CX 18 42
+CX 9 43
+CX 31 8
+M 28
+H 45
+M 45
+M 59
+CX 62 61
+CX 46 58
+CX 47 6
+CX 37 8
+CX 31 33
+CX 63 61
+H 46
+M 46
+CX 47 7
+CX 48 6
+CX 37 51
+CX 8 42
+H 31
+M 31
+M 33
+M 58
+H 62
+M 62
+CX 65 63
+CX 18 61
+CX 6 52
+H 37
+M 37
+CX 8 43
+M 42
+H 48
+M 48
+M 51
+CX 54 52
+CX 6 61
+CX 8 44
+M 43
+CX 63 61
+M 52
+CX 47 8
+M 44
+H 54
+M 54
+CX 64 61
+CX 47 60
+CX 49 8
+H 63
+M 63
+H 47
+M 47
+CX 8 61
+H 49
+M 49
+M 60
+H 64
+M 64
+M 61
+H 65
+M 65

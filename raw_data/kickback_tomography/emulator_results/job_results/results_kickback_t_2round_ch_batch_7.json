@@ -1,0 +1,17 @@
+{
+  "label": "T-state 2-round CH batch 7",
+  "total_shots": 10000,
+  "accepted": 8456,
+  "discard_rate": 0.15439999999999998,
+  "acceptance_rate": 0.8456,
+  "correct": 8456,
+  "errors": 0,
+  "fidelity": 1.0,
+  "logical_error_rate": 0.0,
+  "cult_detector_failure_rate": 0.014290693621470896,
+  "progressive": {
+    "prep+syn": 8607,
+    "prep+syn+cult": 8484,
+    "all": 8456
+  }
+}

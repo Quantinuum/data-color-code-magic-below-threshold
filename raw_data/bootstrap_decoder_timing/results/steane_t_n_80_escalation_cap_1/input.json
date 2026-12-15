@@ -1,0 +1,17 @@
+{
+  "file": "steane_t_n_80_escalation_cap_1.json",
+  "sha256": "fadf67427d080504030dac7674b4201b0df1e90e5816f53fd6260dcbaff43eba",
+  "size_bytes": 57293882,
+  "code": "steane",
+  "num_t": 80,
+  "escalation_cap": 1,
+  "shots": 1000,
+  "completed_shots": 999,
+  "aborted_shots": 1,
+  "decodes": 82972,
+  "warmup_rounds_forward": 1,
+  "length_counts": {
+    "83": 999,
+    "55": 1
+  }
+}

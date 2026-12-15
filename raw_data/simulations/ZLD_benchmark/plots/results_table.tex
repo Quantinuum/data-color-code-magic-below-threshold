@@ -1,0 +1,42 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,landscape,margin=1.4cm]{geometry}
+\usepackage{booktabs,array}
+\pagestyle{empty}
+\begin{document}
+\begin{center}
+{\large Full Clifford$+T$ circuits (symft): $|T\rangle_L$ state vs.\ single-$T$ gate, $p = 8\times10^{-4}$}\\[4pt]
+{\small Gate: native $|+\rangle_L$ input prepared first, $|T\rangle_L$ resource afterwards (sequential schedule); teleportation $\times 1$.}\\[8pt]
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l l r r l r r r r r r}
+\toprule
+ & \multicolumn{3}{c}{State} & \multicolumn{7}{c}{Gate} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-11}
+Case & Infidelity [95\% CI] (fails) & Discard (\%) & $\Lambda$ & Error [95\% CI] (fails) & Discard (\%) & Input (\%) & $|T\rangle_L$ (\%) & Predicted (\%) & Gate$-$state & $\Lambda$ \\
+\midrule
+Steane & $3.70\,[3.43, 3.98]\times10^{-5}$ (712) & 3.73 & 1.0 & $1.30\,[1.23, 1.37]\times10^{-3}$ (1240) & 4.48 & 0.81 & 3.70 & 4.51 & 0.75 & 1.00 \\
+\midrule
+\multicolumn{11}{l}{\textit{$[\![17,1,5]\!]$}} \\
+ZLD 1r1 & $5.15\,[4.54, 5.82]\times10^{-6}$ (256) & 22.29 & 7.2 & $4.71\,[4.23, 5.24]\times10^{-4}$ (343) & 27.20 & 6.32 & 22.30 & 27.20 & 4.92 & 2.76 \\
+ZLD 2r2 & \textbf{$1.23\,[0.69, 2.02]\times10^{-6}$ (15)} & 38.85 & \textbf{30.1} & $1.67\,[1.57, 1.78]\times10^{-3}$ (958) & 42.71 & 6.30 & 38.86 & 42.70 & 3.85 & 0.78 \\
+Branch cover 02 & $2.72\,[2.28, 3.22]\times10^{-6}$ (136) & 21.94 & 13.6 & $5.08\,[4.58, 5.63]\times10^{-4}$ (372) & 26.83 & 6.31 & 21.91 & 26.86 & 4.89 & 2.55 \\
+Branch cover 09 & $1.76\,[1.41, 2.17]\times10^{-6}$ (86) & 23.57 & 21.0 & \textbf{$3.55\,[3.12, 4.01]\times10^{-4}$ (254)} & 28.40 & 6.30 & 23.58 & 28.38 & 4.83 & \textbf{3.66} \\
+Cultivation & $2.11\,[1.40, 3.05]\times10^{-6}$ (28) & 33.61 & 17.5 & $1.52\,[1.43, 1.62]\times10^{-3}$ (949) & 37.74 & 6.29 & 33.56 & 37.79 & 4.13 & 0.85 \\
+\midrule
+\multicolumn{11}{l}{\textit{$[\![19,1,5]\!]$}} \\
+ZLD 1r1 & $4.70\,[3.98, 5.53]\times10^{-6}$ (148) & 21.34 & 7.9 & $4.54\,[4.06, 5.06]\times10^{-4}$ (326) & 28.17 & 8.65 & 21.36 & 28.15 & 6.82 & 2.86 \\
+ZLD 1r1 swap & $4.50\,[3.53, 5.66]\times10^{-6}$ (73) & 18.88 & 8.2 & \textbf{$3.49\,[3.08, 3.94]\times10^{-4}$ (259)} & 25.86 & 8.61 & 18.86 & 25.86 & 6.98 & \textbf{3.72} \\
+ZLD 2r2 & $3.46\,[1.58, 6.56]\times10^{-7}$ (9) & 34.92 & 107.0 & $1.54\,[1.44, 1.64]\times10^{-3}$ (915) & 40.60 & 8.62 & 34.99 & 40.53 & 5.69 & 0.84 \\
+ZLD 2r2 swap & \textbf{$1.45\,[0.18, 5.24]\times10^{-7}$ (2)} & 31.02 & \textbf{255.1} & $1.04\,[0.96, 1.12]\times10^{-3}$ (654) & 36.97 & 8.60 & 31.02 & 36.95 & 5.95 & 1.25 \\
+Branch cover 01 & $3.40\,[2.51, 4.49]\times10^{-6}$ (49) & 27.87 & 10.9 & $8.95\,[8.24, 9.70]\times10^{-4}$ (589) & 34.17 & 8.65 & 27.93 & 34.11 & 6.30 & 1.45 \\
+Cultivation & $3.80\,[1.04, 9.74]\times10^{-7}$ (4) & 47.42 & 97.2 & $2.36\,[2.23, 2.51]\times10^{-3}$ (1135) & 51.99 & 8.64 & 47.43 & 51.96 & 4.57 & 0.55 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\vspace{4pt}
+{\footnotesize
+\textbf{Columns.} Gate \emph{Input} and \emph{$|T\rangle_L$}: discard of the same gate shots from the $|+\rangle_L$ input checks alone and from the $|T\rangle_L$ resource checks alone.
+\emph{Predicted} = 1 $-$ (1 $-$ Input)(1 $-$ State discard). \emph{Gate$-$state}: gate discard minus state discard (percentage points).
+$\Lambda$ = Steane value / case value, separately for state infidelity and gate error. Bold: best per code.
+Intervals are 95\% Clopper--Pearson. Every qubit carries initialisation error.\par}
+\end{document}

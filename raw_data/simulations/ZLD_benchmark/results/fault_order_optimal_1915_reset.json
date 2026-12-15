@@ -1,0 +1,117 @@
+{
+ "case": "optimal_1915_reset",
+ "p": 0.0008,
+ "fault_sites": 575,
+ "single_faults_tested": 3101,
+ "single_faults_causing_accepted_failure": [],
+ "noisy_shots": 64000000,
+ "failing_configurations": 12,
+ "faults_per_failing_configuration": {
+  "2": 5,
+  "3": 6,
+  "4": 1
+ },
+ "minimal_failing_subset_sizes": {
+  "2": 5,
+  "3": 6,
+  "4": 1
+ },
+ "distinct_minimal_failing_pairs": [
+  [
+   {
+    "site": 47,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "30",
+     "32"
+    ],
+    "choice": 6
+   },
+   {
+    "site": 259,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "2",
+     "36"
+    ],
+    "choice": 13
+   }
+  ],
+  [
+   {
+    "site": 49,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "24",
+     "32"
+    ],
+    "choice": 13
+   },
+   {
+    "site": 146,
+    "kind": "X_ERROR",
+    "qubits": [
+     "36"
+    ],
+    "choice": 0
+   }
+  ],
+  [
+   {
+    "site": 65,
+    "kind": "DEPOLARIZE1",
+    "qubits": [
+     "30"
+    ],
+    "choice": 0
+   },
+   {
+    "site": 146,
+    "kind": "X_ERROR",
+    "qubits": [
+     "36"
+    ],
+    "choice": 0
+   }
+  ],
+  [
+   {
+    "site": 79,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "30",
+     "34"
+    ],
+    "choice": 9
+   },
+   {
+    "site": 146,
+    "kind": "X_ERROR",
+    "qubits": [
+     "36"
+    ],
+    "choice": 0
+   }
+  ],
+  [
+   {
+    "site": 79,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "30",
+     "34"
+    ],
+    "choice": 9
+   },
+   {
+    "site": 259,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "2",
+     "36"
+    ],
+    "choice": 12
+   }
+  ]
+ ]
+}

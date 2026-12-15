@@ -1,0 +1,289 @@
+{
+ "schema": "guppy-qec.mirror-frontier-replay-timing.v1",
+ "code": "steane",
+ "window_size_blocks": 3,
+ "dem": "guppy_qec.dems.get_t_sequence_dem(code, s_gate_schedule, num_leading_blocks), default error rates",
+ "decoder": "qldpc.decoders.<decoder_spec>(...).build_observable_decoder via guppy_qec.decoders.decode_t_sequence_windows",
+ "timing_definition": "wall-clock time of each decode_observables call (time.perf_counter_ns); window DEM and decoder construction excluded; one untimed warm-up decode per built decoder. decode_ms_per_t = per-shot decode total / number of T injections.",
+ "concurrent_processes": 1,
+ "chunk_size": 10,
+ "limit": null,
+ "appended_utc": [],
+ "per_call_times_file": "steane_window3_bp_osd_replay_timing_call_ms.npz",
+ "environment": {
+  "python": "3.13.14",
+  "machine": "arm64",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "qldpc": "0.4.1",
+  "backends": {
+   "frontier": "0.1.0",
+   "tesseract-decoder": "0.1.1.dev20260910235247",
+   "ldpc": "2.4.1"
+  }
+ },
+ "results": {
+  "n_t_40": {
+   "inputs": [
+    {
+     "file": "steane_t_n_40_escalation_cap_1.json",
+     "sha256": "e566a9237d6ec232aab392c0cbe9fe7de69b41b261fae1c6a8e2857e375deb3c",
+     "completed_shots": 1996,
+     "previously_decoded": 0
+    }
+   ],
+   "completed_shots": 1996,
+   "online_errors": 33,
+   "bootstrap_replay_agree": 1996,
+   "decoders": {
+    "bp_osd": {
+     "decoder_spec": {
+      "qldpc_decoder": "bp_osd",
+      "kwargs": {}
+     },
+     "agree": 1773,
+     "final_only": 1,
+     "earlier": 222,
+     "errors_low": 25,
+     "errors_high": 247,
+     "error_per_t_low": 0.00031312625250501,
+     "error_per_t_high": 0.003093687374749499,
+     "decode_calls": 85828,
+     "decode_ms_per_call": {
+      "median": 0.019208,
+      "mean": 0.03525817892762269,
+      "p05": 0.018583,
+      "p95": 0.04175,
+      "p99": 0.06267115999999881,
+      "min": 0.017375,
+      "max": 2.124042
+     },
+     "decode_ms_per_shot": {
+      "median": 0.9115995000000001,
+      "mean": 1.5161016938877756,
+      "p05": 0.8126165000000001,
+      "p95": 4.3157397500000005,
+      "p99": 7.304464049999998,
+      "min": 0.7970410000000001,
+      "max": 9.03517
+     },
+     "decode_ms_per_t": {
+      "median": 0.0227899875,
+      "mean": 0.037902542347194396,
+      "p05": 0.0203154125,
+      "p95": 0.10789349375,
+      "p99": 0.18261160124999995,
+      "min": 0.019926025000000003,
+      "max": 0.22587925000000003
+     },
+     "distinct_window_models": 16,
+     "window_model_detectors": [
+      3,
+      6,
+      9
+     ],
+     "window_model_error_mechanisms": [
+      7,
+      63,
+      175
+     ],
+     "batches": [
+      {
+       "run_utc": "2026-11-18T16:46:14Z",
+       "inputs": [
+        {
+         "file": "steane_t_n_40_escalation_cap_1.json",
+         "sha256": "e566a9237d6ec232aab392c0cbe9fe7de69b41b261fae1c6a8e2857e375deb3c",
+         "completed_shots": 1996,
+         "previously_decoded": 0
+        }
+       ],
+       "shots": 1996,
+       "concurrent_processes": 1,
+       "decode_ms_per_call": {
+        "median": 0.019208,
+        "mean": 0.03525817892762269,
+        "p05": 0.018583,
+        "p95": 0.04175,
+        "p99": 0.06267115999999881,
+        "min": 0.017375,
+        "max": 2.124042
+       },
+       "replay_wall_s": 9.381358416983858,
+       "model_and_decoder_builds_ms_total_all_workers": 6170.141333132051
+      }
+     ]
+    }
+   }
+  },
+  "n_t_80": {
+   "inputs": [
+    {
+     "file": "steane_t_n_80_escalation_cap_1.json",
+     "sha256": "fadf67427d080504030dac7674b4201b0df1e90e5816f53fd6260dcbaff43eba",
+     "completed_shots": 999,
+     "previously_decoded": 0
+    }
+   ],
+   "completed_shots": 999,
+   "online_errors": 34,
+   "bootstrap_replay_agree": 999,
+   "decoders": {
+    "bp_osd": {
+     "decoder_spec": {
+      "qldpc_decoder": "bp_osd",
+      "kwargs": {}
+     },
+     "agree": 786,
+     "final_only": 0,
+     "earlier": 213,
+     "errors_low": 22,
+     "errors_high": 235,
+     "error_per_t_low": 0.0002752752752752753,
+     "error_per_t_high": 0.0029404404404404405,
+     "decode_calls": 82917,
+     "decode_ms_per_call": {
+      "median": 0.019208,
+      "mean": 0.03460529500584922,
+      "p05": 0.018667,
+      "p95": 0.041833,
+      "p99": 0.056535279999999855,
+      "min": 0.017208,
+      "max": 1.951083
+     },
+     "decode_ms_per_shot": {
+      "median": 1.81688,
+      "mean": 2.872239485485485,
+      "p05": 1.6099944999999998,
+      "p95": 6.941293899999999,
+      "p99": 9.970049600000001,
+      "min": 1.544495,
+      "max": 13.588419
+     },
+     "decode_ms_per_t": {
+      "median": 0.022711000000000002,
+      "mean": 0.03590299356856856,
+      "p05": 0.02012493125,
+      "p95": 0.08676617375,
+      "p99": 0.12462562,
+      "min": 0.0193061875,
+      "max": 0.1698552375
+     },
+     "distinct_window_models": 0,
+     "window_model_detectors": [],
+     "window_model_error_mechanisms": [],
+     "batches": [
+      {
+       "run_utc": "2026-11-18T16:46:14Z",
+       "inputs": [
+        {
+         "file": "steane_t_n_80_escalation_cap_1.json",
+         "sha256": "fadf67427d080504030dac7674b4201b0df1e90e5816f53fd6260dcbaff43eba",
+         "completed_shots": 999,
+         "previously_decoded": 0
+        }
+       ],
+       "shots": 999,
+       "concurrent_processes": 1,
+       "decode_ms_per_call": {
+        "median": 0.019208,
+        "mean": 0.03460529500584922,
+        "p05": 0.018667,
+        "p95": 0.041833,
+        "p99": 0.056535279999999855,
+        "min": 0.017208,
+        "max": 1.951083
+       },
+       "replay_wall_s": 3.0475316250231117,
+       "model_and_decoder_builds_ms_total_all_workers": 0
+      }
+     ]
+    }
+   }
+  },
+  "n_t_160": {
+   "inputs": [
+    {
+     "file": "steane_t_n_160_escalation_cap_1.json",
+     "sha256": "132bf2d43d354f5b43df424aebfd7484409d65c556f0538d50318cf56fd969dd",
+     "completed_shots": 497,
+     "previously_decoded": 0
+    }
+   ],
+   "completed_shots": 497,
+   "online_errors": 31,
+   "bootstrap_replay_agree": 497,
+   "decoders": {
+    "bp_osd": {
+     "decoder_spec": {
+      "qldpc_decoder": "bp_osd",
+      "kwargs": {}
+     },
+     "agree": 300,
+     "final_only": 0,
+     "earlier": 197,
+     "errors_low": 13,
+     "errors_high": 210,
+     "error_per_t_low": 0.00016348088531187123,
+     "error_per_t_high": 0.002640845070422535,
+     "decode_calls": 81011,
+     "decode_ms_per_call": {
+      "median": 0.019,
+      "mean": 0.03841827201244275,
+      "p05": 0.018625,
+      "p95": 0.041875,
+      "p99": 1.5785326999999996,
+      "min": 0.017875,
+      "max": 2.470791
+     },
+     "decode_ms_per_shot": {
+      "median": 6.414624,
+      "mean": 6.262178338028169,
+      "p05": 3.2146693999999996,
+      "p95": 12.8098058,
+      "p99": 15.135183720000011,
+      "min": 3.078882,
+      "max": 23.019248
+     },
+     "decode_ms_per_t": {
+      "median": 0.0400914,
+      "mean": 0.03913861461267605,
+      "p05": 0.020091683749999995,
+      "p95": 0.08006128625,
+      "p99": 0.09459489825000007,
+      "min": 0.0192430125,
+      "max": 0.1438703
+     },
+     "distinct_window_models": 0,
+     "window_model_detectors": [],
+     "window_model_error_mechanisms": [],
+     "batches": [
+      {
+       "run_utc": "2026-11-18T16:46:14Z",
+       "inputs": [
+        {
+         "file": "steane_t_n_160_escalation_cap_1.json",
+         "sha256": "132bf2d43d354f5b43df424aebfd7484409d65c556f0538d50318cf56fd969dd",
+         "completed_shots": 497,
+         "previously_decoded": 0
+        }
+       ],
+       "shots": 497,
+       "concurrent_processes": 1,
+       "decode_ms_per_call": {
+        "median": 0.019,
+        "mean": 0.03841827201244275,
+        "p05": 0.018625,
+        "p95": 0.041875,
+        "p99": 1.5785326999999996,
+        "min": 0.017875,
+        "max": 2.470791
+       },
+       "replay_wall_s": 3.2766954579856247,
+       "model_and_decoder_builds_ms_total_all_workers": 0
+      }
+     ]
+    }
+   }
+  }
+ }
+}

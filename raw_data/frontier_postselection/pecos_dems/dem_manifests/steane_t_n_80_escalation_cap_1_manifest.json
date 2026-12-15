@@ -1,0 +1,62 @@
+{
+  "artifact": "su2_mirror_t_sequence_pecos_per_shot_dems",
+  "generated_at": "2026-12-10T23:44:45.966761+00:00",
+  "command": "build_dems.py ../incoming/dec10/steane_t_n_40_escalation_cap_1.json ../incoming/dec10/steane_t_n_80_escalation_cap_1.json ../incoming/dec10/steane_t_n_160_escalation_cap_1.json ../incoming/dec10/488_t_n_40_escalation_cap_1.json ../incoming/dec10/666_t_n_40_escalation_cap_1.json ../incoming/dec10/488_t_n_80_escalation_cap_1.json ../incoming/dec10/666_t_n_80_escalation_cap_1.json ../incoming/dec10/488_t_n_160_escalation_cap_1.json ../incoming/dec10/666_t_n_160_escalation_cap_1.json ../incoming/dec10/666_t_n_320_escalation_cap_1.json ../incoming/dec10/666_t_n_640_escalation_cap_1.json --output-root dems_memory_noise --workers 56",
+  "input": {
+    "path": "<workspace>/swarm-decoding/decoding-swarm/incoming/dec10/steane_t_n_80_escalation_cap_1.json",
+    "sha256": "fadf67427d080504030dac7674b4201b0df1e90e5816f53fd6260dcbaff43eba"
+  },
+  "code": "steane",
+  "guppy_qec_revision": "64da310e",
+  "num_t": 80,
+  "recorded_escalation_cap": 1,
+  "shots": 999,
+  "aborted_shots": [
+    [
+      4988480,
+      139
+    ]
+  ],
+  "noise": {
+    "p1": 2.5e-05,
+    "p2": 0.0008,
+    "p_meas": 0.0008,
+    "p_prep": 0.0008,
+    "p_idle_z_linear_rate": 0.000189,
+    "idle_after_2q_duration": 1.0,
+    "profile": "memory verified_once PECOS model",
+    "placement": {
+      "p_prep": "X flip after every reset",
+      "p1": "1-qubit depolarizing after every non-virtual 1-qubit gate",
+      "p2": "2-qubit depolarizing after CX, CZ, SQRT_ZZ",
+      "p_meas": "classical flip of every measurement",
+      "idle": "traced idles stripped, then a duration-1 idle on both operands after every two-qubit gate, with Z probability p_idle_z_linear_rate per unit time",
+      "virtual": "S, S_DAG and Z are noiseless (Helios virtual RZ), as in the kit"
+    }
+  },
+  "model": [
+    "Each repeat-until-success preparation is its first, accepted attempt: verification measurements are detectors that read 0.",
+    "Each |T> preparation is its Clifford proxy (same gates, non-Clifford angles doubled).",
+    "Preparations are recorded from guppy_qec at the job's revision; the T-sequence logic, PECOS call and mechanism merging are the Steane kit's (qec-window-decoders a2ec412).",
+    "Gates follow the logical program (one tick per gate); native-gate decompositions are not modelled."
+  ],
+  "checks": [
+    "every detector reads 0 in the noiseless circuit and never fires in 64 noiseless samples",
+    "merged mechanisms match PECOS's own DEM text",
+    "replay_ok: the recorded outcome is reproduced from the final read-out and live flip"
+  ],
+  "packages": {
+    "pecos-rslib": "0.11.0.dev0",
+    "stim": "1.16.0",
+    "numpy": "2.5.3"
+  },
+  "num_detectors": 652,
+  "num_observables": 83,
+  "mechanisms_min_max": [
+    15741,
+    15829
+  ],
+  "max_pecos_rounding_gap": 4.984375605327634e-07,
+  "replay_failures": 0,
+  "dem_seconds_total": 11721.09279920056
+}

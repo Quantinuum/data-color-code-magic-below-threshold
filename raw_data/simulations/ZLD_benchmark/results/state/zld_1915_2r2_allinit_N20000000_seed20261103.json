@@ -1,0 +1,27 @@
+{
+  "kind": "state",
+  "case": "zld_1915_2r2",
+  "code": "1915",
+  "circuit": "state/zld_1915_2r2.tsim",
+  "p": 0.0008,
+  "noise": {
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "init_error_on_all_qubits": true,
+  "seed": 20261103,
+  "shots": 20000000,
+  "accepted": 13017930,
+  "discard_rate": 0.3491035,
+  "logical_failures": 4,
+  "infidelity": 3.0726851350406706e-07,
+  "infidelity_interval95": [
+    8.372033446061582e-08,
+    7.867292435058341e-07
+  ],
+  "fallback_shots": 4,
+  "source": "Emulator_simulations/Results_front_1915/ZLD_1915_2r2_init_all_20M.json (evaluate_front_1715.py)"
+}

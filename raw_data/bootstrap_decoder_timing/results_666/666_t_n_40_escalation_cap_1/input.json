@@ -1,0 +1,30 @@
+{
+  "file": "666_t_n_40_escalation_cap_1.json",
+  "sha256": "43fa27260c7fa1db3a0fbd5e7b192e956a1fb795e1876788688719c348571c3a",
+  "size_bytes": 61314165,
+  "code": "666",
+  "num_t": 40,
+  "escalation_cap": 1,
+  "shots": 2000,
+  "completed_shots": 1983,
+  "aborted_shots": 17,
+  "decodes": 87677,
+  "warmup_rounds_forward": 2,
+  "length_counts": {
+    "44": 1983,
+    "32": 2,
+    "34": 2,
+    "27": 1,
+    "12": 1,
+    "39": 2,
+    "30": 1,
+    "2": 1,
+    "18": 1,
+    "21": 1,
+    "8": 1,
+    "41": 1,
+    "5": 1,
+    "26": 1,
+    "25": 1
+  }
+}

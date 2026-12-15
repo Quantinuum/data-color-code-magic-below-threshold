@@ -1,0 +1,206 @@
+{
+  "artifact": "su2_mirror_t_sequence_pecos_per_shot_dems",
+  "generated_at": "2026-12-11T01:41:31.583393+00:00",
+  "command": "build_dems.py ../incoming/dec10/488_t_n_40_escalation_cap_1.json ../incoming/dec10/488_t_n_80_escalation_cap_1.json ../incoming/dec10/488_t_n_160_escalation_cap_1.json --output-root dems_memory_noise --workers 64",
+  "input": {
+    "path": "<workspace>/swarm-decoding/decoding-swarm/incoming/dec10/488_t_n_80_escalation_cap_1.json",
+    "sha256": "e59528f8b27785ed8ac5ea2fe055825ae7fdd9f74ee8b79ca68c95955ee49247"
+  },
+  "code": "color_488_d5",
+  "guppy_qec_revision": "d623ae59p",
+  "num_t": 80,
+  "recorded_escalation_cap": 1,
+  "shots": 963,
+  "aborted_shots": [
+    [
+      5107382,
+      36
+    ],
+    [
+      5107382,
+      44
+    ],
+    [
+      5107382,
+      104
+    ],
+    [
+      5107382,
+      131
+    ],
+    [
+      5107382,
+      215
+    ],
+    [
+      5107382,
+      221
+    ],
+    [
+      5107382,
+      259
+    ],
+    [
+      5107382,
+      263
+    ],
+    [
+      5107382,
+      278
+    ],
+    [
+      5107382,
+      281
+    ],
+    [
+      5107382,
+      287
+    ],
+    [
+      5107382,
+      328
+    ],
+    [
+      5107382,
+      338
+    ],
+    [
+      5107382,
+      371
+    ],
+    [
+      5107382,
+      381
+    ],
+    [
+      5107382,
+      394
+    ],
+    [
+      5107382,
+      396
+    ],
+    [
+      5107382,
+      434
+    ],
+    [
+      5107382,
+      436
+    ],
+    [
+      5107382,
+      441
+    ],
+    [
+      5107382,
+      469
+    ],
+    [
+      5107382,
+      496
+    ],
+    [
+      5107382,
+      497
+    ],
+    [
+      5107382,
+      506
+    ],
+    [
+      5107382,
+      525
+    ],
+    [
+      5107382,
+      629
+    ],
+    [
+      5107382,
+      687
+    ],
+    [
+      5107382,
+      743
+    ],
+    [
+      5107382,
+      744
+    ],
+    [
+      5107382,
+      821
+    ],
+    [
+      5107382,
+      865
+    ],
+    [
+      5107382,
+      892
+    ],
+    [
+      5107382,
+      931
+    ],
+    [
+      5107382,
+      934
+    ],
+    [
+      5107382,
+      971
+    ],
+    [
+      5107382,
+      972
+    ],
+    [
+      5107382,
+      999
+    ]
+  ],
+  "noise": {
+    "p1": 2.5e-05,
+    "p2": 0.0008,
+    "p_meas": 0.0008,
+    "p_prep": 0.0008,
+    "p_idle_z_linear_rate": 0.000189,
+    "idle_after_2q_duration": 1.0,
+    "profile": "memory verified_once PECOS model",
+    "placement": {
+      "p_prep": "X flip after every reset",
+      "p1": "1-qubit depolarizing after every non-virtual 1-qubit gate",
+      "p2": "2-qubit depolarizing after CX, CZ, SQRT_ZZ",
+      "p_meas": "classical flip of every measurement",
+      "idle": "traced idles stripped, then a duration-1 idle on both operands after every two-qubit gate, with Z probability p_idle_z_linear_rate per unit time",
+      "virtual": "S, S_DAG and Z are noiseless (Helios virtual RZ), as in the kit"
+    }
+  },
+  "model": [
+    "Each repeat-until-success preparation is its first, accepted attempt: verification measurements are detectors that read 0.",
+    "Each |T> preparation is its Clifford proxy (same gates, non-Clifford angles doubled).",
+    "Preparations are recorded from guppy_qec at the job's revision; the T-sequence logic, PECOS call and mechanism merging are the Steane kit's (qec-window-decoders a2ec412).",
+    "Gates follow the logical program (one tick per gate); native-gate decompositions are not modelled."
+  ],
+  "checks": [
+    "every detector reads 0 in the noiseless circuit and never fires in 64 noiseless samples",
+    "merged mechanisms match PECOS's own DEM text",
+    "replay_ok: the recorded outcome is reproduced from the final read-out and live flip"
+  ],
+  "packages": {
+    "pecos-rslib": "0.11.0.dev0",
+    "stim": "1.16.0",
+    "numpy": "2.5.3"
+  },
+  "num_detectors": 2548,
+  "num_observables": 84,
+  "mechanisms_min_max": [
+    79070,
+    79275
+  ],
+  "max_pecos_rounding_gap": 4.983565649019882e-07,
+  "replay_failures": 0,
+  "dem_seconds_total": 262230.2996072635
+}

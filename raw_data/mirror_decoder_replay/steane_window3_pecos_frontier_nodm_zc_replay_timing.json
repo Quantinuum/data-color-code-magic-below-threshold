@@ -1,0 +1,584 @@
+{
+ "schema": "guppy-qec.mirror-frontier-replay-timing.v1",
+ "code": "steane",
+ "window_size_blocks": 3,
+ "dem": "guppy_qec.dems.get_t_sequence_dem(code, s_gate_schedule, num_leading_blocks), default error rates, flattened",
+ "decoder": "native Rust PECOS FrontierCommittee per window model (example batch_full_dem)",
+ "timing_definition": "wall-clock time of each committee decode (Rust std::time::Instant around begin/step/finish); committee construction excluded; one untimed warm-up decode per Rust process. decode_ms_per_t = per-shot decode total / number of T injections.",
+ "concurrent_processes": 10,
+ "chunk_calls": 1000,
+ "limit": null,
+ "per_call_times_file": "steane_window3_pecos_frontier_nodm_zc_replay_timing_call_ms.npz",
+ "environment": {
+  "python": "3.13.14",
+  "machine": "arm64",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "binary": "/tmp/pecos-dev-frontier/target/release/examples/batch_full_dem"
+ },
+ "results": {
+  "n_t_40": {
+   "inputs": [
+    {
+     "file": "steane_t_n_40_escalation_cap_1.json",
+     "sha256": "e566a9237d6ec232aab392c0cbe9fe7de69b41b261fae1c6a8e2857e375deb3c",
+     "completed_shots": 1996,
+     "previously_decoded": 0
+    }
+   ],
+   "completed_shots": 1996,
+   "online_errors": 33,
+   "bootstrap_replay_agree": 1996,
+   "decoders": {
+    "pecos_frontier_k512_committee": {
+     "decoder_spec": {
+      "implementation": "PECOS exp/pecos-frontier FrontierCommittee (native Rust), example batch_full_dem",
+      "pecos_revision": "dev branch",
+      "k": 512,
+      "delta": 1000000000.0,
+      "score_alpha": 0.8,
+      "merge_indistinguishable": false,
+      "bp_score_iterations": 0,
+      "metric_mode": "LogSumExpFloat",
+      "int_metric_scale": 1024,
+      "column_order": "deadline order (forward) and its plain reverse (committee)",
+      "call": "FrontierCommittee::decode (one-shot; identical predictions to the bounded begin/step/finish API)",
+      "rust_mode": "no_dropped_mass_zero_cache"
+     },
+     "agree": 1996,
+     "final_only": 0,
+     "earlier": 0,
+     "errors_low": 33,
+     "errors_high": 33,
+     "error_per_t_low": 0.00041332665330661323,
+     "error_per_t_high": 0.00041332665330661323,
+     "decode_calls": 85828,
+     "decode_ms_per_call": {
+      "median": 4.1e-05,
+      "mean": 0.22428276304935454,
+      "p05": 0.0,
+      "p95": 2.829833,
+      "p99": 3.0902551599999986,
+      "min": 0.0,
+      "max": 9.801375
+     },
+     "decode_ms_per_shot": {
+      "median": 8.649625,
+      "mean": 9.644158811122244,
+      "p05": 0.000876,
+      "p95": 28.37777925,
+      "p99": 35.58838024999999,
+      "min": 0.0005830000000000001,
+      "max": 46.34833400000001
+     },
+     "decode_ms_per_t": {
+      "median": 0.21624062500000002,
+      "mean": 0.2411039702780561,
+      "p05": 2.19e-05,
+      "p95": 0.70944448125,
+      "p99": 0.8897095062499999,
+      "min": 1.4575000000000002e-05,
+      "max": 1.1587083500000002
+     },
+     "decoder_errors": 0,
+     "distinct_window_models": 16,
+     "window_models": [
+      {
+       "s_gate_schedule": "",
+       "num_leading_blocks": 0,
+       "detectors": 3,
+       "error_mechanisms": 7,
+       "decode_calls": 1996
+      },
+      {
+       "s_gate_schedule": "0",
+       "num_leading_blocks": 0,
+       "detectors": 6,
+       "error_mechanisms": 63,
+       "decode_calls": 1996
+      },
+      {
+       "s_gate_schedule": "01",
+       "num_leading_blocks": 0,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 1008
+      },
+      {
+       "s_gate_schedule": "010",
+       "num_leading_blocks": 1,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 515
+      },
+      {
+       "s_gate_schedule": "0100",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 9940
+      },
+      {
+       "s_gate_schedule": "0000",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 10509
+      },
+      {
+       "s_gate_schedule": "0001",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 9987
+      },
+      {
+       "s_gate_schedule": "0011",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 9582
+      },
+      {
+       "s_gate_schedule": "0111",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 9028
+      },
+      {
+       "s_gate_schedule": "0110",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 9546
+      },
+      {
+       "s_gate_schedule": "0101",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 9445
+      },
+      {
+       "s_gate_schedule": "0010",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 9807
+      },
+      {
+       "s_gate_schedule": "00",
+       "num_leading_blocks": 0,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 988
+      },
+      {
+       "s_gate_schedule": "001",
+       "num_leading_blocks": 1,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 466
+      },
+      {
+       "s_gate_schedule": "011",
+       "num_leading_blocks": 1,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 493
+      },
+      {
+       "s_gate_schedule": "000",
+       "num_leading_blocks": 1,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 522
+      }
+     ],
+     "rust_processes": 92,
+     "committee_build_ms_range": [
+      0.025292,
+      0.722333
+     ],
+     "replay_wall_s": 2.912050792016089
+    }
+   }
+  },
+  "n_t_80": {
+   "inputs": [
+    {
+     "file": "steane_t_n_80_escalation_cap_1.json",
+     "sha256": "fadf67427d080504030dac7674b4201b0df1e90e5816f53fd6260dcbaff43eba",
+     "completed_shots": 999,
+     "previously_decoded": 0
+    }
+   ],
+   "completed_shots": 999,
+   "online_errors": 34,
+   "bootstrap_replay_agree": 999,
+   "decoders": {
+    "pecos_frontier_k512_committee": {
+     "decoder_spec": {
+      "implementation": "PECOS exp/pecos-frontier FrontierCommittee (native Rust), example batch_full_dem",
+      "pecos_revision": "dev branch",
+      "k": 512,
+      "delta": 1000000000.0,
+      "score_alpha": 0.8,
+      "merge_indistinguishable": false,
+      "bp_score_iterations": 0,
+      "metric_mode": "LogSumExpFloat",
+      "int_metric_scale": 1024,
+      "column_order": "deadline order (forward) and its plain reverse (committee)",
+      "call": "FrontierCommittee::decode (one-shot; identical predictions to the bounded begin/step/finish API)",
+      "rust_mode": "no_dropped_mass_zero_cache"
+     },
+     "agree": 999,
+     "final_only": 0,
+     "earlier": 0,
+     "errors_low": 34,
+     "errors_high": 34,
+     "error_per_t_low": 0.00042542542542542547,
+     "error_per_t_high": 0.00042542542542542547,
+     "decode_calls": 82917,
+     "decode_ms_per_call": {
+      "median": 4.1e-05,
+      "mean": 0.23178663272911465,
+      "p05": 0.0,
+      "p95": 2.8368422,
+      "p99": 3.252447879999998,
+      "min": 0.0,
+      "max": 12.0205
+     },
+     "decode_ms_per_shot": {
+      "median": 17.621578000000003,
+      "mean": 19.238290516516518,
+      "p05": 0.0019505000000000002,
+      "p95": 44.2006682,
+      "p99": 57.79277875999995,
+      "min": 0.001539,
+      "max": 79.71270700000001
+     },
+     "decode_ms_per_t": {
+      "median": 0.22026972500000003,
+      "mean": 0.24047863145645645,
+      "p05": 2.4381250000000003e-05,
+      "p95": 0.5525083525,
+      "p99": 0.7224097344999993,
+      "min": 1.92375e-05,
+      "max": 0.9964088375000001
+     },
+     "decoder_errors": 0,
+     "distinct_window_models": 16,
+     "window_models": [
+      {
+       "s_gate_schedule": "",
+       "num_leading_blocks": 0,
+       "detectors": 3,
+       "error_mechanisms": 7,
+       "decode_calls": 999
+      },
+      {
+       "s_gate_schedule": "0",
+       "num_leading_blocks": 0,
+       "detectors": 6,
+       "error_mechanisms": 63,
+       "decode_calls": 999
+      },
+      {
+       "s_gate_schedule": "01",
+       "num_leading_blocks": 0,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 485
+      },
+      {
+       "s_gate_schedule": "011",
+       "num_leading_blocks": 1,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 234
+      },
+      {
+       "s_gate_schedule": "0110",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 9853
+      },
+      {
+       "s_gate_schedule": "0100",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 9911
+      },
+      {
+       "s_gate_schedule": "0001",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 9953
+      },
+      {
+       "s_gate_schedule": "0011",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 9866
+      },
+      {
+       "s_gate_schedule": "0111",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 9465
+      },
+      {
+       "s_gate_schedule": "0101",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 9928
+      },
+      {
+       "s_gate_schedule": "0000",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 9930
+      },
+      {
+       "s_gate_schedule": "0010",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 10015
+      },
+      {
+       "s_gate_schedule": "00",
+       "num_leading_blocks": 0,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 514
+      },
+      {
+       "s_gate_schedule": "001",
+       "num_leading_blocks": 1,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 252
+      },
+      {
+       "s_gate_schedule": "010",
+       "num_leading_blocks": 1,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 251
+      },
+      {
+       "s_gate_schedule": "000",
+       "num_leading_blocks": 1,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 262
+      }
+     ],
+     "rust_processes": 89,
+     "committee_build_ms_range": [
+      0.018084,
+      0.788375
+     ],
+     "replay_wall_s": 2.5320086249848828
+    }
+   }
+  },
+  "n_t_160": {
+   "inputs": [
+    {
+     "file": "steane_t_n_160_escalation_cap_1.json",
+     "sha256": "132bf2d43d354f5b43df424aebfd7484409d65c556f0538d50318cf56fd969dd",
+     "completed_shots": 497,
+     "previously_decoded": 0
+    }
+   ],
+   "completed_shots": 497,
+   "online_errors": 31,
+   "bootstrap_replay_agree": 497,
+   "decoders": {
+    "pecos_frontier_k512_committee": {
+     "decoder_spec": {
+      "implementation": "PECOS exp/pecos-frontier FrontierCommittee (native Rust), example batch_full_dem",
+      "pecos_revision": "dev branch",
+      "k": 512,
+      "delta": 1000000000.0,
+      "score_alpha": 0.8,
+      "merge_indistinguishable": false,
+      "bp_score_iterations": 0,
+      "metric_mode": "LogSumExpFloat",
+      "int_metric_scale": 1024,
+      "column_order": "deadline order (forward) and its plain reverse (committee)",
+      "call": "FrontierCommittee::decode (one-shot; identical predictions to the bounded begin/step/finish API)",
+      "rust_mode": "no_dropped_mass_zero_cache"
+     },
+     "agree": 497,
+     "final_only": 0,
+     "earlier": 0,
+     "errors_low": 31,
+     "errors_high": 31,
+     "error_per_t_low": 0.00038983903420523137,
+     "error_per_t_high": 0.00038983903420523137,
+     "decode_calls": 81011,
+     "decode_ms_per_call": {
+      "median": 4.1e-05,
+      "mean": 0.26002467120514494,
+      "p05": 0.0,
+      "p95": 2.8781045,
+      "p99": 3.3935624999999963,
+      "min": 0.0,
+      "max": 5.842958
+     },
+     "decode_ms_per_shot": {
+      "median": 41.648835,
+      "mean": 42.384021406438634,
+      "p05": 9.282687600000001,
+      "p95": 76.46829659999999,
+      "p99": 99.57495076000004,
+      "min": 0.0035889999999999997,
+      "max": 113.87529299999997
+     },
+     "decode_ms_per_t": {
+      "median": 0.26030521875,
+      "mean": 0.26490013379024147,
+      "p05": 0.05801679750000001,
+      "p95": 0.47792685374999994,
+      "p99": 0.6223434422500003,
+      "min": 2.243125e-05,
+      "max": 0.7117205812499998
+     },
+     "decoder_errors": 0,
+     "distinct_window_models": 16,
+     "window_models": [
+      {
+       "s_gate_schedule": "",
+       "num_leading_blocks": 0,
+       "detectors": 3,
+       "error_mechanisms": 7,
+       "decode_calls": 497
+      },
+      {
+       "s_gate_schedule": "0",
+       "num_leading_blocks": 0,
+       "detectors": 6,
+       "error_mechanisms": 63,
+       "decode_calls": 497
+      },
+      {
+       "s_gate_schedule": "01",
+       "num_leading_blocks": 0,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 238
+      },
+      {
+       "s_gate_schedule": "011",
+       "num_leading_blocks": 1,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 128
+      },
+      {
+       "s_gate_schedule": "0111",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 9816
+      },
+      {
+       "s_gate_schedule": "0110",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 9771
+      },
+      {
+       "s_gate_schedule": "0100",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 9876
+      },
+      {
+       "s_gate_schedule": "0000",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 9874
+      },
+      {
+       "s_gate_schedule": "0001",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 9874
+      },
+      {
+       "s_gate_schedule": "0011",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 9771
+      },
+      {
+       "s_gate_schedule": "0101",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 9962
+      },
+      {
+       "s_gate_schedule": "0010",
+       "num_leading_blocks": 2,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 10079
+      },
+      {
+       "s_gate_schedule": "00",
+       "num_leading_blocks": 0,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 259
+      },
+      {
+       "s_gate_schedule": "001",
+       "num_leading_blocks": 1,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 138
+      },
+      {
+       "s_gate_schedule": "010",
+       "num_leading_blocks": 1,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 110
+      },
+      {
+       "s_gate_schedule": "000",
+       "num_leading_blocks": 1,
+       "detectors": 9,
+       "error_mechanisms": 175,
+       "decode_calls": 121
+      }
+     ],
+     "rust_processes": 89,
+     "committee_build_ms_range": [
+      0.029625,
+      0.527333
+     ],
+     "replay_wall_s": 2.7563893340411596
+    }
+   }
+  }
+ }
+}

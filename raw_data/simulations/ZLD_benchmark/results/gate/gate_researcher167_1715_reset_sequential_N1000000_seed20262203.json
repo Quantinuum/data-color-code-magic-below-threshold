@@ -1,0 +1,31 @@
+{
+  "kind": "gate_1T_x1",
+  "case": "researcher167_1715_reset",
+  "code": "1715",
+  "resource": "state/researcher167_1715_reset.tsim",
+  "input": "native_plus",
+  "schedule": "sequential",
+  "p": 0.0008,
+  "noise_model": "standard",
+  "noise": {
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1.0000000000000002e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "seed": 20262203,
+  "shots": 1000000,
+  "accepted": 803764,
+  "discard_rate": 0.19623599999999997,
+  "input_discard_rate": 0.062277999999999945,
+  "resource_discard_rate": 0.14290099999999994,
+  "scored_shots": 803764,
+  "logical_failures": 140,
+  "logical_error_rate": 0.00017418048083765882,
+  "interval95": [
+    0.00014652575460557925,
+    0.00020553657535336318
+  ],
+  "seconds": 79.55404883401934
+}

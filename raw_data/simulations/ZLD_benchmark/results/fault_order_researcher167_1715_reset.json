@@ -1,0 +1,358 @@
+{
+ "case": "researcher167_1715_reset",
+ "p": 0.0008,
+ "fault_sites": 361,
+ "single_faults_tested": 2457,
+ "single_faults_causing_accepted_failure": [],
+ "noisy_shots": 64000000,
+ "failing_configurations": 68,
+ "faults_per_failing_configuration": {
+  "2": 22,
+  "3": 43,
+  "4": 3
+ },
+ "minimal_failing_subset_sizes": {
+  "2": 23,
+  "3": 42,
+  "4": 3
+ },
+ "distinct_minimal_failing_pairs": [
+  [
+   {
+    "site": 12,
+    "kind": "X_ERROR",
+    "qubits": [
+     "12"
+    ],
+    "choice": 0
+   },
+   {
+    "site": 248,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "26",
+     "1"
+    ],
+    "choice": 3
+   }
+  ],
+  [
+   {
+    "site": 12,
+    "kind": "X_ERROR",
+    "qubits": [
+     "12"
+    ],
+    "choice": 0
+   },
+   {
+    "site": 251,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "26",
+     "4"
+    ],
+    "choice": 5
+   }
+  ],
+  [
+   {
+    "site": 49,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "4",
+     "6"
+    ],
+    "choice": 2
+   },
+   {
+    "site": 213,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "22",
+     "14"
+    ],
+    "choice": 14
+   }
+  ],
+  [
+   {
+    "site": 58,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "14",
+     "6"
+    ],
+    "choice": 3
+   },
+   {
+    "site": 209,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "28",
+     "16"
+    ],
+    "choice": 0
+   }
+  ],
+  [
+   {
+    "site": 58,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "14",
+     "6"
+    ],
+    "choice": 5
+   },
+   {
+    "site": 139,
+    "kind": "DEPOLARIZE1",
+    "qubits": [
+     "13"
+    ],
+    "choice": 2
+   }
+  ],
+  [
+   {
+    "site": 58,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "14",
+     "6"
+    ],
+    "choice": 9
+   },
+   {
+    "site": 213,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "22",
+     "14"
+    ],
+    "choice": 10
+   }
+  ],
+  [
+   {
+    "site": 176,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "17",
+     "12"
+    ],
+    "choice": 1
+   },
+   {
+    "site": 248,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "26",
+     "1"
+    ],
+    "choice": 3
+   }
+  ],
+  [
+   {
+    "site": 204,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "24",
+     "3"
+    ],
+    "choice": 2
+   },
+   {
+    "site": 243,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "14",
+     "18"
+    ],
+    "choice": 14
+   }
+  ],
+  [
+   {
+    "site": 234,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "16",
+     "18"
+    ],
+    "choice": 2
+   },
+   {
+    "site": 327,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "34",
+     "3"
+    ],
+    "choice": 13
+   }
+  ],
+  [
+   {
+    "site": 234,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "16",
+     "18"
+    ],
+    "choice": 2
+   },
+   {
+    "site": 327,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "34",
+     "3"
+    ],
+    "choice": 14
+   }
+  ],
+  [
+   {
+    "site": 234,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "16",
+     "18"
+    ],
+    "choice": 6
+   },
+   {
+    "site": 253,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "3",
+     "30"
+    ],
+    "choice": 12
+   }
+  ],
+  [
+   {
+    "site": 243,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "14",
+     "18"
+    ],
+    "choice": 7
+   },
+   {
+    "site": 278,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "0",
+     "30"
+    ],
+    "choice": 14
+   }
+  ],
+  [
+   {
+    "site": 243,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "14",
+     "18"
+    ],
+    "choice": 10
+   },
+   {
+    "site": 271,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "3",
+     "29"
+    ],
+    "choice": 7
+   }
+  ],
+  [
+   {
+    "site": 243,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "14",
+     "18"
+    ],
+    "choice": 10
+   },
+   {
+    "site": 271,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "3",
+     "29"
+    ],
+    "choice": 11
+   }
+  ],
+  [
+   {
+    "site": 243,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "14",
+     "18"
+    ],
+    "choice": 10
+   },
+   {
+    "site": 327,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "34",
+     "3"
+    ],
+    "choice": 13
+   }
+  ],
+  [
+   {
+    "site": 251,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "26",
+     "4"
+    ],
+    "choice": 5
+   },
+   {
+    "site": 254,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "12",
+     "29"
+    ],
+    "choice": 4
+   }
+  ],
+  [
+   {
+    "site": 278,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "0",
+     "30"
+    ],
+    "choice": 14
+   },
+   {
+    "site": 289,
+    "kind": "DEPOLARIZE2",
+    "qubits": [
+     "17",
+     "14"
+    ],
+    "choice": 13
+   }
+  ]
+ ]
+}

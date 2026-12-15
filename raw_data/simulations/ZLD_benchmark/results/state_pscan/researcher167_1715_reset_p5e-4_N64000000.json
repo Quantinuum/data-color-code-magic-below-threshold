@@ -1,0 +1,42 @@
+{
+  "kind": "state",
+  "case": "researcher167_1715_reset",
+  "code": "1715",
+  "circuit": "state/researcher167_1715_reset.tsim",
+  "p": 0.0005,
+  "noise": {
+    "p_2q": 0.0005,
+    "p_1q": 2.5e-05,
+    "p_meas": 6.25e-07,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "init_error_on_all_qubits": true,
+  "seed": 20262201,
+  "shots": 64000000,
+  "accepted": 56971422,
+  "discard_rate": 0.10982153125000005,
+  "logical_failures": 43,
+  "infidelity": 7.547643799377168e-07,
+  "infidelity_interval95": [
+    5.462267763586611e-07,
+    1.016662533466596e-06
+  ],
+  "raw_accepted": 56971422,
+  "raw_failures": 1085437,
+  "raw_infidelity": 0.019052306610847804,
+  "raw_infidelity_interval95": [
+    0.019016823259649582,
+    0.019087838845031728
+  ],
+  "detected_accepted": 55885987,
+  "detected_failures": 2,
+  "detected_discard_rate": 0.126781453125,
+  "detected_infidelity": 3.578714642724302e-08,
+  "detected_infidelity_interval95": [
+    4.333989488028427e-09,
+    1.2927547169153034e-07
+  ],
+  "fallback_shots": 0,
+  "seconds": 245.95015823899303
+}

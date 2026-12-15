@@ -1,0 +1,159 @@
+{
+  "file": "488_t_n_40_escalation_cap_1.json",
+  "sha256": "d4f9c1af5c4fc99a1c5ad38f596e9ce76a82bb9330b0da37115af467768ef1fc",
+  "size_bytes": 60846764,
+  "code": "488",
+  "num_t": 40,
+  "escalation_cap": 1,
+  "shots": 2000,
+  "completed_shots": 1958,
+  "aborted_shots": 42,
+  "decodes": 87065,
+  "warmup_rounds_forward": 2,
+  "length_counts": {
+    "44": 1958,
+    "24": 2,
+    "35": 2,
+    "37": 2,
+    "11": 2,
+    "34": 1,
+    "4": 3,
+    "14": 2,
+    "2": 1,
+    "36": 3,
+    "41": 1,
+    "33": 1,
+    "16": 4,
+    "20": 1,
+    "38": 1,
+    "15": 1,
+    "3": 2,
+    "25": 2,
+    "21": 1,
+    "7": 1,
+    "29": 1,
+    "19": 2,
+    "40": 1,
+    "42": 1,
+    "26": 1,
+    "28": 1,
+    "5": 1,
+    "12": 1
+  },
+  "compile_and_link_ns": 95221870583,
+  "native_process_and_collection_ns": 67183319084,
+  "repeats": 3,
+  "warmup_shots": 2000,
+  "decode_us": {
+    "count": 261195,
+    "min": 8.041,
+    "median": 15.416,
+    "mean": 20.306343946093914,
+    "p95": 21.084,
+    "p99": 47.667,
+    "max": 5879.584
+  },
+  "completed_shot_decode_sum_ms": {
+    "count": 1958,
+    "min": 0.631792,
+    "median": 0.6996020000000001,
+    "mean": 0.8927991358529112,
+    "p95": 2.3016870499999995,
+    "p99": 4.0696864200000045,
+    "max": 11.058333
+  },
+  "completed_shot_elapsed_ms": {
+    "count": 5874,
+    "min": 6.547,
+    "median": 7.92125,
+    "mean": 8.078710735274088,
+    "p95": 9.4549876,
+    "p99": 11.224753749999994,
+    "max": 18.326417
+  },
+  "shot_initialization_us": {
+    "count": 6000,
+    "min": 1.667,
+    "median": 2.5,
+    "mean": 2.7169573333333332,
+    "p95": 4.33305,
+    "p99": 7.875410000000009,
+    "max": 11.959
+  },
+  "ambiguous_decodes": 82,
+  "ambiguity_involved_decodes": 82,
+  "ambiguous_shots": 72,
+  "escalated_decodes": 409,
+  "erased_decodes": 90,
+  "mismatching_decodes": 0,
+  "groups": {
+    "ambiguous_fallback": {
+      "decodes": 82,
+      "decode_us": {
+        "count": 246,
+        "min": 99.542,
+        "median": 178.95850000000002,
+        "mean": 348.7325406504065,
+        "p95": 708.77025,
+        "p99": 4225.48765,
+        "max": 4239.792
+      }
+    },
+    "escalated_rescue": {
+      "decodes": 319,
+      "decode_us": {
+        "count": 957,
+        "min": 148.417,
+        "median": 966.834,
+        "mean": 1077.4177157784745,
+        "p95": 2061.057999999999,
+        "p99": 3057.803559999996,
+        "max": 5879.584
+      }
+    },
+    "in_budget": {
+      "decodes": 86656,
+      "decode_us": {
+        "count": 259968,
+        "min": 8.041,
+        "median": 15.416,
+        "mean": 16.06385083164082,
+        "p95": 19.791,
+        "p99": 41.76352999999948,
+        "max": 158.458
+      }
+    },
+    "no_explanation_fallback": {
+      "decodes": 8,
+      "decode_us": {
+        "count": 24,
+        "min": 131.5,
+        "median": 345.02099999999996,
+        "mean": 456.3072916666667,
+        "p95": 1249.65795,
+        "p99": 1284.64034,
+        "max": 1292.125
+      }
+    }
+  },
+  "shot_groups_ms": {
+    "with_ambiguity": {
+      "count": 72,
+      "min": 0.85775,
+      "median": 2.0787294999999997,
+      "mean": 2.5971113333333333,
+      "p95": 7.270875700000005,
+      "p99": 9.506508720000014,
+      "max": 11.058333
+    },
+    "without_ambiguity": {
+      "count": 1928,
+      "min": 0.021459,
+      "median": 0.695981,
+      "mean": 0.819805057053942,
+      "p95": 1.8218570999999926,
+      "p99": 3.52574336,
+      "max": 7.551462
+    }
+  }
+}

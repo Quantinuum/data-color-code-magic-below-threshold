@@ -1,0 +1,31 @@
+{
+  "kind": "gate_1T_x1",
+  "case": "quantinuum_1715_parallel",
+  "code": "1715",
+  "resource": "state/quantinuum_1715_parallel.tsim",
+  "input": "native_plus",
+  "schedule": "sequential",
+  "p": 0.0008,
+  "noise_model": "standard",
+  "noise": {
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1.0000000000000002e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "seed": 20262203,
+  "shots": 1000000,
+  "accepted": 757861,
+  "discard_rate": 0.242139,
+  "input_discard_rate": 0.062277999999999945,
+  "resource_discard_rate": 0.19190200000000002,
+  "scored_shots": 757850,
+  "logical_failures": 236,
+  "logical_error_rate": 0.0003114072705680544,
+  "interval95": [
+    0.0002729462985324476,
+    0.00035376827402895623
+  ],
+  "seconds": 152.4740722819697
+}

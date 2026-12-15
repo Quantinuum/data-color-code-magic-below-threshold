@@ -1,0 +1,243 @@
+# run2.best_17_1_5.tsim from <workspace>/helios-emulator-2/New_states/run2.best_17_1_5.tsim
+# Benchmark edit: R 19, R 23, R 17, R 20 inserted before each reuse after measurement (hardware needs a reset).
+# best:     p_acc = 0.85719 | LER = 7.904e-07 +- 4.8e-08 | shots = 400000000 | <workspace>/circuit-search-play/FTSwarmResearch/runs/run2/.worktrees/researcher-113/circuit.tsim
+# baseline: p_acc = 0.803 | LER = 7.7e-07 +- 5e-08 | shots = 400000000 | task/circuit.tsim
+#  |T_L> on the [[17,1,5]] 4.8.8 colour code.  36q / 143 CX / 35 T / 23 M / D=25, reduced logical-T cage on controls {0,2,8}.  Re-ordered by a scalarised frontier anneal that minimises the npl2-aware LER surrogate minus 3.3e-04 of oracle acceptance per 1e-07.  oracle p_acc 0.85715, o1 2.9792e-07, o3-model o2 2.3112e-07, o3 8.4606e-08, sum 6.1365e-07, npl2 1.8988e-05, sigpair-o2 1.3731e-07, paccost 120, dtrail 52.  The surrogate predicts 6.15e-07 while a model with npl2 inert predicts 8.0e-07, so this measurement is a direct test of the npl2 coefficient.  36 qubits / 143 CX / 35 T / 23 M / D=25.
+H 34
+H 24
+H 0
+H 25
+H 15
+H 13
+CX 13 4
+H 17
+H 6
+H 3
+H 10
+H 9
+CX 6 16
+H 33
+CX 0 16
+H 14
+CX 3 2
+CX 6 5
+CX 15 5
+CX 4 8
+CX 2 7
+CX 0 6
+CX 4 12
+T_DAG 0
+H 1
+H 21
+H 31
+CX 10 5
+CX 0 2
+T_DAG 9
+CX 14 3
+CX 5 12
+CX 3 6
+T_DAG 12
+CX 1 15
+CX 8 6
+T_DAG 14
+CX 14 1
+T_DAG 10
+CX 1 4
+T_DAG 4
+CX 9 11
+T_DAG 16
+T_DAG 5
+CX 2 6
+CX 16 7
+H 18
+T_DAG 2
+CX 17 16
+T_DAG 3
+T_DAG 7
+CX 21 22
+CX 18 3
+CX 17 19
+CX 13 11
+T 6
+CX 2 6
+CX 8 6
+CX 19 7
+CX 17 9
+CX 11 15
+CX 18 20
+CX 17 2
+H 23
+CX 17 3
+CX 10 13
+CX 18 9
+CX 20 16
+T_DAG 13
+CX 19 14
+T_DAG 1
+T_DAG 11
+CX 20 7
+CX 19 12
+CX 17 1
+CX 18 14
+CX 20 4
+CX 0 6
+T_DAG 6
+CX 15 8
+CX 17 4
+CX 20 2
+CX 18 11
+T 16
+T 9
+CX 19 13
+T_DAG 8
+CX 19 0
+CX 18 8
+T 2
+T 4
+CX 17 10
+T_DAG 15
+CX 18 6
+T 14
+CX 19 11
+T 3
+CX 17 6
+CX 18 5
+CX 20 13
+CX 3 22
+CX 20 15
+CX 19 8
+CX 4 21
+T 6
+CX 24 26
+CX 11 21
+T 8
+CX 23 16
+CX 23 2
+CX 18 1
+CX 23 14
+CX 19 5
+CX 23 6
+H 35
+CX 2 22
+CX 16 21
+T 1
+CX 20 10
+CX 6 32
+CX 26 2
+H 30
+CX 5 22
+CX 18 0
+H 27
+T 7
+CX 17 15
+CX 25 8
+T 11
+CX 17 19
+H 17
+M 19
+T 15
+CX 26 16
+CX 20 12
+CX 27 3
+CX 26 11
+H 23
+CX 24 4
+T 5
+CX 15 21
+R 19
+CX 2 19
+CX 24 3
+M 23
+M 17
+CX 31 28
+CX 12 31
+CX 8 28
+CX 8 29
+T 10
+T 12
+R 23
+CX 35 23
+CX 30 8
+CX 21 22
+T 0
+CX 18 20
+CX 27 16
+CX 0 28
+CX 25 1
+M 20
+R 17
+CX 34 17
+R 20
+CX 33 20
+CX 3 32
+CX 24 15
+CX 25 4
+CX 10 31
+H 21
+CX 16 19
+CX 26 12
+CX 3 31
+CX 1 33
+CX 9 31
+CX 24 10
+CX 27 14
+CX 4 29
+CX 30 12
+CX 23 11
+CX 4 20
+CX 27 7
+CX 0 32
+CX 35 8
+CX 14 19
+CX 17 2
+CX 7 28
+CX 35 9
+CX 6 19
+CX 24 26
+CX 34 3
+CX 25 15
+H 25
+CX 15 29
+H 18
+CX 16 32
+CX 4 31
+H 24
+CX 17 14
+CX 13 22
+CX 12 33
+M 19
+CX 1 29
+CX 30 5
+T 13
+CX 34 0
+CX 33 20
+CX 34 17
+M 18
+H 27
+M 22
+CX 23 15
+H 33
+CX 31 28
+M 26
+CX 35 23
+M 23
+M 32
+H 34
+M 21
+M 25
+H 31
+CX 30 15
+H 30
+M 30
+M 29
+M 31
+CX 5 20
+M 17
+M 27
+M 33
+H 35
+M 35
+M 28
+M 34
+M 24
+M 20

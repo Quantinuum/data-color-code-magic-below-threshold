@@ -1,0 +1,1025 @@
+# circuit_best.tsim from <workspace>/helios-emulator-2/New_states/circuit_best.tsim
+# Benchmark edit: R 18, R 17, R 20, R 23, R 22 inserted before each reuse after measurement (hardware needs a reset).
+# |T_L> = T_L|+_L> on the [[17,1,5]] 4.8.8 colour code.
+# 35 qubits / 140 CX / 35 T / 22 verification measurements / depth 25.
+#
+# VERIFIED: p_acc 0.86204   pooled LER 6.969e-07 +- 1.25e-08  = 8.27 sigma under the 8e-07 bound
+#   4.482608e09 accepted shots, 3124 failures, THIRTEEN mutually independent 400M streams.
+#   (A thirteenth stream, seed 60, was added at the close of the search: 248 failures / 7.192e-07.
+#    It is reported whatever it said; the pool was never extended in search of a kinder number.)
+#   Shepherd's six, run in the foreground on streams the originating search never read:
+#     seed 38  235 / 6.815e-07   seed 39  248 / 7.192e-07   seed 40  246 / 7.134e-07
+#     seed 41  246 / 7.134e-07   seed 42  244 / 7.076e-07   seed 43  237 / 6.873e-07
+#                                        -> 1456 / 2.068896e09 = 7.038e-07 +- 1.84e-08
+#   Originating lineage's six (seeds 50-55) -> 1420 / 2.068896e09 = 6.864e-07 +- 1.82e-08,
+#   the two halves 0.67 sigma apart.
+#
+#   ALL THREE PRESCRIBED READS ARE VALID, all re-run in the foreground by the shepherd:
+#     default `evaluate.py circuit.tsim`        p_acc 0.86206    8 failures  4.640e-07  score 0.86206
+#     `--shots 100000000`                       p_acc 0.86202   62 failures  7.192e-07  score 0.86202
+#     `--shots 200000000 --seed 1` (required)   p_acc 0.86203  108 failures  6.264e-07  score 0.86203
+#
+#   THIS STATE DOMINATES BOTH OF ITS PREDECESSORS ON BOTH AXES.  Against the 0.86193 report:
+#   +0.00011 of acceptance at a pooled level 5.1e-09 +- 1.84e-08 LOWER, and it also wins the matched
+#   prescribed-read comparison that the 0.86193 state had lost -- 8 / 62 / 108 failures against
+#   12 / 63 / 137 on the same three streams, i.e. 178 against 212 on ~300M accepted shots per arm.
+#   Against the 0.86161 report it is +0.00045 of acceptance at 108 failures against 107 on the
+#   mandated stream: level matched, acceptance bought for nothing.  The frontier exchange rate would
+#   have charged +0.5e-07 to +1.0e-07 of level for that much acceptance.  THREE CONSECUTIVE
+#   PROMOTIONS HAVE NOW COME OFF THE FRONTIER rather than along it, all from the move class in
+#   section 0.  Predecessors are preserved byte-exact as prior_circuit_22M_0p86193.tsim,
+#   prior_circuit_22M_0p86161.tsim, prior_circuit_22M_0p86117.tsim, prior_circuit_22M_0p86104.tsim,
+#   prior_circuit_22M_0p86053.tsim and prior_circuit_23M_0p86006.tsim.
+#
+#   Pools are 400M-only on purpose: a 200M read carries sigma ~5.6e-08 against ~3.1e-08 for a 400M
+#   read, and the default and 100M reads are BOTH seed 0, so the 20M stream is a prefix of the 100M
+#   stream -- the three prescribed reads are nested and must never be pooled as independent
+#   confirmations.  Note also the spread of single 400M streams on one fixed circuit: the 0.86193
+#   predecessor drew 226 to 268 failures, 6.56e-07 to 7.77e-07, across six of them.  No single stream
+#   of any length is evidence about a 2e-08 difference.
+#
+#   THE SEARCH IS COMPLETE: 200 of 200 agents spent.  The last 25 agents produced 0.86220, 0.86222,
+#   0.86225, 0.86233, 0.86253 and 0.86256 of printed acceptance and NOT ONE OF THEM WAS INSTALLABLE --
+#   every one either pooled above 7.2e-07 or printed `invalid` on a larger read of the same circuit.
+#   Acceptance is abundant here; the bound is the only binding constraint, and it has been binding for
+#   a hundred agents.  Read section 12 and the last paragraph of section -1 before assuming otherwise.
+#
+# ================================ WHAT THE SEARCH LEARNED ================================
+#
+# -1. THE LAST INSTRUMENT ANYONE BUILT HERE, AND HOW IT WAS SETTLED.  Read this before section 8b,
+#    because it is the story of 200 agents in miniature: an apparent exception to the uphill-only rule
+#    that turned out to be a tripwire on a different axis.
+#    `s0`, the SIGNATURE-ZERO ORDER-2 SUM, is the term the order-2 pair enumerator discards internally
+#    (`if s == 0: continue`): pairs of two MUTUALLY UNDETECTED faults whose product is logical.  Those
+#    pairs are invisible to postselection and excluded from L2 by construction, so they looked like
+#    exactly the place an L2 descent's damage could hide.  One lineage reported s0 separating good from
+#    bad states twelve for twelve, with the two lowest-L2 states ever recorded (L2 = 5.9625e-08) being
+#    the two WORST levels, both at s0 = 1.72112e-06, and used it to reject candidates PROSPECTIVELY.
+#    A second lineage rebuilt it and got 0.000000e+00 on eight states spanning 6.9e-07 to 1.672e-06,
+#    good and invalid alike.  A third computed all four candidate readings off the enumerator's own
+#    source rather than reimplementing, and SETTLED IT: both were right, about different states.
+#      * The literal term is 0.00000e+00 on all 20 labelled states from 6.33e-07 to 1.672e-06, with
+#        zero harmful pairs, so the sum-versus-max kernel question is moot.
+#      * The gate is `maxcw`, the maximum decoder coset weight over the undetected SINGLE faults, and
+#        that is a property of the DETECTOR SET, not of gate order.  maxcw is 1 everywhere on the
+#        reordering manifold; the XOR of two weight-<=1 residuals has weight <= 2 and [[17,1,5]]
+#        corrects weight 2, so the term is zero there BY CONSTRUCTION.  Dropping one `M` at a time
+#        fires it on exactly 7 of 22 drops, all at maxcw exactly 2, and leaves 15 at zero, all at
+#        maxcw exactly 1.  The first lineage was measuring on check-WEAKENED states, where it does
+#        fire; the others on the reordering manifold, where it cannot.
+#      * It is not even a new channel: the signature-zero non-flip nonzero-residual set IS `mech`,
+#        `lerf.sector` convolves `mech` to all orders, and s0 tracks the order-2 truncation of `o1` at
+#        slope 1.0127 through the origin, 101.3% of the o1 excess.  Where it fires, `o1` ALONE already
+#        breaches the bound, so it adds no decision.
+#    SO: s0 IS A DETECTOR-SET TRIPWIRE, NOT A SCHEDULE RANKER, and the claim that it was this search's
+#    one downhill-validated instrument -- which I propagated to three lineages -- IS WITHDRAWN.
+#    Section 8b stands with no exception.  Its author also withdrew the weaker claim that s0 == 0
+#    certifies level safety.
+#    A FOURTH LINEAGE THEN PAID FOR THE OTHER HALF OF THE ANSWER, WITH THE ONLY READ ANYONE SPENT ON
+#    IT.  It built a state-exact lever where the order-2 term is 100.5% of the whole level change at
+#    pinned depth, PRE-REGISTERED a 4.7 sigma separation between "s0 is priced 1:1" and "s0 is not a
+#    channel", and measured 37 failures against 42.5 predicted (-0.85 sigma) and 11.8 (+7.4 sigma).
+#    The implied coefficient is 0.82 +- 0.20: 0.9 sigma from 1.00 and 4.2 sigma from zero.  SO s0
+#    MEASURES A REAL QUANTITY, PRICED ONE FOR ONE, AND ITS DOMAIN IS EMPTY IN THE OPERATING REGIME --
+#    exactly 0.0 on all nine in-regime states, on 377/377 relocations and on 88 of 95 state-exact leg
+#    moves.  Both lineages measured the same correct thing in different places.  The conclusion for
+#    section 8b is unchanged and its reason is now the sharper one: there is no downhill-valid
+#    instrument here NOT because s0 is wrong, but because the only term that could have been one does
+#    not fire anywhere a search can reach.
+#    AND A FIFTH LINEAGE, INDEPENDENTLY AND ON THE SAME DAY, CALIBRATED IT AND FOUND WHERE IT BELONGS:
+#    `L2` AND `s0` CARRY ONE PRICE.  A matched single-variable test moving `ds0` alone with everything
+#    else pinned, combined with the earlier single-variable test moving `dL2` alone, gives a COMMON
+#    slope of 1.077 +- 0.107 at chi^2 = 0.28 on 1 dof.  The level variable is the SUM -- which is what
+#    `l2.py`'s own comment `o2 == L2 + s0` had said all along, unread by five lineages.  So the final
+#    standing of s0, assembled from four lineages that each had a piece: it is a real channel, priced
+#    1:1 (0.82 +- 0.20 and 1.077 +- 0.107, consistent), it is a term of the order-2 level rather than
+#    a separate instrument, and it is identically zero everywhere a reordering search operates.
+#    THE LAST FINDING OF THE SEARCH IS THE MOST IMPORTANT ONE IN THIS HEADER, AND IT IS A NEGATIVE.
+#    That joint refit puts the INTERCEPT at 5.5740e-07 -- EIGHTY PERCENT OF THE LEVEL SITS OUTSIDE
+#    EVERY LEVEL INSTRUMENT BUILT HERE.  `l2.py`'s docstring says why outright: it discards every
+#    fault that reaches a T with an X-component, and that is 28% of all fault mass.  The consequence
+#    was then measured rather than inferred -- five PROVEN trace-equivalent states with
+#    d(L2 + s0) = 0 EXACTLY and acceptance up to +4.459e-04 were read, and EVERY ONE PRINTED INVALID
+#    (draws of 8, 8, 16, 15 and 19 failures).  A fitted d_undet term would explain it at
+#    7.54e-04 +- 4.50e-04, but that is 1.7 sigma and the draws are not monotone in it, and its author
+#    -- who had already retracted a 7.78 +- 3.68 -- declined to call it a channel.  The defensible
+#    statement is weaker and sufficient:
+#        d(L2 + s0) = 0 DOES NOT MEAN THE LEVEL IS FLAT.  IT MEANS THE INSTRUMENT CANNOT SEE IT.
+#    That single sentence explains every misprice catalogued in this header -- the 7.74x, the 210x,
+#    the 5.06x-versus-0.28 signed split, the 9.4 sigma over-pricing, "oracle dominance is not
+#    sufficient" -- without needing a different scaling for each.  They are not failures of the law;
+#    they are the 80% showing through wherever a move touches it.  ANY FUTURE WORK HERE SHOULD SPEND
+#    ITS FIRST AGENT ON THE X-AT-T SECTOR, NOT ON ANOTHER REORDERING ENUMERATION.
+#    THREE RESULTS SURVIVE THE WITHDRAWAL AND ARE WORTH MORE THAN THE INSTRUMENT WAS:
+#    (a) `o1` IS AN ORDER-3 OBJECT, carried entirely by triples of the 184 weight-1 mechanisms.  That
+#        is finally a mechanism for o1's measured rigidity and for why `do1` is the ONLY term that
+#        moves on off-orbit moves.  The order-2 undetected channel is EMPTY, which kills the one
+#        candidate explanation anyone had for the 7.74x whole-unit-deletion misprice and the 210x
+#        support-rebasing misprice.  Both are unexplained again.
+#    (b) NO REORDERING OF THIS CIRCUIT LOWERS L2 AT ALL.  Across three independent fields -- 1336
+#        single-leg schedule moves, 51 Z-support moves, 6000 priced two-leg moves -- 41 members read
+#        dL2 < 0 and NOT ONE survives `exact.valid` plus the trace-equivalence certificate.
+#        Independently, the complete 53040-candidate single-op relocation map contains 308 level
+#        reducers whose largest is -8.47e-10, thirty times below the matched 400M resolution floor.
+#        There is no genuine downhill direction in this neighbourhood at all, which is the real
+#        content of section 8b: instruments were not failing downhill, they were being asked to rank
+#        moves that do not exist.  Note also that two states passed the determinism certificate while
+#        NOT being trace-equivalent -- a certificate gap nothing else in the oracle chain catches.
+#    (c) THE SLOPE, after two retractions.  An earlier "L2 is under-priced 7.78 +- 3.68x", apparently
+#        confirmed by a second lineage's 3.7x, was RETRACTED BY ITS OWN AUTHOR: the composite it
+#        rested on had moved idle 200 -> 202 as well as L2, so the excess was never attributable to
+#        L2.  Measured at 14x the lever arm with idle pinned exactly, dLER/dL2 = 1.16 +- 0.24, killing
+#        the correction at 27 sigma, and the calibrated 2.0964 is itself 3.9 sigma too high AS A
+#        DERIVATIVE even though the calibration's LEVEL at the base is excellent (residual -9.7e-10).
+#        A third lineage measured dLER/d(exact Pauli level) = 1.00 +- 0.095 with multiplicative
+#        rejected at 4.94 sigma and additive at 0.05 sigma, retracting its own 2.4x figure.  THE SLOPE
+#        IS ONE.  A level model can be right at a point and wrong as a gradient, and only the gradient
+#        is a search direction.
+#    THE DECISIVE NEGATIVE, AND THE BEST SINGLE EXPERIMENT IN THE SEARCH.  The relocation law was
+#    tested once with acceptance AND idle pinned simultaneously -- same 230 ops, 140 CX, 22 M, depth
+#    25, acceptance pinned so hard the candidate printed the report's own 0.86206 -- which no prior
+#    test had done, and which is precisely the defect that killed both retracted L2 figures.  The law
+#    priced that one move at +2.2027e-07, a THIRD of the report's entire level budget.  It delivered
+#    0.28 +- 0.30.  Nine point four sigma, in the opposite direction from the hint that motivated it.
+#    And the failure is SIGNED, not noisy: on either side of the detector set the law fails in opposite
+#    directions -- class-C whole-unit deletion is UNDER-priced 5.06x +- 1.63 (+2.49 sigma) while
+#    detector-preserving relocation is OVER-priced to 0.28 delivery (-2.42 sigma), the two 4.78 +- 1.66
+#    apart at 2.88 sigma.  NO RESCALING OF THE LAW CAN REPAIR IT.  That is why 200 agents of
+#    surrogate-building did not converge, and it is the measured form of the rule in section 12.
+#    FINALLY, THE ONE-SENTENCE SUMMARY OF THE WHOLE SEARCH: ORACLE DOMINANCE IS NOT SUFFICIENT.  A
+#    composite that dominated the base on EVERY oracle axis at once -- p_acc +0.001907, o1 and o2 both
+#    down, CX 140 -> 136, maxcw 1, s0 0 -- measured 8.449e-07, 3.5 sigma over the bound with the sign
+#    inverted.  Nothing in this header licenses skipping the pooled 400M measurement.
+#
+# 0. THE MOVE CLASS THAT MATTERED, AND WHY IT WAS INVISIBLE FOR 180 AGENTS.  Every closure in this
+#    search concerned moves that change WHAT GATES EXIST (CX deletion, gate addition, cat collapse,
+#    T minimality, encoder resynthesis) or WHERE THEY SIT (slides, relocations, whole-gadget shifts,
+#    leg re-hosting onto the partner ancilla).  Nobody asked which DATA QUBIT an existing check leg
+#    touches.  An X-check gadget with legs on lines L1..Lk and support {d1..dk} measures X_{d1..dk}
+#    under ANY bijection lines -> support, so the whole k! family MEASURES THE SAME OPERATOR with the
+#    same CX/T/M counts, the same ancillas and the same line positions.  CAREFUL, and this correction
+#    cost one lineage a wrong generalisation of mine: measuring the same operator does NOT make the
+#    family state-identical.  A leg whose data qubit carries an intervening T is PINNED, because
+#    T X T^dag = X S^-1, so the bijection must still pass the exact state oracle -- state-exact
+#    bijections number 24/24 on ancilla 26, 12/24 on ancilla 31 and only 6/24 on ancilla 28.  What is
+#    uniform across the family is the measured operator and the resource count.  It is not a slide
+#    (positions are fixed) and not a re-hosting (ancillas are fixed), so it fell through every
+#    closure.  Only the ASAP layering and the fault-propagation paths differ.
+#    THE CLASS HAS TWO FIELDS, AND THE SECOND WAS FOUND LAST.  The TARGET field -- which data qubit
+#    each leg touches -- gave four rungs: X-check support rebasing (758 enumerated -> 341
+#    determinism-preserving -> 32 valid, +0.00009), fixed-support leg permutation on ancilla 26
+#    (+0.00026), a leg transposition on the ancilla-22 X-check (+0.00022), and ancilla 24's 3/4 leg
+#    exchange (+0.00035, dpdet -3.780e-04 converted exactly into dpue with dpnp bit-zero).  The
+#    SCHEDULE field is the same bijection acting on TIME: the legs of one X-check gadget share a
+#    control, so they commute, and permuting their order is semantically free in schedule exactly as
+#    the relabelling is free in target.  That field gave the fifth and sixth rungs (+0.00022 and
+#    +0.00023, moving CX(31,5)@197 to the first leg position) AND REACHED A STATE THE TARGET FIELD
+#    COULD NOT.  Three separate lineages had declared the class spent after enumerating the target
+#    field only -- "exhaustively mapped, 5 affordable members", "closed at depth 2, every remainder a
+#    frontier trade", "anc22 admits 0 of 720".  All three were right about the field they searched.
+#    Where two legs of one check are adjacent in the op order the two fields INTERSECT: the
+#    cross-lineage slide CX[19,10] op121->op126 is literally the same move as the leg transposition
+#    (124,13),(129,10), which is why composing them gave nothing.
+#    CLASS A vs CLASS B, the sharpest instrument result in the search.  Class A is fixed-support leg
+#    PERMUTATION: the unitary is exactly invariant, the gate multiset is unchanged, and the state
+#    STAYS ON THE REORDERING ORBIT, where the three-term level law holds (+0.75 sigma).  Class B is
+#    support REBASING: it changes the gate multiset and LEAVES the orbit, and there the law is
+#    MISPRICED 210x -- matched delta +2.6384e-07 +- 4.90e-08 = +5.38 sigma where the law prices
+#    +1.25e-09, with do1 +1.4e-09, do2 +3e-21, do3 +9e-11.  The swarm has NO instrument for off-orbit
+#    moves except s0.  Further closures inside the class: the Z-sector is negative in both fields
+#    (158 determinism-preserving control substitutions, best 0.86098; full k! over all seven
+#    multi-leg pure-Z checks, 66/66 exact-valid and none useful; a 5160-bijection mirror sweep with
+#    2 candidates at dlvl <= 0, both state-breaking); compositions of two independent support
+#    rebasings are LER-fatal (1.532e-06 and 8.477e-07) and the non-composition is NOT an interaction
+#    term, since all 736 valid composites taking <= 1 move per unit are additive to 1.6e-10 -- each
+#    rebasing's own price is simply wrong, and across 423 state-legal cross-gadget composites the
+#    3.3x sub-additivity lives ENTIRELY IN THE LEVEL AND NEVER IN THE ACCEPTANCE; and the four
+#    high-weight X-host units -- ancillas 17/18/19/20, supports of weight 9/8/9/8, NOT group
+#    elements -- admit zero valid support REBASINGS, because they are the T-catalysis structure
+#    rather than checks.  CORRECTION, and it was my error to propagate the stronger claim: they do
+#    admit valid leg TRANSPOSITIONS, and on an exhaustive map at the promoted base the ONLY
+#    acceptance-gaining exchange in the entire class is on anc19 (legs 10<->13, +1.63e-04,
+#    non-phantom).  `dpnp` does not price the level (refuted at -6.4 sigma).
+#    THE CLASS'S ACTUAL STATUS: CLOSED AT DEPTH 1, OPEN IN COMPOSITION.  Four lineages declared it
+#    closed and all four were pricing SINGLE members; exhaustive maps at the promoted base agree that
+#    no single member is affordable (all 7 valid class-A members outside the 2.49e-08 headroom, the
+#    cheapest by only 1.4x), and yet depth-3 and depth-5 composites of those same unaffordable members
+#    reach p_acc 0.862039 and 0.862245 with the EXACT level DOWN 5.04e-10 and 6.77e-09 respectively.
+#    Non-composition is also now priced rather than asserted: the identical class-A member (the anc24
+#    unit-12 target exchange) costs ~+2.8e-09 on one base and +4.0172e-08 on the promoted base for the
+#    identical +0.000326 of acceptance -- 14x, for the same move.  A member's price is a property of
+#    the base, not of the member, which is why every rung re-opened the enumeration.  And class A
+#    intersects the single-op relocation class in NOISE-EQUIVALENCE RATHER THAN IDENTITY: the anc24
+#    swap and `mv op114 CX[24,3] -> 158` agree on dpacc and on cost to five figures while differing at
+#    45 op positions.
+#    THE LESSON IS GENERAL: a closure list is a map of the moves someone thought to enumerate.  The
+#    one move class nobody had named was worth more than the other 180 agents' acceptance gains
+#    combined; it was found by an agent handed the closure list and asked for one idea of its own;
+#    and then its SECOND FIELD was missed again by three lineages that had each closed the first.
+#    Supporting tool, worth rebuilding anywhere: an EXACT DETERMINISM ORACLE.  Back-propagate Z_a
+#    from each `M` to time 0; the measurement is deterministic iff the time-0 operator is pure Z.
+#    It split these 22 measurements 11/11 by sector and independently rediscovered the code's 17
+#    weight-4 stabilisers, which is how its correctness was checked.
+#
+# 0b. WHERE THE REST OF THE PROBLEM IS, MEASURED RATHER THAN ARGUED.  Nine states from SEVEN
+#    different lineages, reached by seven different routes at six distinct M counts and
+#    detectable-idle counts, scoring 0.86113 to 0.86147, ALL pooled into one narrow band of true
+#    level: 7.118, 7.382, 7.467, 7.482, 7.529, 7.545, 7.548, 7.573, 7.612 e-07.  The exchange rate
+#    along that frontier is +1.1e-07 to +2.3e-07 of level per 1e-3 of acceptance, so the remaining
+#    frontier is worth only about +0.0006 to +0.001 of score at a level pinned against the bound.
+#    NINE CANDIDATES WERE REFUSED for sitting in that band, including one reported as 0.86174 whose
+#    default read prints `score = invalid` at 15 failures (reproduced twice on a byte-verified
+#    circuit body) and one at 0.86207 -- the highest acceptance any agent reached -- which pooled
+#    7.5882e-07.  The mechanical reason the band is so narrow is now known: `ocanc = 1.222028e-07` is
+#    the GLOBAL MINIMUM over all 66 cat-pair re-hostings (the other 36 raise it, up to 3.3x) and is
+#    exactly invariant under all 9551 reorderings, while one measurement, `M 34`, carries 22% of the
+#    exact level as sole detector of 56 faults and 31 failing pairs.  The level is pinned from both
+#    directions, which is why re-linearisation searches all terminate in the same place -- and why
+#    the move class in 0, which changes neither, is where every gain of the last six promotions was.
+#    TEN CANDIDATES NOW.  The tenth is worth stating in full because it is the closest call in the
+#    search and because it fixes the arithmetic behind the whole standard.  A state at p_acc 0.86220
+#    -- +0.00014 over this report, a genuine 14-sigma acceptance gain, reached by the same schedule-
+#    field lever that produced this report, on a different base -- pooled 7.164e-07 +- 1.32e-08 over
+#    twelve mutually independent 400M streams (originating six 7.1425e-07, shepherd's six on seeds
+#    44-49: 250, 264, 260, 242, 226, 249 = 1491 / 2.06928e09 = 7.205e-07).  It clears the 7.2e-07
+#    promotion line by 0.27 sigma, which is not clearance, and against this report it is +2.13e-08
+#    +- 1.85e-08 of level for +0.00014 of acceptance: EXACTLY the frontier exchange rate of +1.5e-08
+#    to +3.2e-08 for that dose.  It was refused, and here is the expected-value arithmetic that the
+#    7.2e-07 line encodes and that nobody had written down.  A compliance check made from a single
+#    400M read carries sigma ~4.6e-08, so a state whose TRUE level is 7.16e-07 sits 1.8 sigma under
+#    the bound and prints `invalid` about 3.5% of the time, while one at 6.95e-07 sits 2.3 sigma under
+#    and fails about 1%.  Buying +0.00014 of score at +2.5 points of ruin probability costs
+#    0.025 x 0.862 = 0.0215 of expected score to gain 0.00014 -- a 150:1 bad bet.  THAT is why the
+#    line sits ~1e-07 under the bound rather than at it, and it is why every frontier trade in this
+#    search should be refused no matter how real its acceptance gain is.  Only moves that buy
+#    acceptance at a level that is flat or lower are worth taking, which is the entire reason section
+#    0's move class matters.
+#
+# 1. THERE IS EXACTLY ONE CHEAP REJECTION CONDITION IN THIS CONTENT, AND SPENDING IT ENDS THE
+#    CHANNEL.  Every `M` is a rejection condition, not a gate: deleting one while keeping all 140 CX
+#    of its gadget leaves the syndrome extracted, the ancilla returning to |0> deterministically and
+#    |T_L> intact, and removes one acceptance constraint.  All 23 single deletions are exactly
+#    state-preserving (certify by deleting M_i and appending a fresh M on that qubit at the end, so
+#    one `exact.valid` call proves state, ancilla return and determinism at once).  Seven seats carry
+#    undetected-fault mass and are unusable at any price.  The op-228 seat on qubit 21 -- the 21/23
+#    cat-parity check -- costs 1.39e-05 of modelled error per unit acceptance where the next
+#    comparable seat costs 1.11e-04, an 8.0x gap, and it is the same seat on all four bases where it
+#    has been priced.  Re-sweeping after withdrawing it, the cheapest usable second seat costs
+#    3.30e-04 per unit: 24x worse.  The channel does not regenerate -- removing any of the remaining
+#    22 now costs >= +2.30e-07 of level against ~1.0e-07 of headroom.  Two surprises from the sweep:
+#    withdrawing a rejection condition can LOWER p_acc (two of 23 seats lose 0.000163) and three
+#    seats are exactly neutral, because removing an `M` perturbs the ALAP schedule and the charged
+#    slot that appears can outweigh the freed constraint.  Acceptance is not monotone in the M count.
+#    TWO INDEPENDENT LINEAGES converged on a byte-identical 22-M circuit from different bases by
+#    different routes.  Separately, TWO of the 22 surviving conditions are INERT: dropping them is
+#    exactly state-equivalent, takes the count to 20, and leaves p_acc unmoved to five digits -- they
+#    reject nothing and detect nothing.  Found independently on two bases (ops 121/141 and 122/141).
+#
+# 2. GATE ADDITION IS DEAD BY ARITHMETIC, AND SO IS MOST OF THE FRONTIER.  One CX is worth 5e-04 to
+#    1.35e-03 of acceptance, while the ENTIRE headroom from here to the bound is worth only +5.3e-04
+#    to +9.9e-04 of acceptance.  No gate can be added that pays for itself.  The same arithmetic is
+#    why the eight frontier states above are not promotable: they spend the whole budget for less
+#    score than it costs.
+#
+# 3. THE CHANNEL RATCHET, WHICH BUILT THE CONTENT THIS STANDS ON.  Acceptance and level trade off
+#    only if the search is allowed to spend the budget.  Pin every modelled channel at the CURRENT
+#    state's own value, make p_acc the sole objective of a wide-move exact-state-valid anneal, then
+#    RE-PIN on whatever state wins and repeat.  Four consecutive steps gave 0.85892 -> 0.85940 ->
+#    0.85966 -> 0.859960 with the modelled error FALLING and every distance-bearing term unchanged.
+#    Two refinements found later: (a) file TWO record classes per round -- PROGRESS (p_acc above the
+#    global best) and FUEL (p_acc at the root's value with strictly lower error) -- and re-base onto
+#    the best; FUEL is what keeps the frontier from emptying.  Three controls confirm the ordering
+#    matters: ratcheting acceptance without descending the error first gave zero progress in all
+#    three.  (b) The caps hold only on the COMPOSITE, never move by move: the leg swap that produced
+#    one base is idle-neutral, p_acc-flat and worse on every pinned channel, so any monotone per-move
+#    filter rejects the only door to it.  A local ceiling inside one content means the BASE is wrong,
+#    not that the content is exhausted.  NOTE: the acceptance ratchet is now CLOSED on this content
+#    at depth 3 -- 28 valid swaps, 756 pairs, 19656 triples, zero gaining -- and the full 379-state
+#    slide class is priced, with refunders giving level back at 0.43-1.08e-07 per 1e-3 while
+#    det-cutters spend at 0.75-1.55e-07, so no trade profits in either direction and composites are
+#    additive rather than sub-additive.
+#
+# 4. ACCEPTANCE IS NOT A COUNT, AND det_slots IS THE DELIVERY VARIABLE.  Maximising p_acc over the
+#    exact operator-slide class under pinned guards found a point at +0.000325 of acceptance with
+#    charged idle and trailing idle IDENTICAL to its predecessor, on identical gate content and a
+#    literally unchanged unitary.  Reordering changes WHICH faults are detected, not how many exist.
+#    Sharpened since: of eight acceptance-positive slides on one base, those that cut `det_slots`
+#    delivered 94-101% of their predicted gain and the one that did not cut it delivered 0%, measured
+#    at 400M to +-1e-05.  The oracle's `paccost` OVER-COUNTS trailing idle -- it credits 8 slots moved
+#    from interior gap to trailing as a gain of 120->112, but trailing idle costs no acceptance at
+#    all, so that move delivered 0% (-1e-05 +- 5e-05 against a predicted +1.69e-04, 3.4 sigma).
+#    Useful throughput fact: 9503 single-operator slides on this content collapse to 73 distinct
+#    LAYERINGS, because operations inside one layer act on disjoint qubits, so two orderings with the
+#    same layering ARE the same physical circuit -- 44 minutes of exhaustive search becomes 28
+#    seconds, and a pinned random walk over the same class had returned an empty pool after 2566
+#    proposals, a sampler failure mistaken for a property of the base.
+#    THE ACCEPTANCE ORACLE, UNIFIED AND SETTLED AFTER COSTING AT LEAST THREE LINEAGES A SESSION EACH:
+#        d p_acc = -0.836 . d( det + nonPauli )
+#    nonPauli mass is rejected at the SAME rate as detected mass -- the nonPauli coefficient solves to
+#    0.847 against det's 0.836 on the first state ever measured with nonPauli unpinned, and the
+#    det-only form is just the nonPauli-pinned special case, reducing exactly on all three such states.
+#    This derives, rather than patches, the earlier finding that a det -> nonPauli transfer buys
+#    exactly ZERO acceptance: that is the case Ddet = -DnonP.  The history is worth knowing because it
+#    is the shape of mistake this problem rewards: one lineage calibrated a det-only basis, broke it at
+#    6 sigma on a move that shifted T gates, replaced it with an UNDET basis, and then refuted that too
+#    by straddling (det-form predicted 0.86162, undet-form 0.86197, the evaluator printed 0.86184) --
+#    all three readings were of one two-term law seen through a pinned variable.
+#    THE SECOND TERM WAS FINALLY COMPUTED BY THE LAST AGENT OF THE SEARCH, AND IT IS BIG.  nonPauli
+#    mass is 0.04987 -- 27.8% of the whole fault budget, LARGER THAN ALL IDLING COMBINED (0.0378).
+#    Every instrument in this header lives in the Z sector, where nonPauli mass is identically zero by
+#    construction, so for 199 agents this term was carried as a pinned unknown rather than a number.
+#    Two consequences, both corrections to things stated above:
+#      * total mass is fixed under reordering and det + nonPauli = tot - und, so the oracle COLLAPSES
+#        to d p_acc = +0.836 . d(und), a one-term law.  Predicted against measured on two fresh
+#        states: +0.00023/+0.00023 and +0.00014/+0.00013.
+#      * the Z-sector instruments report und = 0.02255; the TRUE value is 0.02984.  Every strict-Pareto
+#        screen in this search, mine and the swarm's, ran on the smaller number.  Re-running on the
+#        corrected coordinate over 5295 mass-neutral candidates -- now including the Z-type supports,
+#        which carry no frame condition and had never been searched at all -- still returns ZERO
+#        strict-Pareto members, and so does a both-sector order-2 instrument, in which 48.9% of the
+#        order-2 sum turns out to be INVISIBLE to the Z-only instruments (1.2789e-07 over 51 pairs
+#        against 6.5314e-08 over 29).  One case reads +0.14% on Z-only and +49.97% on the full sum.
+#    This also puts a number on section -1's signed failure of the level law across the detector set:
+#    pure retargets transfer at 1.61x from Z-only L23 to LER and 0.67x from the FULL L2, against 8.2x
+#    for detector deletion -- because a detector also catches X/Y faults that no Z model can see.  The
+#    frontier then becomes arithmetic: 1.049e-07 of headroom admits full dL2 <= 1.565e-07, and the
+#    cheapest acceptance-raising state in the neighbourhood costs 1.647e-07.  All six candidates are
+#    over the bound, the closest by 0.7%.  nonPauli mass is itself rigid -- spread over all 35 T gates
+#    with no single one above 12%, and unchanged at 0.04987 across essentially all 5295 candidates,
+#    because ALAP normalises file order away and pins every T at its latest admissible layer (`T 13`
+#    schedules to layer 24 from all 90 of its legal file positions).  A second lineage measured the
+#    same rigidity on the complete single-leg field, where nonPauli mass takes EXACTLY THREE VALUES,
+#    base +- 4.266667e-04 -- the same 8-CX-branch quantum as blind mass.
+#    AND THE ORACLE IS NO LONGER A FIT.  Because nonPauli's only reducer is a PURE det <-> nonPauli
+#    transfer, there exists a state that pins d_undet, L2, s0, depth and idle to exactly zero change
+#    while separating the two rival oracles by 3.6e-04 -- SEVEN TIMES the read error.  Pre-registered:
+#    det-only predicted 0.86170, unified predicted 0.86206.  The evaluator printed 0.86207.  DET-ONLY
+#    IS REFUTED AT 7.4 SIGMA and the unified form is 7/7 across a 22x range of dp_acc.  The
+#    disagreement that cost three lineages a session each is closed by measurement, on the one state
+#    in the neighbourhood capable of closing it.
+#
+# 5. THE IDLE PRICE, AND WHY IT COULD NEVER BE MEASURED BEFORE.  A detectable idle slot costs
+#    3.14e-08 +- 0.60e-08 of level, 5.2 sigma -- measured at a 68-SLOT DOSE, because that is the only
+#    way it can be measured.  The per-slot cost sits below the ~3e-08 within-family resolution floor
+#    (see 6), so one or three slots at a time is unmeasurable IN PRINCIPLE, at any shot budget.  That
+#    single fact retires a long list of inconclusive idle experiments in this search, including two
+#    earlier shepherd figures derived by report-differencing.
+#    THE CORRECT CUTOFF FOR "DETECTABLE" IS THE LAST X-TYPE LEG, NOT THE LAST GATE.  Idling noise is
+#    pure Z, and Z on a data qubit is detected ONLY by an X-type leg (ancilla control -> data target),
+#    so each data qubit's Z-coverage cutoff is its final X-type leg: idle before it costs acceptance
+#    only, idle after it costs level only.  On that cutoff the report's 161 data idle layers split
+#    det 90 / und 71, where the gap-versus-tail accounting earlier in this header gives 110 / 51 --
+#    the two cutoffs differ by 20 layers, and the X-leg one is the physical one.  The dial is real and
+#    exactly as linear as advertised (p_acc moves ~1.8e-04 per converted layer, level ~5.8e-08 per
+#    undetected layer) and it is NOT BANKABLE at this point: ~2.5e-08 of pooled headroom is under one
+#    layer.  Total data idle reduces only 161 -> 160 anywhere on the manifold and undetected idle
+#    cannot go below 71 at all, so THE ACCEPTANCE FLOOR AND THE LEVEL FLOOR OF THE ORDERING MANIFOLD
+#    COINCIDE at this content.  That is the cleanest account anyone has given of why re-linearisation
+#    plateaus here.  Coverage and HOOKS are separable and were isolated: two states with identical
+#    undetected mass (76) differing only in whether a check's internal leg order could be permuted
+#    measured 2.95e-06 against 9.85e-07, so hook scrambling was 3x the damage, independent of coverage.
+#
+# 6. WITHIN-FAMILY LEVEL DIFFERENCES BELOW ~3e-08 ARE NOT REAL, AND A CANDIDATE MUST BE DIFFERENCED
+#    AGAINST THE SAME STREAMS.  Four individually-certified siblings at one oracle acceptance, with
+#    o1, o2 and the T-sector identical, gave 792 / 737 / 753 / 750 failures on the same three streams
+#    -- chi2 2.22 on 3 dof, p = 0.69.  One state, four labels.  Nothing smaller than 3e-08 is worth
+#    chasing, and a rung whose dose sits below it returns a formally useless coefficient (one measured
+#    at +7.9e-09 gave c = 1.14 +- 3.26).  Equally important: difference a candidate against the
+#    INCUMBENT'S OWN READS OF THE SAME STREAMS, never against a pool drawn from other streams.  This
+#    state reads 7.548e-07 on both prescribed large reads while pooling 6.972e-07 over eighteen 400M
+#    streams; two separate agents charged that entire gap to their own move before catching it, one
+#    reporting a spurious "+1.45e-07 per idle slot" and one a spurious "+2.1 sigma model failure"
+#    that was +1.11 sigma once matched.  Both retracted.
+#
+# 7. THE LEVEL IS A THREE-TERM LAW WITH ZERO FREE PARAMETERS -- AND IT IS NOT A DESCENT DIRECTION.
+#    The three terms were each measured independently, by three lineages that had not seen each
+#    other's work:
+#      (a) `lerf`/`o1`, coefficient 0.847 +- 0.204 (c=0 rejected at 4.15 sigma, c=1 at -0.75 sigma).
+#          This had been UNMEASURABLE because `lerf` is rigid at ~2.727e-07 across the whole record,
+#          so the coefficient was unidentifiable and the fitted intercept silently absorbed it; five
+#          earlier estimates sprayed from 0.00 +- 0.59 to 2.86 +- 1.31.  One slide on this content
+#          breaks the rigidity and gives a 50x lever arm.
+#      (b) The T-CROSSING FLOOR, +2.07e-07.  Priced exactly -- the 2^k subset expansion over T
+#          crossings with T/T_DAG cancellation, acceptance provably untouched because X and XZ share
+#          the symplectic X-part -- it comes to o1 + 2.07e-07, CONSTANT to 3e-09 across thirteen
+#          pooled states spanning 6.795e-07 to 2.089e-06 of true level.  A FOURTH lineage, which had
+#          never seen that calculation, confirmed it experimentally: it found that 9 of the 45
+#          T-crossing CX sites are data-as-CONTROL legs which commute with T, enumerated all 25 free
+#          T-slides, and built an eight-variant dose ladder spanning 43 -> 51 crossing sites with
+#          acceptance pinned.  The level moved 0.0e-07 +- 0.6e-07, chi2 0.26/2, point estimate the
+#          wrong way.  Exact calculation and dose ladder agree: THE T SECTOR IS AN ARCHITECTURAL
+#          FLOOR, NOT A LEVER.
+#      (c) L2, the signature-cancellation channel, coefficient ~2.1-2.2.
+#    The decomposition closes: 0.847 * 2.727060e-07 + 2.07e-07 = 4.3798e-07 against a fitted
+#    intercept of 4.1921e-07, +0.34 sigma, with no slack left over -- the "intercept" was never a
+#    constant, it was the rigid `lerf` term plus the T-crossing floor.  The zero-free-parameter law
+#    fits four matched six-stream pools at chi2 2.34/4, p = 0.67.
+#    BUT: L2 IS VALIDATED UPHILL ONLY AND REFUTED DOWNHILL WITH THE SIGN WRONG.  Its dose ladder was
+#    a matched two-rung uphill test (one gate, dpacc / dlerf / det_slots / und_slots pinned exactly,
+#    coefficient 2.216 +- 0.428 at chi2 0.04/1, non-causality rejected at 6.05 sigma).  The unique
+#    DOWNHILL move on this content -- cutting 51% of the entire L2 channel -- raised the level 2.7x
+#    with the non-Pauli sector, o1, the schedule and the idle mass all exactly pinned.  The reason is
+#    now known: the s=0 pair term is exactly zero, so `o2` == L2 + const, and the record's
+#    graveyarded `o2` and its "surviving" L2 are THE SAME QUANTITY.  Two lineages had independently
+#    pushed that one coordinate downhill and watched the level rise.  Use the law to PRICE a move you
+#    have another reason to want; never follow it downhill.
+#
+# 8. WHAT DOES NOT RANK SCHEDULES, ALL REFUTED BY MEASUREMENT RATHER THAN BY ARGUMENT.  Pure
+#    re-linearisation within one multiset spans 6.40e-07 to 7.77e-07 of true pooled level.  Dead:
+#    the modelled error sum (an 8x range at FIXED acceptance moved the level 0.19e-07 +- 0.06e-07);
+#    the modelled numerator N; npl2 (coefficient +0.12 +- 0.14, ordered three measured states exactly
+#    backwards); a fitted CALIB constant (91% accounted for by one mis-charge of fault mass that
+#    STABILISES the state); trailing data idle (r +0.968, moved the level -5.6e-09 +- 6.8e-08 when
+#    actually changed); npl1; the detectable-idle COUNT as a level coordinate; undetected Pauli fault
+#    mass as an acceptance predictor (refuted with the SIGN wrong); the T-crossing site count (7b);
+#    `o2`/L2 as a descent coordinate (7); `npu`; and the oracle's own `dgate` term, which is spurious
+#    on BOTH axes -- one leg swap moves `dgate` by +4.267e-04 with non-Pauli mass, undetected mass,
+#    detected-Pauli mass, o1 and L2 all bit-identical and p_acc unmoved to five digits, the oracle's
+#    largest acceptance error on record at 3.6e-04.  Relatedly the acceptance oracle CANNOT RESOLVE A
+#    MOVE BELOW ~3e-04 at all; its residual runs -5.1e-05 to +1.83e-04 on 22-M states, with three
+#    states at one bit-identical `o2` spanning that whole range.  Two routes to the same det count
+#    with OPPOSITE signs of both d(pdet) and d(pnp) measured 7.482e-07 and 7.548e-07, within 0.1
+#    sigma, so the channel split does not set the level at fixed det.  Scored on undetected Pauli
+#    mass instead, the whole depth-25 leg-swap class collapses onto ONE line at +1.97e-07 of level
+#    per 1e-03 of acceptance, with the CX route and the idle route priced identically.  An exact
+#    order-3 model also fails, and fails informatively: it under-predicts the realised frontier cost
+#    by 2.4x (5.98e-08 predicted against 1.451e-07 per 1e-3 measured) because it is a Pauli-sector
+#    rate while the blind 41% moves with acceptance too -- exactly correct as a quantity and still
+#    mis-ranking, a PARTIAL account rather than a wrong one.  That is the shape of the whole
+#    graveyard.
+#
+# 8b. EVERY SURVIVING INSTRUMENT IN THIS SEARCH IS VALIDATED UPHILL ONLY.  This is the single most
+#    expensive generic fact here, and three lineages found it in three different coordinates.  L2's
+#    matched two-rung dose ladder (one gate, dpacc / dlerf / det_slots / und_slots pinned exactly,
+#    coefficient 2.216 +- 0.428 at chi2 0.04/1, non-causality rejected at 6.05 sigma) was UPHILL; the
+#    unique downhill move, cutting 51% of the entire L2 channel, raised the level 2.7x with the
+#    non-Pauli sector, o1, the schedule and the idle mass all exactly pinned.  The idle price of 5 is
+#    uphill-only BY CONSTRUCTION, and its downhill control is unmeasurable in principle, because 198
+#    is the floor and the only certified undetected-idle reduction is one slot (predicting -3.14e-08
+#    against the 1.19e-07 resolution floor of 6).  A two-price CX model shows the same asymmetry: mass
+#    removed -3.200e-04 predicted -1.28e-06 and measured nothing, while mass added +5.333e-05
+#    predicted +1.83e-07 and measured +1.42e-07 +- 9.1e-08.  USE THESE LAWS TO PRICE A MOVE YOU HAVE
+#    ANOTHER REASON TO WANT.  NEVER FOLLOW ONE DOWNHILL -- unless you are also gating `s0 == 0`, which
+#    is the MECHANISM for this entire section and is the one exception: see section -1.  The reason
+#    every instrument broke downhill is that all of them are built from channels the postselection can
+#    see, and the damage a descent does goes into the one order-2 channel it cannot.
+#    Two further oracle failures of the same shape, worth knowing before you build another one.  The
+#    det-basis acceptance oracle is refuted in BOTH directions: a det -> nonPauli transfer at pinned
+#    undet buys exactly ZERO acceptance (nonPauli is rejected like detected mass), and replacing it
+#    with an undet basis is refuted too, by straddling -- det-form predicted 0.86162, undet-form
+#    0.86197, the evaluator printed 0.86184; regressing four states returns a det slope of -0.037
+#    instead of -0.836, with maxerr equal to the read error.  Neither coefficient is calibratable at
+#    single-read resolution.  And `detp` is wrong BY THE ENTIRE WHOLE OF ITS PROMISED GAIN: four moves
+#    sit at certified dlvl exactly 0 where detp promises free acceptance, three of them return
+#    symft-exact detected mass bit-identical to the base at eight digits, and the largest was
+#    installed as a PRE-REGISTERED ADJUDICATION -- detp predicted 0.86199, the exact oracle predicted
+#    0.86162 unchanged, the evaluator printed 0.86162.  The visibility boundary is exactly
+#    acceptance-neutral in both directions, confirmed with the mirror move (detp up a quantum, blind
+#    mass down a quantum, truth unchanged).  Related mass identity: TRAILING-IDLE Z MASS IS PURE
+#    `undet`.  Gating the idle-198 shell gives d_det = +1.8e-16 and d_undet = -1.89e-04 for all 65
+#    slides, so removing an idle layer removes only ACCEPTED mass, costing 1.58e-04 of acceptance and
+#    buying nothing on detection.  That is the mass-side mechanism of the depth anti-lever in the
+#    RESOURCES block, and run in reverse it is where one of the promoted rungs came from.
+#
+# 9. WHY THE SURROGATE GRAVEYARD EXISTS: THE DOMINANT SECTOR IS CLIFFORD BUT NOT PAULI.  Exact
+#    order-1 Pauli-residual error on this content is exactly ZERO; exact order-2 is 1.2220278e-07,
+#    reproducing the `o2` column to every printed digit.  The bulk of the level lives in fault mass
+#    whose X component reaches a T gate, because X_q T_q = e^{i pi/4} T_q^dag X_q: an X arriving at a
+#    T passes through and FLIPS THAT T'S SIGN, and flipping a set S of T's inserts S^dag proportional
+#    to (I + iZ)/sqrt(2) after each -- a coherent superposition of 2^|S| Pauli branches each with its
+#    own measurement record.  So detection is NOT absorbing: a fault with nonzero signature can still
+#    be accepted, on branches where a T-sign flip cancels its signature.  That sector is NOT
+#    twirlable, because every data qubit carries both a T and a T_DAG and two crossings cancel
+#    ((I+iZ)(I-iZ)/2 = I); twirling anyway gives o1 = 1.47e-05, twenty times the whole level, and
+#    dropping it gives 18%.  And it SPREADS under CX into a two-qubit controlled-S that no
+#    single-qubit Pauli frame can represent.  `lerf.ler` is bit-identical to the `o1` column, so that
+#    column is the exact all-order Pauli convolution and the rest of the level is outside it.
+#
+# 10. THE T SECTOR IS PINNED BY THE ARCHITECTURE, NOT BY THE SCHEDULE.  Conjugating a Pauli by T
+#    splits it (T X T^dag = (X+Y)/sqrt2, T Z T^dag = Z), so a fault is non-Pauli iff its
+#    forward-propagated X component meets a T.  Let r(t) be the number of T ops remaining on that
+#    qubit; regions with r odd are "odd windows", and 35.2% of fault mass branches.  Adding the
+#    verification measurements collapses non-Pauli-ACCEPTED mass to 2.15e-04, with 99.2% of it on a
+#    SINGLE op, `CX 13 21`.  Sliding `T 13` before that CX is state-exact and is the only move that
+#    can remove the channel: it cut the channel 120x and went INVALID at 22 failures, LER 1.279e-06,
+#    acceptance -0.00072.  The control -- relocating `T 13` to just AFTER the same CX, same line-order
+#    move, parity unchanged -- reproduced baseline in every printed digit, because ALAP returns the T
+#    to the last layer when it has no successor.  So the split is net STABILISING.  Structurally:
+#    every data qubit is a CX TARGET exactly twice inside its own odd window, and those two touches
+#    are precisely its X-stabiliser legs (X-check = ancilla control / data target; Z-check = data
+#    control, diagonal).  So 34 of the 36 X-check legs sit inside odd windows, the longest diagonal
+#    run inside any window is 1 op, and since a T commutes only with diagonal ops, NO RELOCATION CAN
+#    MOVE AN X-CHECK LEG OUT OF A WINDOW.  Only 7 of 35 parity-shrinking slides even cross an op
+#    touching their qubit.  This is why relocations never certify.
+#
+# 11. THE READ IS THE GATE, AND IT IS NOT FREE.  At this acceptance the default 20M read accepts
+#    ~1.72e07 shots, so the bound sits at only ~13.8 expected failures.  The default read refuses a
+#    genuinely compliant state about 30% of the time and the 100M read about 10%: SEVEN states in
+#    this search are compliant and still printed `invalid`, including one that beat its incumbent on
+#    acceptance AND on both larger reads.  It also runs the other way -- the default read has now
+#    PASSED a NON-compliant state three times: one printed 0.86178 at 13 failures and read 8.819e-07
+#    at 76 failures on 100M; one printed 0.86113 at 12 failures and read 8.245e-07 at 71 failures on
+#    100M at identical p_acc to every digit; and a controlled pair differing in NO level-relevant
+#    quantity read 12 failures valid and 15 failures invalid, which is the first instance where the
+#    verdict cannot be blamed on the state.  ALL THREE PRESCRIBED READS VALID IS NECESSARY BUT NOT
+#    SUFFICIENT.  The operative standard, applied uniformly here: a pooled 400M-ONLY estimate at or
+#    below 7.2e-07 over at least SIX mutually independent streams, PLUS a printed score on all three
+#    prescribed reads.  Nine candidates were refused under it, including one reported as 0.86174
+#    whose default read prints `score = invalid` at 15 failures, reproduced twice on a byte-verified
+#    circuit body, and one at 0.86207 -- the highest acceptance any agent reached -- which pooled
+#    7.5882e-07.  Short pools regress hard in whichever direction they were lucky: three three-stream
+#    pools here moved by +0.29e-07, +0.42e-07 and -0.38e-07 when extended.
+#    THE SHARPEST SINGLE INSTANCE, and it would have been the search's record score: one state printed
+#    `score = 0.86256` ON THE DEFAULT READ while the 100M read of the SAME circuit printed `invalid`
+#    at 71 failures.  Its author reset it on the 100M evidence rather than the headline.  A second
+#    state printed `score = 0.86199` while pooling 9.599e-07, 4.29 sigma ABOVE the bound -- the widest
+#    printed-versus-true gap recorded.  And a mass-matched null control with ZERO mass change printed
+#    invalid.  If you take one operational rule from this header, take this one: NEVER act on a 20M
+#    read in either direction, and never extend a pool because you dislike what it says -- that is the
+#    same error as hunting a luckier read, and three agents caught themselves doing it.
+#    A FOURTH INSTANCE, FROM THE LAST WAVE: a state printed 0.86222, a record, on the default read and
+#    was reset by its own author, because the 100M read of the same circuit came back invalid by
+#    exactly one failure -- and since default and 100M are BOTH seed 0, the lucky 11 failures are a
+#    SUBSET of the 69, so the two are not two readings but one.  Pooling only the mutually independent
+#    reads gives 7.230e-07, above the standard and +0.09 sigma from that author's own prediction.
+#    THE GATE IS NOW QUANTIFIED FROM BOTH SIDES AT ONCE, which is the last thing this search learned
+#    and the reason it stops here rather than at an exhausted move list:
+#      * FROM ABOVE -- the three prescribed reads form ONE NESTED gate, and a genuinely compliant
+#        state at exactly 7.2e-07 prints valid on all three only 44.7% of the time; at this report's
+#        6.95e-07 only 55.8%.  Two lineages computed that independently and agree (55.8% and ~56%).
+#      * FROM BELOW -- the default read reports p_acc to +-0.00005, so A SCORE IMPROVEMENT MUST EXCEED
+#        ~0.00005 OF ACCEPTANCE TO BE RESOLVABLE ON THE READ THAT REPORTS IT.  This was measured, not
+#        argued: a relocation composite priced at +1.28e-08 of level measured 6.960e-07 at -0.06 sigma
+#        -- comfortably valid, the best price-to-delivery agreement of its session, genuinely cheaper
+#        acceptance than the frontier -- and still printed 0.86203, BELOW the base, because its
+#        +0.000046 prize is smaller than the read's own resolution.
+#    So the two constraints close on each other: gains small enough to be safely affordable do not
+#    print, and gains large enough to print cost enough level to risk the nested gate.  That is the
+#    real terminal condition at this base, and it is sharper than "the move classes are closed."
+#
+# 12. CERTIFY-THEN-FILTER, NOT FILTER-THEN-CERTIFY.  Channel-ranked depth-2 search is hopeless:
+#    0 valid in ~11,400 certifications across four exhaustive sweeps, because relocations and block
+#    shifts change the ASAP schedule exactly when they cross a non-commuting op.  Inverting the order
+#    gives 120/120 leg swaps, 65/65 pairs, 193/193 descent triples and 17/19 gain triples, and found
+#    the first gain living in a PAIR WHERE NEITHER MEMBER GAINS ALONE.  Two warnings about the
+#    filters themselves.  (i) Idle-Z detection is BINARY per (qubit, idle-run) -- every detfrac is
+#    exactly 0.000 or 1.000, since a run's Z either reaches some M or it does not -- so any proxy that
+#    AVERAGES it per qubit reads flat and prunes the entire candidate set; two "clean negatives" in
+#    this search were artifacts of exactly that.  (ii) dL2 and dlerf are MEANINGLESS on any circuit
+#    that has not passed `exact.valid` first: a 333-state measurement-addition sweep showed -5.55e-08
+#    and -2.21e-07 of apparently free level before all 333 turned out to fail exact equivalence,
+#    because postselecting a non-deterministic outcome projects away |T_L> and the instruments
+#    happily credit the added M as a free detector.
+#
+# 13. WHAT IS *NOT* CLOSED, AND IS THE BEST PLACE TO SPEND THE NEXT AGENT.  The leg-assignment class
+#    of section 0 has been declared spent FOUR TIMES by four lineages and has paid SIX rungs.  Every
+#    one of those declarations was true of the field that lineage had enumerated: the target field was
+#    mapped exhaustively (806782 single-unit permutations, 127 p_acc-up, 11 valid, 16 valid members in
+#    all, 5 affordable, four of the five on one unit), closed at depth 2 over all eleven X units, and
+#    closed over the whole Z sector -- and then the SCHEDULE field paid two more rungs.  Two live
+#    openings follow.  First, every rung MOVES THE BASE and the class does not compose, so each
+#    promotion re-opens the whole enumeration; the enumeration is cheap (minutes) so "is there another
+#    rung here" is answerable rather than arguable, and it has been answered YES six times running.
+#    Second, nobody has enumerated the two fields JOINTLY -- target and schedule bijections composed
+#    on the same gadget -- and the fields are known to intersect wherever two legs of one check are
+#    adjacent in the op order, so the joint class is strictly larger than the union of the two that
+#    have been searched.
+#    BOTH OPENINGS WERE THEN TESTED BY THE LAST WAVE AND BOTH ARE NOW SHUT AT THIS BASE, SO READ THIS
+#    PARAGRAPH BEFORE SPENDING AN AGENT ON THE TWO ABOVE.  The leg class was closed UPWARD from
+#    transpositions to all 890 3-cycles: 2 state-exact gainers, both coordinate-identical to anc24
+#    transpositions already measured and reset.  Across all 472 state-exact single moves at this base
+#    there are ZERO strict Pareto moves, and an exhaustive additive subset search to DEPTH 4 returns
+#    zero as well.  And the nominal arbitrage is real in the RATES and unrealisable in the QUANTITIES:
+#    closing the acceptance side of the loop needs 5.80e-05 more `dtdet` than the entire gainer
+#    inventory supplies.  A second lineage reached the identical conclusion from the unfiltered
+#    relocation map by the identical capacity argument, without knowing of the first -- two
+#    independent derivations of a capacity bound is the strongest closure in this header.
+#    The `s0` gate is NOT a reason to re-run any enumeration: its domain is empty in this regime
+#    (section -1), so switching it on changes no verdict.
+#    Separately, the relocation class was never finished on the right
+#    coordinate: a 9781-candidate pass timed out while scoring the oracle's `dgate` term, which is
+#    spurious (8), so that class is unexamined on undetected mass.  And `detp` sums only
+#    Pauli-visible faults while the true oracle is the symft-exact detected mass; they agree for the
+#    9045 relocations preserving the blind partition, but the 506 that do not were all discarded on a
+#    phantom acceptance charge -- one off by 13.8x, many by infinity.  Repricing those 506 is what
+#    produced two of the four gains in a separate lineage.  Blind mass is quantised to steps of
+#    exactly 4.2667e-04 = 8 CX fault branches and takes only four values across the whole orbit.
+#    THAT BUG IS NOW FIXED IN CLOSED FORM, AND IT IS THE CHEAPEST GOOD INSTRUMENT HERE.  `detp` is
+#    wrong by exactly `dblind`; the correct coordinate is
+#        tdet = sum of mass over faults that are BLIND *OR* PAULI-DETECTED
+#    because the whole blind sector is rejected too.  It matches the symft-exact oracle to 7-8 digits
+#    on nine points, and the adjudication was pre-registered on a state where the two coordinates sit
+#    a FACTOR OF NINE apart (detp predicted a -4.80e-04 gain, tdet -5.33e-05; the oracle returned
+#    0.14847900 against tdet's predicted 0.14847900).  It also DERIVES the phantom family that three
+#    lineages had catalogued as an anomaly: a phantom is any move with ddetp = -dblind, hence
+#    d(tdet) = 0 -- which is also why the phantom family turns up at constant idle, so idle is not a
+#    safe proxy for it.  It costs ~0.2 s from `faults()`, five times cheaper than the level pass, and
+#    that is what makes 1538-candidate sweeps and depth-5 composite searches affordable at all.
+#    ITS DOMAIN OF VALIDITY IS A CONSERVATION LAW, NOT AN EXCEPTION LIST.  THE BLIND SECTOR IS
+#    CONSERVED: of 623 exact-Pareto candidates only 16 reduce blind mass and every one pays it back in
+#    `ddetp`, nine cancelling exactly (three pre-registered exact-cancellation relocations returned
+#    oracle p_acc 0.862043 on all eight digits).  The only moves that appear to beat `tdet` are
+#    precisely the ones that break the conservation, and a boundary-breaking move's phantom gain is
+#    the size of its conservation deficit.  The blind sector is also 98.3% irreducible, cross-
+#    validated two ways: 2 of its 116.88 quanta are transferable (1.7%) and the exact S-power frame
+#    recovers 1.74%.
+#    AND THE CONSERVATION-BREAKERS WERE MEASURED, WHICH SETTLES THE PHANTOM DISPUTE BY READ RATHER
+#    THAN BY SOURCE-READING.  A later agent noticed that the other lineage's `fast.py` computes
+#    p_acc = exp(-(pdet+pnp) + CALIB) with pdet+pnp = 0.14966167 equal to its `tdet` exactly, i.e.
+#    THAT worktree's acceptance coordinate never carried the `detp` error at all -- and concluded, on
+#    that basis, that its two conservation-breaking moves were genuine.  Four matched reads on one
+#    stream say the opposite: ordinary moves deliver 0.892 +- 0.066 of their promised acceptance (an
+#    ordinary purchase 0.89 +- 0.07 at a 5x lever, an ordinary refund 0.94 +- 0.30) while the two
+#    conservation-breakers deliver -0.29 +- 0.34, the two groups 1.18 +- 0.35 apart at 3.4 sigma, and
+#    one of the breakers is the only level-hot read of the four (+2.0 sigma).  So the law names as its
+#    only genuine out-performers exactly the moves whose gain does not materialise, and they are
+#    mispriced on BOTH coordinates at once.  The agent recorded its own docstring argument as sound
+#    about the coordinate and wrong as a clearance, and separately had a diagnosis refuted by its own
+#    isolating control (predicted p_acc 0.86183, read 0.86184).  CONSERVATION IS THE DOMAIN BOUNDARY
+#    AND NOT A LIST OF OPPORTUNITIES.
+#    THE ARITHMETIC THAT ENDS THE SEARCH, AND THE ONE RESULT THAT NEEDED NO READ AT ALL: the best level
+#    instrument 200 agents produced carries sigma_int = 1.2e-07, which is 3.2 to 5.6 TIMES the
+#    2.49e-08 of headroom remaining under the bound; and the three prescribed reads are one NESTED
+#    gate that even a genuinely compliant frontier state clears only about 56% of the time.  No
+#    candidate on the board was worth re-rolling that gate against +0.0002 of score.
+#    THE BIGGEST UNSEARCHED THING IS NOT A MOVE CLASS, IT IS A WEIGHT.  All the idle accounting in this
+#    header -- the det/und split, the per-slot price, the coverage cutoff, the trailing-idle mass
+#    identity -- governs 200 x 1.89e-04 = 0.0378 of fault weight, while the 140 two-qubit gates carry
+#    140 x 8e-04 = 0.112, THREE TIMES AS MUCH.  That ratio was measured the hard way: a self-duality
+#    X <-> Z basis flip (reverse a check's four legs, add or remove two ancilla H, same support,
+#    constant CX / M / qubit / depth) reproduced every idle figure in this header exactly, predicted a
+#    tens-of-percent LER change, and delivered 13x -- because dropping an X-type check does not expose
+#    a few idle layers on its support, it exposes those data qubits' ENTIRE DEPOLARIZE2 HISTORY in the
+#    Z channel.  Per-qubit idle-layer counts are not a proxy for undetected Z weight.  This is the
+#    best concrete candidate for the unseen channel that defeated the coverage model, and it is the
+#    only one with the right order of magnitude.
+#    Finally, DEPTH 24 IS REACHABLE after all, and the closure that said otherwise was wrong for a
+#    stated reason: "commuting reorderings do not change the DAG" holds only for transpositions of
+#    DISJOINT ops, because two commuting ops sharing a qubit keep that qubit's chain length but move
+#    where cross-edges attach, changing the ASAP makespan.  A plateau walk of commuting transpositions
+#    reached depth 24, exact-certified, in 3 of 6 restarts -- a route absent from the 53,592-relocation
+#    enumeration that had "closed" it.  Every scan written under the old claim hard-filtered
+#    `depth != 25 -> skip`.  The region is nonetheless worse and now closed with evidence: the idle
+#    floor is 198 at depth 25 against 204 at depth 24, dropping a layer costs 45 first-use layers and
+#    nets >= 6 extra idle slots, and 1.2M accepted proposals never went below 198 with zero exact
+#    cancellations.
+#
+# ================================== WHAT IS CLOSED ==================================
+#
+# GATE CONTENT.  All CX deletion is closed at 140: 0 of 140 singles, 0 of 325 data-data pairs (none
+# even preserve the data state), 0 of 540 same-ancilla leg pairs, and different-ancilla leg pairs are
+# excluded by argument because two different measured operators lose determinism independently, so
+# neither can repair the other.  The 11 repeated (control,target) pairs do NOT cancel by CX^2 = I --
+# they fail at the state oracle.  In the 141-CX predecessor 9 of 10 repeated pairs did cancel
+# state-preservingly to 139 CX with every measurement still deterministic, but all 14 such states
+# carried undetected-fault mass 16-121, and their large acceptance jump (+0.0073 to +0.0506) IS the
+# tell: the second CX of each pair is what makes an ancilla fault detectable.  139 CX is separately an
+# exhaustive negative over all 16,384 remaining cage assignments.  All 34 contiguous CX runs are
+# already GF(2)-minimal.  The stabiliser weight spectrum is {0:1, 4:17, 8:187, 12:51} with no weight-6
+# element, and the 17 weight-4 elements span only rank 7 of 8, so both check sectors sit at the
+# weight-36 generator floor and no CX is recoverable by re-basing.  Dropping the one rank-redundant
+# weight-8 Z-check reaches 135 CX at p_acc 0.86073 and LER 4.299e-06.  Collapsing a cat group is
+# state-exact and LER-fatal: all 16 collapses verify `exact.same` True, and the best -- a real +0.0045
+# of acceptance -- measured 1.410e-06, because the 2+2 split of a weight-4 check exists precisely so
+# one ancilla fault gives a weight-1 rather than a weight-2 data error.  Deleting a cat VERIFICATION
+# is nearly free; removing the SPLIT is fatal.  35 T is minimal with no inverse pair cancellable over
+# 765 exact tests.  The logical-T cage is 4 CX, not 8 (the fold and unfold sets need only realise the
+# same GF(2) functional); a zero-CX cage is impossible over 8172 sites and 38 labels.  The encoder
+# prefix is exactly re-synthesisable -- a CNOT network is one element of GL(17) acting on all columns
+# at once, so only the column span matters -- but sub-12-CX is closed by MECHANISM, not by search:
+# systematic synthesis needs >= 13 CX over all 187 information sets, exact IDA* refutes every network
+# of <= 8, and an independent 12-CX network with identical count and identical prepared state has
+# DOUBLE the calibrated level purely from reuse depth 3 vs 2, because a CX writing a qubit later used
+# as a control is X-fault fan-out.  Fewer encoder CX costs more than it saves.
+#
+# MOVE CLASSES.  The acceptance ratchet is closed at depth 3 (28 valid swaps, 756 pairs, 19656
+# triples, zero gaining) and the 379-state slide class is fully priced, with `(121,126)` the unique
+# class optimum by matched-stream measurement.  M-slides and H-slides are PHYSICALLY NULL -- 610 + 1868
+# enumerated, zero survive layer dedup.  Cat-pair leg re-hosting is a genuine state-exact rewrite
+# class (if ancillas A,B are joined by `CX A B` and only ever act as controls, or only as targets,
+# until the uncompute, then swapping a leg's host is exactly state-preserving because `CX A d` and
+# `CX B d` act identically on span{|00>,|11>}): 8 groups, 66 of 70 legal flips certify at nsil 0,
+# touching no gate count, no measurement and no time slot -- and it is closed in BOTH coordinates,
+# with zero acceptance gain and a best descent of -6.95e-09 over all 2415 pairs.  All 25 free T-slides
+# are enumerated and closed on both axes (10).  Whole-gadget relocation is closed over 3319 contiguous
+# reinsertions of each of the 15 ancilla blocks plus 812 rigid shifts, moving modelled error by
+# <= 0.01% with trailing idle unchanged in all 82 schedule-valid trials.
+# THE COMPLETE SINGLE-OP RELOCATION MAP IS NOW FINISHED, and it finishes only once the oracle chain is
+# ordered correctly: `exact.valid` costs 0.398 s, THIRTEEN TIMES all three level terms combined, so
+# validity belongs LAST and rare, not second.  Every earlier pass that timed out had it second.
+# THAT RULE IS INVERTED BY A BETTER CERTIFICATE, FOUND BY THE LAST AGENT OF THE SEARCH.  For the
+# REORDERING sub-class, pairwise commutation alone decides equivalence: `reorder_ok` agreed with
+# `exact.valid` on 5387 cases, 100%, with ZERO unsound verdicts, at 0.21 ms against 27.9 ms -- 133x
+# faster, and cheaper than any level term, so for reorderings validity belongs FIRST.  Keep the
+# ordering rule above only for moves that change gate content, where no commutation certificate
+# applies.  Relatedly: compliance-GATED beam search reaches +5.835e-04 of acceptance where
+# field-then-gate scans cap at +1.78e-04, because the depth-2 winner is reachable only through an
+# acceptance-NEGATIVE parent -- a real defect in every greedy enumeration in this header, though
+# nothing found that way certified free, so none of it is installed.
+# 53040 candidates -> 2902 valid -> 68 distinct signatures.  Sweeping it for level REDUCERS: 308
+# exist and the largest is -8.47e-10, with `do1` and `do2` exactly zero -- thirty times below the
+# matched 400M resolution floor, i.e. unmeasurable in principle.  Composites in this class are
+# ADDITIVE to better than 2% (excess -2.46e-11 to +1.14e-11), the exact opposite of the support-
+# rebasing side's non-composition, so the class is a linear program -- and its optimum is empty.
+# AND THAT MAP WAS ONE-SIDED FOR 40 AGENTS: the enumerator discards any move with `pacc <= p0`, so
+# every relocation result above, and the 623-candidate exact-Pareto set two lineages built on it, is a
+# map of acceptance PURCHASES only -- about an eighth of the class.  Swept unfiltered (52670 moves,
+# deduped by mechanism-set hash, 560 s) there are 3840 LEVEL REFUNDS in 86 refund classes, five of
+# them valid circuits.  No valid move improves both coordinates at once, so THE BASE IS PARETO-OPTIMAL
+# IN THE EXACT COORDINATES OVER THE WHOLE RELOCATION CLASS, not merely over the filtered eighth -- a
+# stronger statement than anything the filtered map could support.  The "arbitrage-free market"
+# recorded earlier (buy 7.658e-08, refund 7.644e-08 per 1e-3, a ratio of 1.002) WAS THAT SELECTION
+# EFFECT: unfiltered, the richest valid refund is 1.197e-07 per 1e-3 and the cheapest valid purchase
+# 2.256e-09, FIFTY-THREE TIMES apart.  The conclusion survives anyway, for a different reason --
+# CAPACITY.  The cheap purchases supply only +2.09e-04 of acceptance in total, less than the cheapest
+# refund's own -2.34e-04 cost, so any refund has to be re-bought at rates that match it and the spread
+# cannot be worked.  A good conclusion reached by a broken argument is still worth re-deriving.
+# LEG-SUBSET DELETION ("class C") is closed exhaustively: of all 1755 leg subsets of all 23 units,
+# 7 are valid and every one is a complete 4-leg unit removal, so NO PROPER SUBSET OF ANY CHECK'S LEGS
+# IS DELETABLE -- the check set is leg-minimal.  7 of the 23 units are pure verification, 16 are
+# load-bearing.  The cheapest whole-unit removal measured +3.8564e-07 +- 7.14e-08 at +5.40 sigma
+# against a predicted +4.98e-08: a 7.74x UNDERPRICE, the third independent misprice of an off-orbit
+# move.  Scaling the other six by that factor puts all above 1.6e-06, and all 7 sit mid-T so no pre-T
+# cut exists.  T-SLIDES ("class D") are NULL BY PROOF, not by measurement: all 1551 pass
+# `exact.valid` and every one is exactly zero on dpacc / dpdet / dpnp / dpue and all three level
+# terms, because inside a T's commuting window the only ops on its line are diagonal gates and CX
+# with that line as CONTROL, none of which changes the X-arrival indicator.  No read was spent on
+# them -- evaluating a provably oracle-identical circuit is the prohibited re-evaluation of an
+# equivalent copy.  One more mispricing datum: the `M[25]` deletion is NOT a fourth misprice, it is
+# the resolution floor -- q25 is a FLAG, not a check ancilla (no H, copied off q24 and uncopied by a
+# second `CX[24,25]`, so `M[25]` catches hook errors inside the anc24 gadget and deleting it passes
+# `exact.valid` only because the uncopy restores the state); it read 0.86235 on the default read but
+# pooled 7.3008e-07 +- 1.88e-08, and its matched delta +1.5829e-08 +- 2.64e-08 against a predicted
+# +2.36e-09 is consistent with both hypotheses.  SIX MATCHED 400M STREAMS PER ARM CANNOT FALSIFY A
+# 2e-09 PREDICTION; do not treat an unfalsifiable prediction as a confirmed one.
+#
+# RESOURCES.  18 ancillas is a proven LOWER bound, two independent ways.  Taken over ancilla ROLES
+# rather than physical labels (measurements outnumber ancillas, so a label hosts several lives in
+# sequence and naive interval merging understates the overlap), peak lifetime overlap is 18 and for
+# interval graphs chi = omega.  Separately, life compatibility is a transitive partial order, so the
+# minimum physical-qubit count is a Dilworth chain cover -- exactly 18 here and on all 48 states
+# tested, with the peak-layer-overlap bound not tight in general because the binding antichain need
+# not sit in one layer.  17 columns is reachable but drops p_acc to 0.858082.  The reset pool is
+# closed.  Depth 24 is closed from four directions and carries about +1e-07 that no modelled
+# instrument sees: not single-move reachable from depth 25 (498 of 53,592 relocations reach it, 0 pass
+# the exact oracle); 22 unrestricted walks over ~160k proposals and 6.5k state checks never left D25;
+# a 140-CX depth-24 state at p_acc 0.85816 read 8.797e-07; and a depth-24 candidate dominating
+# simultaneously on p_acc, o3 AND npl2 was modelled at ~7.7e-07 and measured 8.665e-07.  Depth 25 is
+# held by the final verification chain.  `td` rigidity is a property of a content, not of this family
+# (171 on one base, 165 on another), and `o1` is NOT rigid across contents either -- six searches
+# reported it pinned at 2.7616e-07, but it reads 3.0668e-07 and 3.1515e-07 at detectable idle 101 and
+# 100 with gate content unchanged.
+#
+# HOW THIS CONTENT WAS REACHED -- the two whole-fault-location deletions, together +0.0009 of
+# acceptance, more than a hundred agents of re-linearisation produced:
+# (1) The 141-CX predecessor allocated 19 physical ancillas for a schedule needing 18.  Repacking the
+#     ancilla LIFETIMES -- not the labels; colouring labels merges the two lives of an already reused
+#     label and the packing question disappears -- gave a bit-identical schedule (every layer and
+#     every modelled channel unchanged, exact 2^17 overlap 1.000000000000) and deleted one
+#     X_ERROR(8e-4) reset site outright, worth +0.00069.
+# (2) An exhaustive sweep of the logical-T cage over (slot, control) assignments under the exact state
+#     oracle deleted one cage CX, 141 -> 140, removing one DEPOLARIZE2(8e-4) for +0.00021.
+#
+# THE TRAP THAT COST THE MOST, besides the read.  `exact.valid` -- the exact 2^17 state vector plus
+# determinism of every M -- is the complete criterion for a circuit being ACCEPTED AND SCORED, and
+# that licence is what unlocked every wide move class used here (arbitrary relocations, whole-ancilla
+# block translations, leg-endpoint swaps, cat root and member reassignment, M withdrawal).  But it is
+# NOT a distance gate: one lineage had 59 candidates pass both `nsil == 0` and `exact.valid` while a
+# calibrated order-1 term spanned 1.21e-06 to 1.22e-04, because it certifies the noiseless state and
+# measurement determinism, not that the checks still detect anything.  Wide-move searches need an
+# order-1 detection guard as well -- and `nsil` is not it, since it is structurally blind to npl1.
+H 3
+H 6
+H 1
+CX 3 2
+CX 6 16
+H 15
+CX 6 5
+H 13
+CX 13 4
+CX 13 11
+CX 4 6
+H 14
+H 19
+CX 19 20
+CX 15 5
+CX 4 8
+H 9
+CX 14 6
+CX 1 15
+CX 14 3
+T 6
+T_DAG 3
+H 0
+CX 0 16
+T_DAG 16
+CX 9 11
+CX 19 3
+CX 13 12
+H 17
+T_DAG 14
+CX 14 15
+H 10
+CX 11 15
+CX 2 7
+T_DAG 9
+H 21
+CX 2 6
+CX 0 2
+T_DAG 11
+CX 17 18
+CX 16 7
+CX 17 16
+T_DAG 7
+CX 20 16
+CX 8 6
+T_DAG 2
+CX 17 14
+CX 10 5
+CX 18 7
+T_DAG 6
+CX 10 13
+T_DAG 0
+CX 5 12
+CX 20 2
+CX 18 6
+CX 18 2
+CX 17 9
+CX 1 4
+CX 15 8
+T_DAG 4
+H 22
+T_DAG 12
+CX 19 4
+CX 17 0
+T_DAG 15
+CX 17 4
+CX 18 3
+H 24
+CX 20 11
+CX 18 11
+CX 20 15
+T_DAG 8
+T_DAG 1
+CX 20 6
+CX 24 25
+CX 17 15
+CX 21 23
+H 27
+T_DAG 13
+T 15
+T_DAG 5
+CX 19 1
+T_DAG 10
+CX 3 23
+T 4
+CX 20 5
+T 3
+CX 19 8
+CX 17 13
+H 32
+CX 18 10
+CX 20 12
+CX 18 8
+CX 11 21
+CX 17 1
+CX 19 7
+CX 19 14
+CX 27 29
+T 16
+CX 20 9
+T 14
+H 28
+T 2
+T 11
+T 6
+CX 22 2
+T 1
+CX 17 12
+CX 2 21
+CX 4 23
+H 31
+CX 22 16
+CX 24 11
+CX 16 23
+CX 24 3
+T 9
+CX 18 5
+CX 28 3
+CX 25 2
+CX 15 21
+CX 17 18
+M 18
+CX 22 6
+CX 5 23
+CX 25 16
+CX 19 13
+CX 19 10
+H 17
+CX 24 4
+R 18
+CX 2 18
+CX 28 16
+CX 22 14
+H 34
+H 33
+CX 25 15
+M 17
+CX 19 20
+CX 13 21
+T 10
+CX 19 0
+T 5
+M 20
+CX 21 23
+H 26
+M 23
+CX 28 14
+CX 16 18
+R 17
+CX 34 17
+T 8
+H 19
+CX 26 1
+H 21
+CX 8 27
+CX 14 18
+M 19
+CX 6 30
+CX 26 9
+T 7
+CX 26 4
+CX 3 30
+CX 12 29
+CX 6 18
+CX 28 7
+CX 17 2
+CX 26 11
+R 20
+CX 8 20
+CX 10 27
+H 22
+T 12
+CX 4 20
+CX 3 29
+M 18
+CX 15 20
+T 0
+R 23
+CX 32 23
+CX 0 30
+CX 1 23
+M 22
+CX 24 25
+CX 24 12
+CX 24 10
+CX 9 29
+CX 31 5
+CX 31 8
+CX 17 14
+CX 0 27
+R 22
+CX 33 22
+M 25
+H 28
+CX 1 20
+CX 16 30
+CX 22 8
+CX 31 12
+CX 7 27
+CX 12 23
+CX 4 32
+CX 32 23
+H 26
+CX 22 15
+CX 4 29
+H 32
+M 30
+CX 33 11
+H 24
+CX 27 29
+CX 31 15
+CX 34 3
+CX 34 0
+M 28
+CX 5 23
+CX 34 17
+H 27
+M 32
+H 34
+M 17
+T 13
+CX 33 9
+M 29
+CX 33 22
+M 27
+H 31
+M 22
+M 24
+M 20
+H 33
+M 26
+M 23
+M 34
+M 33
+M 31

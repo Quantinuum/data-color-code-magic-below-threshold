@@ -1,0 +1,379 @@
+# noiseless_state_prep.clifft from <workspace>/helios-emulator-2/Quantinuum/noiseless_state_prep.clifft
+# Benchmark edit: DETECTOR/TICK/comments dropped (acceptance uses the noiseless affine span = the same 34 parities); wires 0-16 relabelled Hom -> ft_check_17_1_5 with wire_to_488 = [5,8,12,15,9,11,13,10,3,14,7,16,1,4,0,2,6]; all other wires unchanged.
+R 40
+H 40
+R 41
+H 41
+R 42
+H 42
+R 43
+H 43
+R 47
+CX 40 47
+R 44
+CX 42 44
+R 45
+CX 43 45
+R 46
+CX 40 46
+CX 42 43
+CX 40 44
+CX 41 43
+CX 40 45
+CX 43 46
+T 45
+CX 40 45
+CX 40 47
+CX 41 40
+M 47
+T 40
+T 41
+T 42
+T 43
+T 44
+T 45
+T 46
+R 48
+H 48
+R 49
+CX 48 49
+CX 48 40
+CX 49 44
+T_DAG 40
+CX 48 41
+T_DAG 44
+CX 49 45
+T_DAG 41
+CX 48 42
+T_DAG 45
+CX 49 46
+T_DAG 42
+CX 48 43
+T_DAG 46
+T_DAG 43
+CX 48 49
+H 48
+M 49
+M 48
+R 50
+CX 41 50
+R 51
+H 51
+CX 51 44
+CX 51 41
+CX 44 50
+CX 45 50
+CX 51 46
+CX 51 45
+CX 46 50
+M 50
+H 51
+M 51
+R 5
+H 5
+R 15
+H 15
+R 11
+H 11
+R 14
+H 14
+R 7
+H 7
+R 16
+H 16
+R 1
+H 1
+R 4
+H 4
+R 52
+H 52
+R 54
+H 54
+R 12
+CX 5 12
+R 10
+CX 11 10
+R 3
+CX 7 3
+R 0
+CX 16 0
+R 2
+CX 1 2
+R 53
+CX 54 53
+CX 15 10
+R 9
+CX 2 9
+R 13
+CX 1 13
+CX 14 16
+R 6
+CX 7 6
+CX 5 15
+R 8
+CX 13 8
+CX 9 12
+CX 4 10
+CX 3 2
+CX 14 7
+CX 1 0
+CX 52 5
+CX 15 8
+CX 12 53
+CX 11 9
+CX 10 13
+CX 16 3
+CX 4 1
+CX 0 6
+CX 11 53
+CX 52 7
+CX 52 8
+CX 4 53
+CX 8 53
+CX 52 16
+CX 52 9
+CX 52 6
+CX 52 10
+CX 10 53
+CX 52 1
+H 52
+CX 54 53
+M 52
+M 53
+H 54
+M 54
+H 5
+H 8
+H 12
+H 15
+H 9
+H 11
+H 13
+H 10
+H 3
+H 14
+H 7
+H 16
+H 1
+H 4
+H 0
+H 2
+H 6
+CX 5 46
+CX 8 42
+CX 12 44
+CX 9 45
+CX 11 41
+CX 13 43
+CX 0 40
+CX 8 43
+CX 10 42
+CX 1 45
+CX 2 40
+CX 1 41
+CX 6 40
+M 40
+M 41
+M 42
+M 43
+M 44
+M 45
+M 46
+CX rec[-1] 1
+CX rec[-1] 0
+CX rec[-1] 4
+CX rec[-1] 2
+CX rec[-1] 6
+CX rec[-2] 1
+CX rec[-2] 0
+CX rec[-2] 4
+CX rec[-2] 2
+CX rec[-2] 6
+CX rec[-4] 1
+CX rec[-4] 0
+CX rec[-4] 4
+CX rec[-4] 2
+CX rec[-4] 6
+T_DAG 5
+T_DAG 8
+T_DAG 12
+T_DAG 15
+T_DAG 9
+T_DAG 11
+T_DAG 13
+T_DAG 10
+T_DAG 3
+T_DAG 14
+T_DAG 7
+T_DAG 16
+T_DAG 1
+T_DAG 4
+T_DAG 0
+T_DAG 2
+T_DAG 6
+R 21
+H 21
+R 17
+CX 21 17
+CX 17 15
+R 18
+CX 21 18
+CX 21 5
+T 15
+CX 18 10
+T 5
+CX 21 8
+T 10
+CX 18 14
+T 8
+T 14
+R 19
+CX 21 19
+CX 21 3
+CX 19 6
+CX 19 12
+CX 21 11
+T 3
+T 6
+T 12
+T 11
+R 20
+CX 21 20
+CX 21 13
+CX 20 0
+T 13
+CX 20 7
+CX 21 16
+T 0
+T 7
+T 16
+CX 21 18
+CX 21 9
+M 18
+T 9
+CX 21 1
+T 1
+CX 21 20
+CX 21 4
+M 20
+T 4
+CX 21 2
+T 2
+CX 21 19
+CX 21 17
+M 19
+M 17
+H 21
+M 21
+R 23
+H 23
+R 22
+CX 23 22
+CX 23 12
+CX 23 4
+CX 23 1
+CX 23 5
+CX 23 22
+M 22
+H 23
+M 23
+R 25
+H 25
+R 24
+CX 25 24
+CX 25 15
+CX 25 4
+CX 25 1
+CX 25 8
+CX 25 24
+M 24
+H 25
+M 25
+R 27
+H 27
+R 26
+CX 27 26
+CX 27 4
+CX 27 1
+CX 27 9
+CX 27 11
+CX 27 26
+M 26
+H 27
+M 27
+R 29
+H 29
+R 28
+CX 29 28
+CX 29 13
+CX 29 9
+CX 29 0
+CX 29 4
+CX 29 2
+CX 29 6
+CX 29 12
+CX 29 15
+CX 29 28
+M 28
+H 29
+M 29
+R 31
+H 31
+R 30
+CX 31 30
+CX 31 2
+CX 31 7
+CX 31 0
+CX 31 16
+CX 31 30
+M 30
+H 31
+M 31
+R 35
+H 35
+R 32
+CX 35 32
+CX 32 0
+R 33
+CX 35 33
+CX 35 10
+R 34
+CX 35 34
+CX 34 12
+CX 35 9
+CX 34 15
+CX 35 1
+CX 35 32
+CX 35 2
+M 32
+CX 35 6
+CX 35 34
+CX 35 33
+M 34
+M 33
+H 35
+M 35
+R 36
+H 36
+R 37
+CX 36 37
+CX 15 37
+CX 4 37
+CX 1 37
+CX 8 37
+CX 36 37
+H 36
+M 37
+M 36
+R 38
+H 38
+R 39
+CX 38 39
+CX 2 39
+CX 7 39
+CX 0 39
+CX 16 39
+CX 38 39
+H 38
+M 39
+M 38

@@ -1,0 +1,46 @@
+{
+  "kind": "state",
+  "case": "researcher113_1715_reset",
+  "code": "1715",
+  "circuit": "state/researcher113_1715_reset.tsim",
+  "p": 0.0008,
+  "noise_model": "ali",
+  "noise": {
+    "model": "ali",
+    "p_1q": 3.7500000000000003e-05,
+    "p_2q": 0.001,
+    "p_meas": 0.000781,
+    "p_init": 0.0005,
+    "p_linear_mem": 7.154437500000002e-05,
+    "p_coherent_mem": 3.431670703012897e-05,
+    "p_leakage": 0.00023951812500000005
+  },
+  "init_error_on_all_qubits": true,
+  "seed": 20263091,
+  "shots": 64000000,
+  "accepted": 51240096,
+  "discard_rate": 0.19937349999999998,
+  "logical_failures": 155,
+  "infidelity": 3.0249748165967525e-06,
+  "infidelity_interval95": [
+    2.5675045762656004e-06,
+    3.540447323201018e-06
+  ],
+  "raw_accepted": 51240096,
+  "raw_failures": 1902095,
+  "raw_infidelity": 0.03712122241144904,
+  "raw_infidelity_interval95": [
+    0.03706947334452847,
+    0.03717302378303921
+  ],
+  "detected_accepted": 49338015,
+  "detected_failures": 14,
+  "detected_discard_rate": 0.22909351562500002,
+  "detected_infidelity": 2.837568556416386e-07,
+  "detected_infidelity_interval95": [
+    1.5513252186929813e-07,
+    4.7609574205455585e-07
+  ],
+  "fallback_shots": 0,
+  "seconds": 372.6574418480159
+}

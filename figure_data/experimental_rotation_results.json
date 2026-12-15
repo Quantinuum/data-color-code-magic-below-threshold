@@ -1,0 +1,545 @@
+{
+ "description": "Hardware mirror snapshot for Figures 1 and 3. The headline estimates fit the binomial mirror decay F = 1/2 + A (1 - 4 eps_T / 3)^N_T at 40, 80 and 160 gates for each code. A separate 6.6.6 fit includes 320, 640 and 1000 gates as well. Unfiltered fits include every complete shot, including decoder erasure flags.",
+ "mirror_source_root": "<workspace>/overleaf-documentation/guppy-qec/experiments/mirror_benchmarking/results/hardware",
+ "mirror_source_readme": "<workspace>/overleaf-documentation/guppy-qec/experiments/mirror_benchmarking/plots/hardware/postprocess/README.md",
+ "mirror_snapshot": {
+  "date": "2026-12-14",
+  "downloads_utc": [
+   "2026-11-08T14:59Z",
+   "2026-10-31T09:28Z",
+   "2026-11-15T12:53Z",
+   "2026-11-22T23:48Z",
+   "2026-11-25T11:43Z",
+   "2026-11-25T12:38Z",
+   "2026-11-21T21:25Z",
+   "2026-11-22T23:56Z",
+   "2026-12-01T14:47Z",
+   "2026-12-07T10:51Z",
+   "2026-12-14T00:45Z",
+   "2026-12-11T13:37Z",
+   "2026-12-12T23:15Z",
+   "2026-12-13T11:24Z",
+   "2026-12-14T10:43Z",
+   "2026-12-14T11:36Z"
+  ],
+  "status": "The 40-, 80- and 160-gate datasets reached the intended shot counts. Replacement jobs supplemented one interrupted 6.6.6 job at 40 gates and two at 160 gates. The 6.6.6 job at 320 gates is complete; of the four 6.6.6 jobs at 640 gates, the first is still running, the second was cancelled after 16 shots and the third and fourth are complete; both 6.6.6 jobs at 1000 gates are complete. Running jobs are included up to their latest download (all with up to six attempts per magic state and no Steane or 4.8.8 counterpart).",
+  "provenance": "Per-length counts use raw_data/mirror_hardware/README_postprocess.md and were recounted from the combined raw exports. Steane totals are 98 failures / 239280 T gates and 62 / 230560 after filtering; 4.8.8 totals are 52 / 229920 and 28 / 209720. The 6.6.6 samples have 19 failures in 1983 complete 40-gate shots (two jobs), 22 in 979 complete 80-gate shots and 21 in 464 complete 160-gate shots (three jobs), 23 in 240 complete 320-gate shots, 34 in 138 complete 640-gate shots (four jobs) and 24 in 79 complete 1000-gate shots (two jobs), and 10 in 1882, 14 in 870, 7 in 349, 7 in 147, 7 in 49 and 3 in 14 after filtering; totals 143 / 476000 and 48 / 293120 (62 / 231880 and 31 / 200720 at 40, 80 and 160 gates). Frontier scores cover every complete shot at 40, 80 and 160 gates (per-shot PECOS DEMs with the memory verified_once noise model, export 2026-12-13); the decoding-time replay of the bootstrap decoder covers every complete shot at 40, 80 and 160 gates (6.6.6 rerun of 2026-12-03), and the 320-gate job and every complete 640- and 1000-gate shot; the decoder-agreement replay covers every complete shot, and the Frontier decoding times cover every complete shot at 40, 80 and 160 gates. Raw-source verification is recorded per run. Each cumulative job snapshot is included only once.",
+  "completion_denominator": "Received shot records, not requested shots still awaiting execution or download.",
+  "matched_t_counts": [
+   40,
+   80,
+   160
+  ],
+  "decoder": "Recorded online Bootstrap decisions; escalation cap 1.",
+  "interval_model": "Mirror fidelity uses one-sigma Wilson intervals. Fitted T-gate rates and suppression ratios use a negative log-likelihood increase of 0.5 with amplitudes fixed at their fitted values. At each ratio the distance-5 rate is reoptimized. Single-length fits fix A = 0.5. Kickback retains its one-sided 95% limit.",
+  "test": "One-sided exact shot-level hypergeometric test stratified by the common 40/80/160 T counts. Interim nominal p-values are not sequentially adjusted.",
+  "matched_t_counts_note": "Lengths common to all three codes, used for the headline decay fits, the stratified test and the Frontier post-selection; the 320-, 640- and 1000-gate 6.6.6 sequences are reported separately."
+ },
+ "decoder_replay_snapshot": {
+  "date": "2026-12-14",
+  "completed_by_t_count": {
+   "40": 5937,
+   "80": 2941,
+   "160": 1427,
+   "320": 240,
+   "640": 138,
+   "1000": 79
+  },
+  "status": "Decoder agreement replays cover all complete shots across codes at each length. See raw_data/mirror_decoder_replay/README_paper_table.md."
+ },
+ "kickback": {
+  "submitted": 50000,
+  "accepted": 38929,
+  "failures": 0,
+  "cumulative_counts": [
+   47971,
+   40131,
+   39401,
+   38929
+  ],
+  "cuts": [
+   "Preparation",
+   "+ QED syndromes",
+   "+ kickback checks",
+   "+ final parities"
+  ]
+ },
+ "kickback_reference": {
+  "citation": "rosenfeld_cultivation_2025",
+  "platform": "Willow",
+  "preparation": "Cultivation",
+  "code_distance": 3,
+  "error_estimate": 0.0001,
+  "error_uncertainty": 0.0001,
+  "error_report": "upper-bound estimate; not our one-sided 95% confidence limit",
+  "retention_fraction": 0.08,
+  "retention_approximate": true
+ },
+ "mirrors": [
+  {
+   "code": "steane",
+   "n_t": 40,
+   "submitted": 2000,
+   "completed": 1996,
+   "failures": 33,
+   "flagged_completed": 24,
+   "postselected": {
+    "completed": 1972,
+    "failures": 24
+   },
+   "median_duration_s": 4.01,
+   "rus_limit": 3,
+   "decoder_extra_budget": 1,
+   "source": "steane_t_n_40_escalation_cap_1.json"
+  },
+  {
+   "code": "steane",
+   "n_t": 80,
+   "submitted": 1000,
+   "completed": 999,
+   "failures": 34,
+   "flagged_completed": 27,
+   "postselected": {
+    "completed": 972,
+    "failures": 22
+   },
+   "median_duration_s": 7.97,
+   "rus_limit": 3,
+   "decoder_extra_budget": 1,
+   "source": "steane_t_n_80_escalation_cap_1.json"
+  },
+  {
+   "code": "steane",
+   "n_t": 160,
+   "submitted": 500,
+   "completed": 497,
+   "failures": 31,
+   "flagged_completed": 35,
+   "postselected": {
+    "completed": 462,
+    "failures": 16
+   },
+   "median_duration_s": 15.96,
+   "rus_limit": 3,
+   "decoder_extra_budget": 1,
+   "source": "steane_t_n_160_escalation_cap_1.json"
+  },
+  {
+   "code": "488",
+   "n_t": 40,
+   "requested": 2000,
+   "received": 2000,
+   "completed": 1958,
+   "failures": 17,
+   "flagged_completed": 73,
+   "postselected": {
+    "completed": 1885,
+    "failures": 11
+   },
+   "failure_input_bases": {
+    "Z": 8,
+    "X": 9
+   },
+   "median_duration_s": 16.29,
+   "source_summary": "Final 40-gate counts from raw_data/mirror_hardware/README_postprocess.md, downloaded 2026-11-08 14:59 UTC; two completed jobs pooled once each.",
+   "rus_limit": 5,
+   "decoder_extra_budget": 1,
+   "source_kind": "author_supplied_aggregate",
+   "raw_source_verified": true,
+   "source_runs": [
+    {
+     "job_name_suffix": "nt40_rus5_shots500_seed0_20261023114810",
+     "requested": 500,
+     "received": 500,
+     "completed": 483,
+     "reported_source_file": "color_488_d5_t_n_40_escalation_cap_1_shots500_20261023.json",
+     "median_duration_s": 16.4,
+     "running": false
+    },
+    {
+     "job_name_suffix": "nt40_rus5_shots1500_seed0_20261026084133",
+     "requested": 1500,
+     "received": 1500,
+     "completed": 1475,
+     "reported_source_file": "color_488_d5_t_n_40_escalation_cap_1_shots1500_20261026.json",
+     "running": false
+    }
+   ]
+  },
+  {
+   "code": "488",
+   "n_t": 80,
+   "requested": 1000,
+   "received": 1000,
+   "completed": 963,
+   "failures": 20,
+   "flagged_completed": 86,
+   "postselected": {
+    "completed": 877,
+    "failures": 10
+   },
+   "failure_input_bases": {
+    "Z": 12,
+    "X": 8
+   },
+   "median_duration_s": 31.94,
+   "rus_limit": 5,
+   "decoder_extra_budget": 1,
+   "source_kind": "author_supplied_aggregate",
+   "raw_source_verified": true,
+   "source_runs": [
+    {
+     "job_name_suffix": "nt80_rus5_shots1000_seed0_20261026084308",
+     "requested": 1000,
+     "received": 1000,
+     "completed": 963,
+     "reported_source_file": "color_488_d5_t_n_80_escalation_cap_1_shots1000_20261026.json",
+     "median_duration_s": 31.94,
+     "running": false
+    }
+   ]
+  },
+  {
+   "code": "488",
+   "n_t": 160,
+   "requested": 500,
+   "received": 500,
+   "completed": 466,
+   "failures": 15,
+   "flagged_completed": 65,
+   "postselected": {
+    "completed": 401,
+    "failures": 7
+   },
+   "failure_input_bases": {
+    "Z": 9,
+    "X": 6
+   },
+   "median_duration_s": 62.675,
+   "rus_limit": 5,
+   "decoder_extra_budget": 1,
+   "source_kind": "author_supplied_aggregate",
+   "raw_source_verified": true,
+   "source_item_id": 5156110,
+   "source_summary": "raw_data/mirror_hardware/README_postprocess.md, downloaded 2026-11-15 12:53 UTC; final 500-shot acquisition, not the terminated pilot.",
+   "reported_source_file": "color_488_d5_t_n_160_escalation_cap_1_shots500_20261105.json",
+   "running": false
+  },
+  {
+   "code": "666",
+   "n_t": 40,
+   "requested": 2393,
+   "received": 2000,
+   "completed": 1983,
+   "failures": 19,
+   "flagged_completed": 101,
+   "postselected": {
+    "completed": 1882,
+    "failures": 10
+   },
+   "failure_input_bases": {
+    "Z": 8,
+    "X": 11
+   },
+   "median_duration_s": 14.515,
+   "rus_limit": 5,
+   "decoder_extra_budget": 1,
+   "source_kind": "author_supplied_aggregate",
+   "raw_source_verified": true,
+   "source_summary": "raw_data/mirror_hardware/README_postprocess.md; two 40-gate 6.6.6 acquisitions pooled once each. The first ended with an execution error after 1,607 recorded shots; the second, which ran the remaining shots, is complete.",
+   "source_runs": [
+    {
+     "job_name_suffix": "nt40_rus5_shots2000_seed0_20261110154751",
+     "requested": 2000,
+     "received": 1607,
+     "completed": 1597,
+     "reported_source_file": "color_666_d5_t_n_40_escalation_cap_1_shots2000_20261110_PARTIAL_20261122T2348Z.json",
+     "median_duration_s": 14.5,
+     "running": false,
+     "source_item_id": 5176805
+    },
+    {
+     "job_name_suffix": "nt40_rus5_shots393_seed0_20261122190327",
+     "requested": 393,
+     "received": 393,
+     "completed": 386,
+     "reported_source_file": "color_666_d5_t_n_40_escalation_cap_1_shots393_20261122.json",
+     "median_duration_s": 14.552,
+     "running": false,
+     "source_item_id": 5228010
+    }
+   ],
+   "running": false
+  },
+  {
+   "code": "666",
+   "n_t": 80,
+   "requested": 1000,
+   "received": 1000,
+   "completed": 979,
+   "failures": 22,
+   "flagged_completed": 109,
+   "postselected": {
+    "completed": 870,
+    "failures": 14
+   },
+   "failure_input_bases": {
+    "Z": 11,
+    "X": 11
+   },
+   "median_duration_s": 28.53,
+   "rus_limit": 5,
+   "decoder_extra_budget": 1,
+   "source_kind": "author_supplied_aggregate",
+   "raw_source_verified": true,
+   "source_item_id": 5208015,
+   "source_summary": "raw_data/mirror_hardware/README_postprocess.md, downloaded 2026-11-25 12:38 UTC; one 80-gate 6.6.6 acquisition, complete.",
+   "reported_source_file": "color_666_d5_t_n_80_escalation_cap_1_shots1000_20261116.json",
+   "running": false
+  },
+  {
+   "code": "666",
+   "n_t": 160,
+   "requested": 1429,
+   "received": 500,
+   "completed": 464,
+   "failures": 21,
+   "flagged_completed": 115,
+   "postselected": {
+    "completed": 349,
+    "failures": 7
+   },
+   "failure_input_bases": {
+    "Z": 12,
+    "X": 9
+   },
+   "median_duration_s": 56.849,
+   "rus_limit": 5,
+   "decoder_extra_budget": 1,
+   "source_kind": "author_supplied_aggregate",
+   "raw_source_verified": true,
+   "source_summary": "raw_data/mirror_hardware/README_postprocess.md; three 160-gate 6.6.6 acquisitions pooled once each. The first two ended with an execution error after 15 and 41 recorded shots; the third, which ran the remaining shots, is complete.",
+   "source_runs": [
+    {
+     "job_name_suffix": "nt160_rus5_shots500_seed0_20261120141330",
+     "requested": 500,
+     "received": 15,
+     "completed": 13,
+     "reported_source_file": "color_666_d5_t_n_160_escalation_cap_1_shots500_20261120_PARTIAL_20261121T2125Z.json",
+     "median_duration_s": 56.396,
+     "running": false,
+     "source_item_id": 5224099
+    },
+    {
+     "job_name_suffix": "nt160_rus5_shots485_seed0_20261121163556",
+     "requested": 485,
+     "received": 41,
+     "completed": 38,
+     "reported_source_file": "color_666_d5_t_n_160_escalation_cap_1_shots485_20261121_PARTIAL_20261122T2356Z.json",
+     "median_duration_s": 56.168,
+     "running": false,
+     "source_item_id": 5225354
+    },
+    {
+     "job_name_suffix": "nt160_rus5_shots444_seed0_20261122190035",
+     "requested": 444,
+     "received": 444,
+     "completed": 413,
+     "reported_source_file": "color_666_d5_t_n_160_escalation_cap_1_shots444_20261122.json",
+     "median_duration_s": 56.943,
+     "running": false,
+     "source_item_id": 5227979
+    }
+   ],
+   "running": false
+  },
+  {
+   "code": "666",
+   "n_t": 320,
+   "requested": 250,
+   "received": 250,
+   "completed": 240,
+   "failures": 23,
+   "flagged_completed": 93,
+   "postselected": {
+    "completed": 147,
+    "failures": 7
+   },
+   "failure_input_bases": {
+    "Z": 14,
+    "X": 9
+   },
+   "median_duration_s": 111.935,
+   "rus_limit": 6,
+   "decoder_extra_budget": 1,
+   "source_kind": "author_supplied_aggregate",
+   "raw_source_verified": true,
+   "source_runs": [
+    {
+     "job_name_suffix": "nt320_rus6_shots250_seed0_20261125065832",
+     "requested": 250,
+     "received": 250,
+     "completed": 240,
+     "reported_source_file": "color_666_d5_t_n_320_escalation_cap_1_shots250_20261125.json",
+     "median_duration_s": 111.935,
+     "running": false,
+     "source_item_id": 5236830
+    }
+   ],
+   "running": false,
+   "source_summary": "raw_data/mirror_hardware/README_postprocess.md; one 320-gate 6.6.6 acquisition with up to six attempts per magic state, complete (final download 2026-12-07 10:51 UTC)."
+  },
+  {
+   "code": "666",
+   "n_t": 640,
+   "requested": 176,
+   "received": 150,
+   "completed": 138,
+   "failures": 34,
+   "flagged_completed": 89,
+   "postselected": {
+    "completed": 49,
+    "failures": 7
+   },
+   "failure_input_bases": {
+    "Z": 13,
+    "X": 21
+   },
+   "median_duration_s": 224.224,
+   "rus_limit": 6,
+   "decoder_extra_budget": 1,
+   "source_kind": "author_supplied_aggregate",
+   "raw_source_verified": true,
+   "source_summary": "raw_data/mirror_hardware/README_postprocess.md; four 640-gate 6.6.6 acquisitions with up to six attempts per magic state, pooled once each and recounted from the raw exports: the first still running (download 2026-12-14 00:45 UTC), the second cancelled after 16 shots (final download 2026-12-11 13:37 UTC), the third and fourth complete (final downloads 2026-12-13 11:24 and 2026-12-14 11:36 UTC). The second, third and fourth jobs repeat the circuits of the first from its first shot.",
+   "source_runs": [
+    {
+     "job_name_suffix": "nt640_rus6_shots125_seed0_20261126072500",
+     "requested": 125,
+     "received": 119,
+     "completed": 110,
+     "reported_source_file": "color_666_d5_t_n_640_escalation_cap_1_shots125_20261126_PARTIAL_20261214T0045Z.json",
+     "median_duration_s": 224.466,
+     "running": true,
+     "source_item_id": 5254680
+    },
+    {
+     "job_name_suffix": "nt640_rus6_shots36_seed0_20261207055415",
+     "requested": 36,
+     "received": 16,
+     "completed": 16,
+     "reported_source_file": "color_666_d5_t_n_640_escalation_cap_1_shots36_20261207_PARTIAL_20261211T1337Z.json",
+     "median_duration_s": 223.472,
+     "running": false,
+     "source_item_id": 5278569,
+     "cancelled": true
+    },
+    {
+     "job_name_suffix": "nt640_rus6_shots9_seed0_20261212181849",
+     "requested": 9,
+     "received": 9,
+     "completed": 8,
+     "reported_source_file": "color_666_d5_t_n_640_escalation_cap_1_shots9_20261212.json",
+     "median_duration_s": 219.986,
+     "running": false,
+     "source_item_id": 5320737
+    },
+    {
+     "job_name_suffix": "nt640_rus6_shots6_seed0_20261214054025",
+     "requested": 6,
+     "received": 6,
+     "completed": 4,
+     "reported_source_file": "color_666_d5_t_n_640_escalation_cap_1_shots6_20261214.json",
+     "median_duration_s": 223.873,
+     "running": false,
+     "source_item_id": 5322807
+    }
+   ],
+   "running": true
+  },
+  {
+   "code": "666",
+   "n_t": 1000,
+   "requested": 100,
+   "received": 100,
+   "completed": 79,
+   "failures": 24,
+   "flagged_completed": 65,
+   "postselected": {
+    "completed": 14,
+    "failures": 3
+   },
+   "failure_input_bases": {
+    "Z": 7,
+    "X": 17
+   },
+   "median_duration_s": 353.789,
+   "rus_limit": 6,
+   "decoder_extra_budget": 1,
+   "source_kind": "author_supplied_aggregate",
+   "raw_source_verified": true,
+   "source_summary": "raw_data/mirror_hardware/README_postprocess.md; two 1000-gate 6.6.6 acquisitions with up to six attempts per magic state, pooled once each and recounted from the raw exports: the first complete (final download 2026-12-12 23:15 UTC), the second complete (final download 2026-12-14 10:43 UTC). The second job repeats the circuits of the first from its first shot.",
+   "source_runs": [
+    {
+     "job_name_suffix": "nt1000_rus6_shots80_seed0_20261209142153",
+     "requested": 80,
+     "received": 80,
+     "completed": 60,
+     "reported_source_file": "color_666_d5_t_n_1000_escalation_cap_1_shots80_20261209.json",
+     "median_duration_s": 354.458,
+     "running": false,
+     "source_item_id": 5298326
+    },
+    {
+     "job_name_suffix": "nt1000_rus6_shots20_seed0_20261212231245",
+     "requested": 20,
+     "received": 20,
+     "completed": 19,
+     "reported_source_file": "color_666_d5_t_n_1000_escalation_cap_1_shots20_20261212.json",
+     "median_duration_s": 350.29,
+     "running": false,
+     "source_item_id": 5320816
+    }
+   ],
+   "running": false
+  }
+ ],
+ "commissioning_excluded": {
+  "code": "488",
+  "n_t": 80,
+  "received": 100,
+  "completed": 94,
+  "failures": 4,
+  "postselected": {
+   "completed": 82,
+   "failures": 3
+  },
+  "reported_source_file": "commissioning run (not shipped)",
+  "exclusion_reason": "Identified by the experimental team as a machine-bring-up run; retained for an inclusion sensitivity analysis.",
+  "source_kind": "author_supplied_aggregate",
+  "raw_source_verified": false
+ },
+ "legacy_mirrors": [
+  {
+   "code": "488",
+   "n_t": 40,
+   "submitted": 2000,
+   "completed": 21,
+   "failures": 1,
+   "flagged_completed": 2,
+   "rus_limit": 5,
+   "decoder_extra_budget": 1,
+   "source": "color_488_d5_t_n_40_escalation_cap_1.json"
+  },
+  {
+   "code": "488",
+   "n_t": 80,
+   "submitted": 1000,
+   "completed": 12,
+   "failures": 0,
+   "flagged_completed": 1,
+   "rus_limit": 5,
+   "decoder_extra_budget": 1,
+   "source": "color_488_d5_t_n_80_escalation_cap_1.json"
+  }
+ ]
+}

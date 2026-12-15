@@ -1,0 +1,43 @@
+{
+  "kind": "state",
+  "case": "round12_1915_s3",
+  "code": "1915",
+  "circuit": "state/round12_1915_s3.tsim",
+  "p": 0.0008,
+  "noise_model": "standard",
+  "noise": {
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1.0000000000000002e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "init_error_on_all_qubits": true,
+  "seed": 20262201,
+  "shots": 64000000,
+  "accepted": 53979547,
+  "discard_rate": 0.15656957812500005,
+  "logical_failures": 213,
+  "infidelity": 3.9459390053792045e-06,
+  "infidelity_interval95": [
+    3.4337805268254242e-06,
+    4.512946771064729e-06
+  ],
+  "raw_accepted": 53979547,
+  "raw_failures": 733863,
+  "raw_infidelity": 0.013595204865279807,
+  "raw_infidelity_interval95": [
+    0.013564329124521286,
+    0.013626132787452222
+  ],
+  "detected_accepted": 53245707,
+  "detected_failures": 23,
+  "detected_discard_rate": 0.16803582812499995,
+  "detected_infidelity": 4.319597070990155e-07,
+  "detected_infidelity_interval95": [
+    2.738254194452405e-07,
+    6.481515807683262e-07
+  ],
+  "fallback_shots": 0,
+  "seconds": 431.49312930299493
+}

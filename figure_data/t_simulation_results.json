@@ -1,0 +1,715 @@
+{
+ "scaling": {
+  "reference_p": 0.0008,
+  "interval": "Central 68.268949% Poisson counting intervals, rescaled by the reported infidelity per observed failure. Exact failure/accepted normalization is used where integer accepted counts are available.",
+  "provenance": "Separate preparation-scaling studies supplied in SCALING_1715_OPTIMAL.md and FINDINGS_e7760a0_fault_tolerance.md. No new Monte Carlo samples. The original fixed-noise state/gate datasets below are unchanged.",
+  "circuits": {
+   "488": {
+    "source": "<workspace>/helios-emulator-2/Emulator_simulations/ZLD_benchmark/circuits/state/variant_1715_reset.tsim",
+    "sha256": "1eb182c589aece1ba044226c9a003b5b9d16c1e93345764b0ea3ac54ee9dc824",
+    "hardware_identity": "All non-reset gates, targets, directions and per-wire operation orders match the 23-measurement hardware preparation guppy_qec/color_488_d5/t_prep.tsim of the guppy-qec library (not included). The simulated circuit includes explicit first-use and post-measurement resets.",
+    "report": "<workspace>/helios-emulator-2/Emulator_simulations/ZLD_benchmark/SCALING_1715_OPTIMAL.md",
+    "fault_enumeration_source": "<workspace>/helios-emulator-2/Emulator_simulations/ZLD_benchmark/results/faults/variant_1715_reset_pairs_lut.json",
+    "single_fault_events": 2461,
+    "observed_failing_pairs": 248,
+    "samples_per_configuration": 32,
+    "enumerated_quadratic_coefficient": 0.40752482096354115,
+    "perfect_extra_round": {
+     "observed_failing_pairs": 95,
+     "quadratic_coefficient": 0.09008558485243057
+    }
+   },
+   "666": {
+    "source": "<workspace>/helios-emulator/Color-code-T-state-verification/swarm_1915_best_export/circuit_e7760a0_reset_enforced.tsim",
+    "sha256": "aab723d7a78f0e5eb155d874ed23fa0f6a65ccaee9c913b42defd6961f8e47d9",
+    "report": "<workspace>/helios-emulator/Color-code-T-state-verification/swarm_1915_best_export/FINDINGS_e7760a0_fault_tolerance.md",
+    "single_fault_events": 2412,
+    "observed_failing_pairs": 64,
+    "samples_per_readout_variant_per_configuration": 512,
+    "normalization": "The two-readout estimator is 2*failures/accepted, with accepted summed over both readout variants. The report gives rounded infidelities, acceptance fractions and shot totals, and no raw result files are included, so the scaling points carry no integer accepted count. The fixed-noise entry state.uniform.researcher199_1915_reset is derived from the p = 8e-4 row: accepted = acceptance x shots per readout variant = 0.85857 x 1.5e9 = 1,287,855,000 (from the 5-digit rounded acceptance) with 337 failures, so failures/accepted equals the reported 2F/A."
+   }
+  },
+  "series": {
+   "488_partial": {
+    "code": "488",
+    "circuit_source": "circuits/state/researcher167_1715_reset.tsim",
+    "status": "Archived fixed-background sweep of the older 22-measurement circuit, not the hardware-matching circuit used in 488_common and not plotted.",
+    "noise_scaling": "Two-qubit rate p and measurement rate p/800 vary; reset, one-qubit and idle rates remain fixed.",
+    "source_directory": "<workspace>/helios-emulator-2/Emulator_simulations/ZLD_benchmark",
+    "points": [
+     {
+      "p": 0.0001,
+      "shots": 256000000,
+      "accepted": 239678353,
+      "failures": 79,
+      "source_file": "results/state_pscan/researcher167_1715_reset_p1e-4_N256000000.json"
+     },
+     {
+      "p": 0.0005,
+      "shots": 64000000,
+      "accepted": 56971422,
+      "failures": 43,
+      "source_file": "results/state_pscan/researcher167_1715_reset_p5e-4_N64000000.json"
+     },
+     {
+      "p": 0.0008,
+      "shots": 64000000,
+      "accepted": 54852436,
+      "failures": 68,
+      "source_file": "results/state/researcher167_1715_reset_allinit_N64000000_seed20262201.json"
+     },
+     {
+      "p": 0.001,
+      "shots": 64000000,
+      "accepted": 53478131,
+      "failures": 64,
+      "source_file": "results/state_pscan/researcher167_1715_reset_p1e-3_N64000000.json"
+     }
+    ],
+    "reported_fits": {
+     "affine": {
+      "constant": 2.2e-07,
+      "linear": 0.00108
+     }
+    }
+   },
+   "488_common": {
+    "code": "488",
+    "noise_scaling": "All rates of the circuit-level model scale by p/reference_p. Uses the 23-measurement hardware-matching variant_1715_reset circuit; the reference point is its saved 64-million-shot benchmark run.",
+    "source_directory": "<workspace>/helios-emulator-2/Emulator_simulations/ZLD_benchmark",
+    "points": [
+     {
+      "p": 0.0001,
+      "shots": 1024000000,
+      "accepted": 1004315907,
+      "failures": 6,
+      "source_file": "results/state_pscan_scaled/variant_1715_reset_p1e-4_N1024000000.json"
+     },
+     {
+      "p": 0.0005,
+      "shots": 128000000,
+      "accepted": 116163845,
+      "failures": 24,
+      "source_file": "results/state_pscan_scaled/variant_1715_reset_p5e-4_N128000000.json"
+     },
+     {
+      "p": 0.0008,
+      "shots": 64000000,
+      "accepted": 54794491,
+      "failures": 67,
+      "source_file": "results/state/variant_1715_reset_allinit_N64000000_seed20262201.json"
+     },
+     {
+      "p": 0.001,
+      "shots": 64000000,
+      "accepted": 52712900,
+      "failures": 91,
+      "source_file": "results/state_pscan_scaled/variant_1715_reset_p1e-3_N64000000.json"
+     }
+    ],
+    "reported_fits": {
+     "mixed": {
+      "quadratic": 0.41,
+      "cubic": 1370,
+      "quadratic_fixed_from_enumeration": true,
+      "poisson_deviance": 5.8,
+      "degrees_of_freedom": 3
+     },
+     "cubic": {
+      "cubic": 1900
+     },
+     "quadratic": {
+      "quadratic": 1.26
+     }
+    }
+   },
+   "666_common": {
+    "code": "666",
+    "noise_scaling": "All rates of the reset-enforced circuit model scale by p/reference_p, including the Z channel after one-qubit gates and final idle intervals.",
+    "points": [
+     {
+      "p": 0.0001,
+      "shots_per_readout_variant": 50000000000,
+      "acceptance": 0.98112,
+      "failures": 29,
+      "reported_infidelity": 5.91e-10
+     },
+     {
+      "p": 0.0005,
+      "shots_per_readout_variant": 4000000000,
+      "acceptance": 0.90909,
+      "failures": 225,
+      "reported_infidelity": 6.19e-08
+     },
+     {
+      "p": 0.0008,
+      "shots_per_readout_variant": 1500000000,
+      "acceptance": 0.85857,
+      "failures": 337,
+      "reported_infidelity": 2.62e-07
+     },
+     {
+      "p": 0.001,
+      "shots_per_readout_variant": 1000000000,
+      "acceptance": 0.82646,
+      "failures": 421,
+      "reported_infidelity": 5.09e-07
+     }
+    ],
+    "reported_fits": {
+     "mixed": {
+      "quadratic": 0.008,
+      "cubic": 497
+     },
+     "cubic": {
+      "cubic": 508
+     },
+     "quadratic": {
+      "quadratic": 0.195
+     },
+     "power": {
+      "exponent": 2.97,
+      "exponent_standard_error": 0.08
+     }
+    }
+   }
+  }
+ },
+ "description": "The original fixed-noise state/gate snapshot was migrated from color_code_experiment/Files/si_t_state.tex and checked against ZLD_benchmark on 2026-10-22; integer counts determine those plotted estimates and intervals. The separate scaling namespace records later preparation studies, including rounded 6.6.6 rate summaries where raw accepted counts were not available.",
+ "source_root": "<workspace>/helios-emulator-2/Emulator_simulations/ZLD_benchmark",
+ "state_columns": [
+  "shots",
+  "accepted_and_scored",
+  "logical_failures"
+ ],
+ "gate_columns": [
+  "shots",
+  "flags_accepted",
+  "scored",
+  "logical_failures"
+ ],
+ "conditions": "State: initialization error on every qubit; pool independent seeds within each noise model. Gate: standard model, native_plus input; retain each preparation schedule separately. No Clifford proxies or as-built-reset runs included.",
+ "noise_parameters": {
+  "uniform": {
+   "p_1q": 2.5e-05,
+   "p_2q": 0.0008,
+   "p_meas": 1e-06,
+   "p_init": 0.0008,
+   "p_idle_z_per_layer": 0.000189
+  },
+  "device_inspired": {
+   "p_1q": 3.75e-05,
+   "p_2q": 0.001,
+   "p_meas": 0.000781,
+   "p_init": 0.0005,
+   "p_linear_mem": 7.1544375e-05,
+   "p_coherent_mem": 3.431670703012897e-05,
+   "p_leakage": 0.000239518125
+  }
+ },
+ "cases": {
+  "steane": {
+   "code": "steane",
+   "family": "reference"
+  },
+  "researcher10_1715": {
+   "code": "488",
+   "family": "optimized"
+  },
+  "researcher21_1715": {
+   "code": "488",
+   "family": "optimized"
+  },
+  "circuitbest_1715_reset": {
+   "code": "488",
+   "family": "optimized"
+  },
+  "researcher113_1715_reset": {
+   "code": "488",
+   "family": "optimized"
+  },
+  "variant_1715_reset": {
+   "code": "488",
+   "family": "optimized"
+  },
+  "researcher104_1715_reset": {
+   "code": "488",
+   "family": "optimized"
+  },
+  "researcher48_1715_reset": {
+   "code": "488",
+   "family": "optimized"
+  },
+  "round14_1715_s2": {
+   "code": "488",
+   "family": "optimized"
+  },
+  "round14_1715_s5": {
+   "code": "488",
+   "family": "optimized"
+  },
+  "front_1715_09": {
+   "code": "488",
+   "family": "optimized"
+  },
+  "front_1715_02": {
+   "code": "488",
+   "family": "optimized"
+  },
+  "zld_1715_1r1": {
+   "code": "488",
+   "family": "one_cycle"
+  },
+  "zld_1715_2r2": {
+   "code": "488",
+   "family": "two_cycles"
+  },
+  "zld_1915_2r2_swap": {
+   "code": "666",
+   "family": "two_cycles"
+  },
+  "zld_1915_2r2": {
+   "code": "666",
+   "family": "two_cycles"
+  },
+  "strict_1915": {
+   "code": "666",
+   "family": "optimized"
+  },
+  "researcher11_1915": {
+   "code": "666",
+   "family": "optimized"
+  },
+  "round12_1915_s3": {
+   "code": "666",
+   "family": "optimized"
+  },
+  "zld_1915_1r1_swap": {
+   "code": "666",
+   "family": "one_cycle"
+  },
+  "zld_1915_1r1": {
+   "code": "666",
+   "family": "one_cycle"
+  },
+  "search1013b_1915": {
+   "code": "666",
+   "family": "optimized"
+  },
+  "front_1915_01": {
+   "code": "666",
+   "family": "optimized"
+  },
+  "cult_1915_balanced_rotating": {
+   "code": "666",
+   "family": "cultivation",
+   "reference": "gidney_magic_2024",
+   "state_sources": [
+    "results/state/cult_1915_balanced_rotating_allinit_N20000000_seed20261304.json",
+    "results/state/cult_1915_balanced_rotating_allinit_N80000000_seed20261404.json"
+   ],
+   "gate_sources": [
+    "results/gate/gate_cult_1915_balanced_rotating_sequential_N1000000_seed20262124.json"
+   ],
+   "resource_depth_source": "ZLD_benchmark/README.md, Resource circuits (block B)",
+   "circuit_sha256": "2124ea44f0ce1bcca774b419f0a33b88ca176d6d12ab709271cd7891f8a530c4",
+   "feedback_timing": "Benchmark convention: each measurement-conditioned gate occupies one layer on its target; classical measurement-readiness constraints are not added.",
+   "measurement_feedback": true
+  },
+  "researcher199_1915_reset": {
+   "code": "666",
+   "family": "optimized",
+   "provenance": "6.6.6 hardware circuit (identical gates to swarm_1915_best_export/circuit_e7760a0_reset_enforced.tsim). State: p0 point of scaling.series.666_common, two-readout estimator 2F/A stored as F failures in A/2 = shots_per_readout_variant*acceptance accepted shots (0.85857 x 1.5e9 = 1,287,855,000 from the p = 8e-4 row of FINDINGS_e7760a0_fault_tolerance.md; no raw result file). Gate: ZLD_benchmark results/gate/gate_researcher199_1915_reset_sequential_N1000000_seed20262203.json. Depth: common.depth(reset_unreset(circuit)) = 24."
+  }
+ },
+ "representatives": [
+  "steane",
+  "zld_1715_1r1",
+  "zld_1715_2r2",
+  "variant_1715_reset",
+  "zld_1915_1r1_swap",
+  "zld_1915_2r2_swap",
+  "researcher199_1915_reset",
+  "cult_1915_balanced_rotating"
+ ],
+ "resources": {
+  "steane": {
+   "qubits": 12,
+   "two_qubit_gates": 29,
+   "t_gates": 15,
+   "measurements": 5,
+   "depth": 29
+  },
+  "zld_1715_1r1": {
+   "qubits": 35,
+   "two_qubit_gates": 162,
+   "t_gates": 35,
+   "measurements": 40,
+   "depth": 41
+  },
+  "zld_1715_2r2": {
+   "qubits": 35,
+   "two_qubit_gates": 297,
+   "t_gates": 69,
+   "measurements": 80,
+   "depth": 75
+  },
+  "variant_1715_reset": {
+   "qubits": 35,
+   "two_qubit_gates": 140,
+   "t_gates": 35,
+   "measurements": 23,
+   "depth": 27
+  },
+  "zld_1915_1r1_swap": {
+   "qubits": 37,
+   "two_qubit_gates": 138,
+   "t_gates": 39,
+   "measurements": 21,
+   "depth": 44
+  },
+  "zld_1915_2r2_swap": {
+   "qubits": 37,
+   "two_qubit_gates": 245,
+   "t_gates": 77,
+   "measurements": 42,
+   "depth": 73
+  },
+  "strict_1915": {
+   "qubits": 37,
+   "two_qubit_gates": 148,
+   "t_gates": 39,
+   "measurements": 20,
+   "depth": 32
+  },
+  "cult_1915_balanced_rotating": {
+   "qubits": 41,
+   "two_qubit_gates": 423,
+   "t_gates": 39,
+   "measurements": 90,
+   "depth": 97
+  },
+  "researcher199_1915_reset": {
+   "qubits": 37,
+   "two_qubit_gates": 143,
+   "t_gates": 15,
+   "measurements": 19,
+   "depth": 24
+  }
+ },
+ "state": {
+  "uniform": {
+   "steane": [
+    40000000,
+    38509371,
+    1393
+   ],
+   "researcher10_1715": [
+    64000000,
+    51390195,
+    40
+   ],
+   "researcher21_1715": [
+    64000000,
+    52989543,
+    45
+   ],
+   "circuitbest_1715_reset": [
+    64000000,
+    54829126,
+    46
+   ],
+   "researcher113_1715_reset": [
+    64000000,
+    54561860,
+    52
+   ],
+   "variant_1715_reset": [
+    64000000,
+    54794491,
+    67
+   ],
+   "researcher104_1715_reset": [
+    64000000,
+    54205988,
+    52
+   ],
+   "researcher48_1715_reset": [
+    64000000,
+    53566210,
+    47
+   ],
+   "round14_1715_s2": [
+    64000000,
+    51798694,
+    68
+   ],
+   "round14_1715_s5": [
+    64000000,
+    49238694,
+    93
+   ],
+   "front_1715_09": [
+    64000000,
+    48917942,
+    86
+   ],
+   "front_1715_02": [
+    64000000,
+    49958628,
+    136
+   ],
+   "zld_1715_1r1": [
+    64000000,
+    49735657,
+    256
+   ],
+   "zld_1715_2r2": [
+    20000000,
+    12229710,
+    15
+   ],
+   "zld_1915_2r2_swap": [
+    100000000,
+    68977691,
+    15
+   ],
+   "zld_1915_2r2": [
+    40000000,
+    26033026,
+    9
+   ],
+   "strict_1915": [
+    64000000,
+    54677217,
+    39
+   ],
+   "researcher11_1915": [
+    64000000,
+    55507143,
+    234
+   ],
+   "round12_1915_s3": [
+    64000000,
+    53979547,
+    213
+   ],
+   "zld_1915_1r1_swap": [
+    20000000,
+    16224022,
+    73
+   ],
+   "zld_1915_1r1": [
+    40000000,
+    31462719,
+    148
+   ],
+   "search1013b_1915": [
+    64000000,
+    57958793,
+    284
+   ],
+   "front_1915_01": [
+    20000000,
+    14425381,
+    49
+   ],
+   "cult_1915_balanced_rotating": [
+    100000000,
+    52599868,
+    28
+   ],
+   "researcher199_1915_reset": [
+    1500000000,
+    1287855000,
+    337
+   ]
+  },
+  "device_inspired": {
+   "steane": [
+    20000000,
+    18929346,
+    2219
+   ],
+   "researcher10_1715": [
+    64000000,
+    46127333,
+    119
+   ],
+   "researcher21_1715": [
+    64000000,
+    48781192,
+    137
+   ],
+   "circuitbest_1715_reset": [
+    64000000,
+    51811508,
+    155
+   ],
+   "researcher113_1715_reset": [
+    64000000,
+    51240096,
+    155
+   ],
+   "researcher104_1715_reset": [
+    64000000,
+    50787346,
+    181
+   ],
+   "researcher48_1715_reset": [
+    64000000,
+    49954945,
+    199
+   ],
+   "round14_1715_s2": [
+    64000000,
+    45089202,
+    276
+   ],
+   "round14_1715_s5": [
+    64000000,
+    40483862,
+    483
+   ],
+   "front_1715_09": [
+    84000000,
+    51847483,
+    625
+   ],
+   "front_1715_02": [
+    64000000,
+    41557594,
+    1245
+   ],
+   "zld_1715_1r1": [
+    20000000,
+    12870159,
+    344
+   ],
+   "zld_1715_2r2": [
+    20000000,
+    7655051,
+    128
+   ],
+   "zld_1915_2r2_swap": [
+    20000000,
+    9943205,
+    12
+   ],
+   "zld_1915_2r2": [
+    20000000,
+    8923390,
+    11
+   ],
+   "strict_1915": [
+    64000000,
+    52303807,
+    69
+   ],
+   "researcher11_1915": [
+    64000000,
+    53199251,
+    341
+   ],
+   "round12_1915_s3": [
+    64000000,
+    50403345,
+    466
+   ],
+   "zld_1915_1r1_swap": [
+    20000000,
+    13543291,
+    148
+   ],
+   "zld_1915_1r1": [
+    20000000,
+    12889086,
+    159
+   ],
+   "search1013b_1915": [
+    64000000,
+    56343505,
+    1099
+   ],
+   "front_1915_01": [
+    20000000,
+    10756679,
+    739
+   ]
+  }
+ },
+ "gate": {
+  "sequential": {
+   "steane": [
+    1000000,
+    955208,
+    955192,
+    1240
+   ],
+   "zld_1715_1r1": [
+    1000000,
+    727958,
+    727958,
+    343
+   ],
+   "zld_1715_2r2": [
+    1000000,
+    572938,
+    572938,
+    958
+   ],
+   "variant_1715_reset": [
+    1000000,
+    802992,
+    802992,
+    137
+   ],
+   "zld_1915_1r1_swap": [
+    1000000,
+    741425,
+    741811,
+    259
+   ],
+   "zld_1915_2r2_swap": [
+    1000000,
+    630347,
+    630345,
+    654
+   ],
+   "strict_1915": [
+    1000000,
+    780294,
+    780294,
+    116
+   ],
+   "cult_1915_balanced_rotating": [
+    1000000,
+    480147,
+    480147,
+    1135
+   ],
+   "researcher199_1915_reset": [
+    1000000,
+    789792,
+    789792,
+    81
+   ]
+  },
+  "parallel": {
+   "zld_1915_1r1_swap": [
+    1000000,
+    741127,
+    741252,
+    89
+   ]
+  },
+  "aligned": {
+   "zld_1915_1r1_swap": [
+    1000000,
+    741665,
+    741800,
+    7
+   ]
+  }
+ }
+}

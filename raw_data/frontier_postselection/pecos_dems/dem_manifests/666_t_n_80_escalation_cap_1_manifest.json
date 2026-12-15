@@ -1,0 +1,142 @@
+{
+  "artifact": "su2_mirror_t_sequence_pecos_per_shot_dems",
+  "generated_at": "2026-12-13T03:46:41.138588+00:00",
+  "command": "build_dems.py ../../666_t_n_40_escalation_cap_1.json ../../666_t_n_80_escalation_cap_1.json --output-root dems_memory_noise --workers 40",
+  "input": {
+    "path": "<workspace>/correlated-decoding/T_results/666_t_n_80_escalation_cap_1.json",
+    "sha256": "32ae873da1e864d933047a2b1878d1ec3f81036d8b17c652b936d177c5fc3491"
+  },
+  "code": "color_666_d5",
+  "guppy_qec_revision": "2aef8d0b",
+  "num_t": 80,
+  "recorded_escalation_cap": 1,
+  "shots": 979,
+  "aborted_shots": [
+    [
+      5208015,
+      2
+    ],
+    [
+      5208015,
+      6
+    ],
+    [
+      5208015,
+      69
+    ],
+    [
+      5208015,
+      123
+    ],
+    [
+      5208015,
+      238
+    ],
+    [
+      5208015,
+      294
+    ],
+    [
+      5208015,
+      296
+    ],
+    [
+      5208015,
+      439
+    ],
+    [
+      5208015,
+      443
+    ],
+    [
+      5208015,
+      546
+    ],
+    [
+      5208015,
+      578
+    ],
+    [
+      5208015,
+      584
+    ],
+    [
+      5208015,
+      591
+    ],
+    [
+      5208015,
+      661
+    ],
+    [
+      5208015,
+      688
+    ],
+    [
+      5208015,
+      713
+    ],
+    [
+      5208015,
+      743
+    ],
+    [
+      5208015,
+      824
+    ],
+    [
+      5208015,
+      855
+    ],
+    [
+      5208015,
+      923
+    ],
+    [
+      5208015,
+      942
+    ]
+  ],
+  "noise": {
+    "p1": 2.5e-05,
+    "p2": 0.0008,
+    "p_meas": 0.0008,
+    "p_prep": 0.0008,
+    "p_idle_z_linear_rate": 0.000189,
+    "idle_after_2q_duration": 1.0,
+    "profile": "memory verified_once PECOS model",
+    "placement": {
+      "p_prep": "X flip after every reset",
+      "p1": "1-qubit depolarizing after every non-virtual 1-qubit gate",
+      "p2": "2-qubit depolarizing after CX, CZ, SQRT_ZZ",
+      "p_meas": "classical flip of every measurement",
+      "idle": "traced idles stripped, then a duration-1 idle on both operands after every two-qubit gate, with Z probability p_idle_z_linear_rate per unit time",
+      "virtual": "S, S_DAG and Z are noiseless (Helios virtual RZ), as in the kit"
+    }
+  },
+  "model": [
+    "Each repeat-until-success preparation is its first, accepted attempt: verification measurements are detectors that read 0.",
+    "Each |T> preparation is its Clifford proxy (same gates, non-Clifford angles doubled).",
+    "Preparations are recorded from guppy_qec at the job's revision; the T-sequence logic, PECOS call and mechanism merging are the Steane kit's (qec-window-decoders a2ec412).",
+    "Gates follow the logical program (one tick per gate); native-gate decompositions are not modelled."
+  ],
+  "checks": [
+    "every detector reads 0 in the noiseless circuit and never fires in 64 noiseless samples",
+    "merged mechanisms match PECOS's own DEM text",
+    "replay_ok: the recorded outcome is reproduced from the final read-out and live flip"
+  ],
+  "packages": {
+    "pecos-rslib": "0.11.0.dev0",
+    "stim": "1.16.0",
+    "numpy": "2.5.5"
+  },
+  "num_detectors": 2328,
+  "num_observables": 84,
+  "mechanisms_min_max": [
+    81294,
+    81453
+  ],
+  "max_pecos_rounding_gap": 4.983565649019882e-07,
+  "replay_failures": 0,
+  "dem_seconds_total": 187863.15030245075
+}

@@ -1,0 +1,40 @@
+{
+  "model": "device-unaware DEM (Supplementary Fig. 11 of the paper)",
+  "dataset": "666_r40",
+  "basis": "X",
+  "noise": {
+    "p": 0.001,
+    "p2": 0.001
+  },
+  "error_channel": "CSS code-capacity channel on every block after its noiseless preparation: every single-qubit X, Y or Z error and every two-qubit error X_a Z_b (a != b), each independently with probability p (guppy-qec get_css_code_capacity_channel)",
+  "coupling_errors": "two-qubit depolarizing channel with total probability p2 after every physical two-qubit gate of the transversal gates between consecutive blocks",
+  "source": "guppy-qec get_t_sequence_dem noise model at its default rates, applied to the memory circuit (guppy-qec 0a18d251, <workspace>/correlated-decoding/guppy-qec)",
+  "num_detectors": 369,
+  "num_error_mechanisms": 17043,
+  "num_verification_bits_per_block": 0,
+  "num_stabilizers_per_block": 9,
+  "detector_order": "block_major_parity_check_row",
+  "observable_blocks": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32,
+    34,
+    36,
+    38,
+    40
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "kind": "gate_1T_x1",
+  "case": "steane",
+  "code": "steane",
+  "resource": "state/steane.tsim",
+  "input": "native_plus",
+  "schedule": "sequential",
+  "p": 0.0008,
+  "noise": {
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1.0000000000000002e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "seed": 20262113,
+  "shots": 1000000,
+  "accepted": 955208,
+  "discard_rate": 0.044792000000000054,
+  "input_discard_rate": 0.008132999999999946,
+  "resource_discard_rate": 0.03695999999999999,
+  "scored_shots": 955192,
+  "logical_failures": 1240,
+  "logical_error_rate": 0.0012981683263678925,
+  "interval95": [
+    0.0012269529925246054,
+    0.0013724348258352627
+  ],
+  "seconds": 7.034769459976815
+}

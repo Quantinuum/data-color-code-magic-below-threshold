@@ -1,0 +1,112 @@
+{
+  "file": "steane_t_n_40_escalation_cap_1.json",
+  "sha256": "e566a9237d6ec232aab392c0cbe9fe7de69b41b261fae1c6a8e2857e375deb3c",
+  "size_bytes": 59793994,
+  "code": "steane",
+  "num_t": 40,
+  "escalation_cap": 1,
+  "shots": 2000,
+  "completed_shots": 1996,
+  "aborted_shots": 4,
+  "decodes": 85915,
+  "warmup_rounds_forward": 1,
+  "length_counts": {
+    "43": 1996,
+    "23": 1,
+    "13": 1,
+    "17": 1,
+    "34": 1
+  },
+  "compile_and_link_ns": 100911120584,
+  "native_process_and_collection_ns": 63837710292,
+  "repeats": 3,
+  "warmup_shots": 2000,
+  "decode_us": {
+    "count": 257745,
+    "min": 7.791,
+    "median": 13.917,
+    "mean": 13.590465203980678,
+    "p95": 15.084,
+    "p99": 18.208,
+    "max": 217.625
+  },
+  "completed_shot_decode_sum_ms": {
+    "count": 1996,
+    "min": 0.460668,
+    "median": 0.5847905,
+    "mean": 0.5849718451903807,
+    "p95": 0.6022225,
+    "p99": 0.6162561,
+    "max": 0.663378
+  },
+  "completed_shot_elapsed_ms": {
+    "count": 5988,
+    "min": 6.374542,
+    "median": 7.6245625,
+    "mean": 7.601434044589179,
+    "p95": 7.7711666500000005,
+    "p99": 7.86319358,
+    "max": 9.435083
+  },
+  "shot_initialization_us": {
+    "count": 6000,
+    "min": 1.416,
+    "median": 2.167,
+    "mean": 2.4109943333333335,
+    "p95": 3.7940500000000075,
+    "p99": 7.625,
+    "max": 13.416
+  },
+  "ambiguous_decodes": 31,
+  "ambiguity_involved_decodes": 31,
+  "ambiguous_shots": 24,
+  "escalated_decodes": 31,
+  "erased_decodes": 31,
+  "mismatching_decodes": 0,
+  "groups": {
+    "ambiguous_fallback": {
+      "decodes": 31,
+      "decode_us": {
+        "count": 93,
+        "min": 25.959,
+        "median": 39.042,
+        "mean": 39.84945161290323,
+        "p95": 48.374599999999994,
+        "p99": 51.88163999999998,
+        "max": 60.583
+      }
+    },
+    "in_budget": {
+      "decodes": 85884,
+      "decode_us": {
+        "count": 257652,
+        "min": 7.791,
+        "median": 13.917,
+        "mean": 13.58098697079782,
+        "p95": 15.083449999999983,
+        "p99": 18.167,
+        "max": 217.625
+      }
+    }
+  },
+  "shot_groups_ms": {
+    "with_ambiguity": {
+      "count": 24,
+      "min": 0.59346,
+      "median": 0.6189965,
+      "mean": 0.6215572500000001,
+      "p95": 0.65012665,
+      "p99": 0.66047402,
+      "max": 0.663378
+    },
+    "without_ambiguity": {
+      "count": 1976,
+      "min": 0.169292,
+      "median": 0.584665,
+      "mean": 0.5839339827935223,
+      "p95": 0.600814,
+      "p99": 0.608524,
+      "max": 0.632542
+    }
+  }
+}

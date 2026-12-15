@@ -1,0 +1,28 @@
+{
+  "kind": "state",
+  "case": "steane",
+  "code": "steane",
+  "circuit": "state/steane.tsim",
+  "p": 0.0008,
+  "noise": {
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "init_error_on_all_qubits": true,
+  "seed": 20260931,
+  "shots": 20000000,
+  "accepted": 19254549,
+  "discard_rate": 0.03727254999999996,
+  "logical_failures": 712,
+  "infidelity": 3.697827458851412e-05,
+  "infidelity_interval95": [
+    3.43116840375244e-05,
+    3.979706898157836e-05
+  ],
+  "fallback_shots": 68343,
+  "source": "Emulator_simulations/Results_steane/round_3_searcher_1_allinit_p8e-4_N20000000_seed20260931.json (evaluate_front_1715.py)",
+  "note": "simulated circuit round_3_searcher_1 = state/steane.tsim without its 'R 7 8 9 10 11' line; identical once every qubit is reset"
+}

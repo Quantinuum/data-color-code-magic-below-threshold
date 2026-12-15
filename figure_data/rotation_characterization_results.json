@@ -1,0 +1,11 @@
+{
+  "description": "Available results for main Figure 3. Kickback aggregates are the reported hardware acquisition and the Helios-1E emulator run. Mirror counts match the paper and Figure 1c; they are simulations, not hardware data. No unmeasured code-distance points are supplied.",
+  "kickback": [
+    {"platform": "hardware", "code": "steane", "submitted": 50000, "accepted": 38929, "failures": 0, "interval": "one_sided_95_upper"},
+    {"platform": "Helios-1E", "code": "steane", "submitted": 500000, "accepted": 421222, "failures": 4, "interval": "two_sided_95"}
+  ],
+  "mirrors": [
+    {"platform": "statevector", "code": "steane", "n_t": 40, "submitted": 3000, "completed": 2997, "failures": 72, "condition": "successful_resource_preparation", "erasure_postselection": false},
+    {"platform": "statevector", "code": "steane", "n_t": 80, "submitted": 3000, "completed": 2982, "failures": 139, "condition": "successful_resource_preparation", "erasure_postselection": false}
+  ]
+}

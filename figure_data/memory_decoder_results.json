@@ -1,0 +1,38 @@
+{
+  "description": "Complete-shot memory counts and look-ahead sweep supporting Figure 2 and the supplementary logical-memory note. Basis columns pool both eigenstate signs. Each entry is [Z-basis, X-basis]. No erasure post-selection is applied to the datasets.",
+  "baseline_note": "The internal key 'local' stores the bounded-history decoder's all-shot results, which match the single-block lookup-table decisions on these memory records. Figure 2 labels these points 'Per-block LUT'; the history-dependent erasure filter is a separate post-selection test.",
+  "datasets": [
+    {"code": "steane", "injections": 40, "shots": [998, 1002], "failures": {"full_frontier": [7, 4], "full_tesseract": [7, 5], "window_frontier": [6, 6], "window_tesseract": [7, 5], "local": [12, 10]}},
+    {"code": "steane", "injections": 80, "shots": [996, 998], "failures": {"full_frontier": [9, 18], "full_tesseract": [7, 17], "window_frontier": [8, 17], "window_tesseract": [7, 17], "local": [17, 19]}},
+    {"code": "488", "injections": 40, "shots": [1976, 1977], "failures": {"full_frontier": [1, 10], "full_tesseract": [1, 11], "window_frontier": [0, 10], "window_tesseract": [1, 11], "local": [4, 13]}},
+    {"code": "488", "injections": 80, "shots": [1451, 1479], "failures": {"full_frontier": [0, 20], "full_tesseract": [2, 19], "window_frontier": [0, 19], "window_tesseract": [2, 19], "local": [6, 28]}},
+    {"code": "666", "injections": 40, "shots": [1786, 1805], "failures": {"full_frontier": [2, 10], "full_tesseract": [2, 12], "window_frontier": [2, 9], "window_tesseract": [2, 11], "local": [8, 21]}},
+    {"code": "666", "injections": 80, "shots": [1319, 1334], "failures": {"full_frontier": [1, 14], "full_tesseract": [3, 16], "window_frontier": [2, 14], "window_tesseract": [3, 17], "local": [6, 22]}}
+  ],
+  "erasure_postselection": {
+    "description": "Basis-combined counts from the supplementary memory post-selection table. The nominal-budget bootstrapping decoder makes the same corrections as the per-block LUT; shots containing any erasure flag are removed. Accepted shots are a subset of the complete records above.",
+    "datasets": [
+      {"code": "steane", "injections": 40, "accepted_shots": 1978, "failures": 12},
+      {"code": "steane", "injections": 80, "accepted_shots": 1948, "failures": 22},
+      {"code": "488", "injections": 40, "accepted_shots": 3696, "failures": 2},
+      {"code": "488", "injections": 80, "accepted_shots": 2545, "failures": 5},
+      {"code": "666", "injections": 40, "accepted_shots": 3146, "failures": 3},
+      {"code": "666", "injections": 80, "accepted_shots": 2007, "failures": 3}
+    ]
+  },
+  "lookahead_sweep": {
+    "complete_shots": 17121,
+    "description": "Total logical failures over all six datasets. The full-record sweep setting applies a single window to each complete record. frontier_failures_by_dataset gives [Z-basis, X-basis] Frontier failures in the order of 'datasets'.",
+    "full_record_reference_failures": {"frontier": 96, "tesseract": 102},
+    "full_record_difference_note": "The single-window full-record setting differs by one failure per decoder from the primary full-record implementation. For Frontier, the differing shot has two logical classes of equal likelihood to the precision of the search.",
+    "settings": [
+      {"window": 4, "commit": 3, "later_blocks": 1, "frontier_failures": 140, "tesseract_failures": 145, "frontier_failures_by_dataset": [[8, 8], [15, 25], [3, 9], [4, 25], [4, 15], [6, 18]]},
+      {"window": 3, "commit": 1, "later_blocks": 2, "frontier_failures": 120, "tesseract_failures": 129, "frontier_failures_by_dataset": [[6, 7], [10, 19], [3, 10], [5, 20], [5, 14], [4, 17]]},
+      {"window": 4, "commit": 1, "later_blocks": 3, "frontier_failures": 105, "tesseract_failures": 118, "frontier_failures_by_dataset": [[8, 7], [9, 16], [1, 10], [1, 22], [3, 10], [3, 15]]},
+      {"window": 6, "commit": 1, "later_blocks": 5, "frontier_failures": 96, "tesseract_failures": 104, "frontier_failures_by_dataset": [[6, 6], [8, 17], [1, 10], [0, 19], [2, 10], [3, 14]]},
+      {"window": 8, "commit": 2, "later_blocks": 6, "frontier_failures": 93, "tesseract_failures": 102, "frontier_failures_by_dataset": [[6, 6], [8, 17], [0, 10], [0, 19], [2, 9], [2, 14]]},
+      {"window": 12, "commit": 3, "later_blocks": 9, "frontier_failures": 94, "tesseract_failures": 101, "frontier_failures_by_dataset": [[7, 5], [8, 17], [0, 10], [0, 20], [2, 10], [2, 13]]},
+      {"window": null, "commit": null, "later_blocks": null, "scope": "full_record_single_window", "frontier_failures": 97, "tesseract_failures": 103, "frontier_failures_by_dataset": [[7, 4], [9, 18], [1, 10], [1, 20], [2, 10], [1, 14]]}
+    ]
+  }
+}

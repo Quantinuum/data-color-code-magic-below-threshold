@@ -1,0 +1,53 @@
+{
+  "dataset": "488_t_n_80_escalation_cap_1",
+  "code": "color_488_d5",
+  "num_t": 80,
+  "shots": 963,
+  "raw_errors": 20,
+  "raw_infidelity_per_t": 0.00025960539979231567,
+  "at_0.0002_discard_per_t": {
+    "discarded": 15,
+    "kept": 948,
+    "kept_errors": 12,
+    "discard_rate_per_t": 0.00019470404984423675,
+    "infidelity_per_t": 0.00015822784810126583
+  },
+  "status_counts": {
+    "ok": 963
+  },
+  "replay_failures": 0,
+  "frontier_top_is_live": 935,
+  "mean_p_live_correct": 0.9253906379288045,
+  "shots_where_gauge_quotient_changes_p_live": 499,
+  "frontier": {
+    "checkout": "<workspace>/helios-emulator/src/frontier-5d5a6096",
+    "commit": "5d5a6096",
+    "K": 512,
+    "Delta": 1000000000.0,
+    "score_alpha": 0.8,
+    "metric_mode": "logsumexp_float",
+    "int_metric_scale": 1024,
+    "scope": "global: the whole shot's syndrome, no window"
+  },
+  "dem": {
+    "noise": {
+      "p1": 2.5e-05,
+      "p2": 0.0008,
+      "p_meas": 0.0008,
+      "p_prep": 0.0008,
+      "p_idle_z_linear_rate": 0.000189,
+      "idle_after_2q_duration": 1.0,
+      "profile": "memory verified_once PECOS model",
+      "placement": {
+        "p_prep": "X flip after every reset",
+        "p1": "1-qubit depolarizing after every non-virtual 1-qubit gate",
+        "p2": "2-qubit depolarizing after CX, CZ, SQRT_ZZ",
+        "p_meas": "classical flip of every measurement",
+        "idle": "traced idles stripped, then a duration-1 idle on both operands after every two-qubit gate, with Z probability p_idle_z_linear_rate per unit time",
+        "virtual": "S, S_DAG and Z are noiseless (Helios virtual RZ), as in the kit"
+      }
+    },
+    "guppy_qec_revision": "d623ae59p"
+  },
+  "decode_seconds_total": 44414.87864410109
+}

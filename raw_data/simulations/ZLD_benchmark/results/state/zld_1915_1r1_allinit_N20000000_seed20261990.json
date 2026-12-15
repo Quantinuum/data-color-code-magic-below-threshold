@@ -1,0 +1,27 @@
+{
+  "kind": "state",
+  "case": "zld_1915_1r1",
+  "code": "1915",
+  "circuit": "state/zld_1915_1r1.tsim",
+  "p": 0.0008,
+  "noise": {
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "init_error_on_all_qubits": true,
+  "seed": 20261990,
+  "shots": 20000000,
+  "accepted": 15732748,
+  "discard_rate": 0.21336259999999996,
+  "logical_failures": 71,
+  "infidelity": 4.512879758831706e-06,
+  "infidelity_interval95": [
+    3.5245981625826685e-06,
+    5.69238039602104e-06
+  ],
+  "fallback_shots": 0,
+  "source": "Emulator_simulations/Results_front_1915/zld_msl_allinit_p8e-4_N20000000_seed20261990.json (evaluate_front_1715.py)"
+}

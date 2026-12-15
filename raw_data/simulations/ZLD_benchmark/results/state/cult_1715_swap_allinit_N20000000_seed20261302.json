@@ -1,0 +1,27 @@
+{
+  "kind": "state",
+  "case": "cult_1715_swap",
+  "code": "1715",
+  "circuit": "state/cult_1715_swap.tsim",
+  "p": 0.0008,
+  "noise": {
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "init_error_on_all_qubits": true,
+  "seed": 20261302,
+  "shots": 20000000,
+  "accepted": 13277865,
+  "discard_rate": 0.33610675,
+  "logical_failures": 28,
+  "infidelity": 2.108772758271002e-06,
+  "infidelity_interval95": [
+    1.401264626286706e-06,
+    3.047762343244896e-06
+  ],
+  "fallback_shots": 0,
+  "source": "Emulator_simulations/Results_cultivation/cult_1715_swap_allinit_p8e-4_N20000000_seed20261302.json (evaluate_front_1715.py)"
+}

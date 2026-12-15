@@ -1,0 +1,27 @@
+{
+  "kind": "state",
+  "case": "zld_1715_2r2",
+  "code": "1715",
+  "circuit": "state/zld_1715_2r2.tsim",
+  "p": 0.0008,
+  "noise": {
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "init_error_on_all_qubits": true,
+  "seed": 20261203,
+  "shots": 20000000,
+  "accepted": 12229710,
+  "discard_rate": 0.3885145,
+  "logical_failures": 15,
+  "infidelity": 1.2265213157139458e-06,
+  "infidelity_interval95": [
+    6.864748269989187e-07,
+    2.022959581145493e-06
+  ],
+  "fallback_shots": 0,
+  "source": "Emulator_simulations/Results_front_1715/zld_2r2_allinit_p8e-4_N20000000_seed20261203.json (evaluate_front_1715.py)"
+}

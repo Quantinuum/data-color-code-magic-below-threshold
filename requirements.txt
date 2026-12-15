@@ -1,0 +1,22 @@
+# Python 3.11. The paper's figures were made with exactly these versions; other Matplotlib or
+# FontTools versions can shift text slightly.
+matplotlib==3.11.2
+fonttools==4.67.0
+numpy==1.26.4
+scipy==1.17.1
+stim==1.16.0
+networkx==2.8.8
+
+# Running the notebooks
+jupyterlab
+
+# Optional: decoding the memory records with their detector error models (see README)
+# tesseract-decoder
+
+# Optional: RECOMPUTE = True for Supplementary Fig. 23 (reruns gridsynth and trasyn)
+# pygridsynth
+# mpmath
+# trasyn
+
+# Optional: rerunning the simulations in raw_data/simulations/ZLD_benchmark (wheels for Linux x86_64 only)
+# symft==0.1.1

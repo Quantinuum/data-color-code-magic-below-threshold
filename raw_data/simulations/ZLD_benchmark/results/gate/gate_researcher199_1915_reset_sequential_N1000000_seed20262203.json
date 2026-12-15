@@ -1,0 +1,32 @@
+{
+  "kind": "gate_1T_x1",
+  "case": "researcher199_1915_reset",
+  "code": "1915",
+  "resource": "state/researcher199_1915_reset.tsim",
+  "input": "native_plus",
+  "schedule": "sequential",
+  "p": 0.0008,
+  "noise_model": "standard",
+  "noise": {
+    "model": "standard",
+    "p_2q": 0.0008,
+    "p_1q": 2.5e-05,
+    "p_meas": 1.0000000000000002e-06,
+    "p_init": 0.0008,
+    "p_idle_z_per_layer": 0.000189
+  },
+  "seed": 20262203,
+  "shots": 1000000,
+  "accepted": 789792,
+  "discard_rate": 0.21020799999999995,
+  "input_discard_rate": 0.08591000000000004,
+  "resource_discard_rate": 0.13592300000000002,
+  "scored_shots": 789792,
+  "logical_failures": 81,
+  "logical_error_rate": 0.00010255864835298408,
+  "interval95": [
+    8.144717890656093e-05,
+    0.00012746944780987543
+  ],
+  "seconds": 73.94402185198851
+}

@@ -1,0 +1,46 @@
+{
+  "kind": "state",
+  "case": "zld_1715_2r2",
+  "code": "1715",
+  "circuit": "state/zld_1715_2r2.tsim",
+  "p": 0.0008,
+  "noise_model": "ali",
+  "noise": {
+    "model": "ali",
+    "p_1q": 3.7500000000000003e-05,
+    "p_2q": 0.001,
+    "p_meas": 0.000781,
+    "p_init": 0.0005,
+    "p_linear_mem": 7.154437500000002e-05,
+    "p_coherent_mem": 3.431670703012897e-05,
+    "p_leakage": 0.00023951812500000005
+  },
+  "init_error_on_all_qubits": true,
+  "seed": 20263051,
+  "shots": 20000000,
+  "accepted": 7655051,
+  "discard_rate": 0.61724745,
+  "logical_failures": 128,
+  "infidelity": 1.6720985921583018e-05,
+  "infidelity_interval95": [
+    1.3949936424492833e-05,
+    1.9881275503938766e-05
+  ],
+  "raw_accepted": 7655051,
+  "raw_failures": 591295,
+  "raw_infidelity": 0.07724246383205023,
+  "raw_infidelity_interval95": [
+    0.07705343474105658,
+    0.07743181275116842
+  ],
+  "detected_accepted": 7063756,
+  "detected_failures": 0,
+  "detected_discard_rate": 0.6468122000000001,
+  "detected_infidelity": 0.0,
+  "detected_infidelity_interval95": [
+    0.0,
+    5.222262052793292e-07
+  ],
+  "fallback_shots": 0,
+  "seconds": 1917.4061874640029
+}

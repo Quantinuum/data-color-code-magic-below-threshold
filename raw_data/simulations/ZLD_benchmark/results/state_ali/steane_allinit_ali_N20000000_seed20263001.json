@@ -1,0 +1,46 @@
+{
+  "kind": "state",
+  "case": "steane",
+  "code": "steane",
+  "circuit": "state/steane.tsim",
+  "p": 0.0008,
+  "noise_model": "ali",
+  "noise": {
+    "model": "ali",
+    "p_1q": 3.7500000000000003e-05,
+    "p_2q": 0.001,
+    "p_meas": 0.000781,
+    "p_init": 0.0005,
+    "p_linear_mem": 7.154437500000002e-05,
+    "p_coherent_mem": 3.431670703012897e-05,
+    "p_leakage": 0.00023951812500000005
+  },
+  "init_error_on_all_qubits": true,
+  "seed": 20263001,
+  "shots": 20000000,
+  "accepted": 18929346,
+  "discard_rate": 0.05353269999999999,
+  "logical_failures": 2219,
+  "infidelity": 0.00011722539172774379,
+  "infidelity_interval95": [
+    0.00011239845650154361,
+    0.00012220628706363274
+  ],
+  "raw_accepted": 18929402,
+  "raw_failures": 344536,
+  "raw_infidelity": 0.018201103236119134,
+  "raw_infidelity_interval95": [
+    0.01814093064518026,
+    0.018261423246929042
+  ],
+  "detected_accepted": 18584894,
+  "detected_failures": 28,
+  "detected_discard_rate": 0.07075529999999997,
+  "detected_infidelity": 1.5065999300291948e-06,
+  "detected_infidelity_interval95": [
+    1.0011249382257496e-06,
+    2.1774556460000146e-06
+  ],
+  "fallback_shots": 144380,
+  "seconds": 10.402299562003464
+}

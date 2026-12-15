@@ -1,0 +1,289 @@
+{
+ "schema": "guppy-qec.mirror-frontier-replay-timing.v1",
+ "code": "color666d5",
+ "window_size_blocks": 4,
+ "dem": "guppy_qec.dems.get_t_sequence_dem(code, s_gate_schedule, num_leading_blocks), default error rates, flattened",
+ "decoder": "native Rust PECOS FrontierCommittee per window model (example batch_full_dem)",
+ "timing_definition": "wall-clock time of each committee decode (Rust std::time::Instant around begin/step/finish); committee construction excluded; one untimed warm-up decode per Rust process. decode_ms_per_t = per-shot decode total / number of T injections.",
+ "concurrent_processes": 8,
+ "chunk_calls": 1000,
+ "limit": null,
+ "per_call_times_file": "color666d5_window4_pecos_frontier_nodm_zc_replay_timing_640T_20261214_call_ms.npz",
+ "environment": {
+  "python": "3.13.14",
+  "machine": "arm64",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "binary": "<workspace>/src/tmp/pecos_frontier_changes_20261119/bin/batch_full_dem"
+ },
+ "results": {
+  "n_t_640": {
+   "inputs": [
+    {
+     "file": "color_666_d5_t_n_640_escalation_cap_1_shots125_20261126_PARTIAL_20261214T0045Z.json",
+     "sha256": "7c5e954cb44f19ce5648b4aa00e3be53dd0f952187319acc5679958785f76a1a",
+     "completed_shots": 110,
+     "previously_decoded": 0
+    },
+    {
+     "file": "color_666_d5_t_n_640_escalation_cap_1_shots36_20261207_PARTIAL_20261211T1337Z.json",
+     "sha256": "605ec79c5396ba3e69eea556daf92e385b84328cb4f7cb38711f6437aaac376c",
+     "completed_shots": 16,
+     "previously_decoded": 0
+    },
+    {
+     "file": "color_666_d5_t_n_640_escalation_cap_1_shots9_20261212.json",
+     "sha256": "12c65a41a9277614b41821a619c8a10b1e1a4bf54d82828dcc735157280de8d2",
+     "completed_shots": 8,
+     "previously_decoded": 0
+    },
+    {
+     "file": "color_666_d5_t_n_640_escalation_cap_1_shots6_20261214.json",
+     "sha256": "08712263a471b1c79a9dd3dc5f6c97aff020de766f035dffa04d6aefbaed8fda",
+     "completed_shots": 4,
+     "previously_decoded": 0
+    }
+   ],
+   "completed_shots": 138,
+   "online_errors": 34,
+   "bootstrap_replay_agree": 138,
+   "decoders": {
+    "pecos_frontier_k512_committee": {
+     "decoder_spec": {
+      "implementation": "PECOS exp/pecos-frontier FrontierCommittee (native Rust), example batch_full_dem",
+      "pecos_revision": "origin/dev ec4f8d03",
+      "k": 512,
+      "delta": 1000000000.0,
+      "score_alpha": 0.8,
+      "merge_indistinguishable": false,
+      "bp_score_iterations": 0,
+      "metric_mode": "LogSumExpFloat",
+      "int_metric_scale": 1024,
+      "column_order": "deadline order (forward) and its plain reverse (committee)",
+      "call": "FrontierCommittee::decode (one-shot; identical predictions to the bounded begin/step/finish API)",
+      "rust_mode": "no_dropped_mass_zero_cache"
+     },
+     "agree": 105,
+     "final_only": 0,
+     "earlier": 33,
+     "errors_low": 21,
+     "errors_high": 54,
+     "error_per_t_low": 0.0002377717391304348,
+     "error_per_t_high": 0.0006114130434782609,
+     "decode_calls": 88872,
+     "decode_ms_per_call": {
+      "median": 8.4e-05,
+      "mean": 32.517682095474385,
+      "p05": 0.0,
+      "p95": 72.10972225,
+      "p99": 72.76211925,
+      "min": 0.0,
+      "max": 80.888
+     },
+     "decode_ms_per_shot": {
+      "median": 20968.146161,
+      "mean": 20941.38726948551,
+      "p05": 16447.1831611,
+      "p95": 25682.965804450007,
+      "p99": 26694.53021664,
+      "min": 14688.90058,
+      "max": 26823.823582999998
+     },
+     "decode_ms_per_t": {
+      "median": 32.76272837656251,
+      "mean": 32.720917608571106,
+      "p05": 25.69872368921875,
+      "p95": 40.12963406945313,
+      "p99": 41.7102034635,
+      "min": 22.95140715625,
+      "max": 41.9122243484375
+     },
+     "decoder_errors": 0,
+     "distinct_window_models": 25,
+     "window_models": [
+      {
+       "s_gate_schedule": "",
+       "num_leading_blocks": 0,
+       "detectors": 9,
+       "error_mechanisms": 19,
+       "decode_calls": 138
+      },
+      {
+       "s_gate_schedule": "0",
+       "num_leading_blocks": 0,
+       "detectors": 18,
+       "error_mechanisms": 399,
+       "decode_calls": 138
+      },
+      {
+       "s_gate_schedule": "00",
+       "num_leading_blocks": 0,
+       "detectors": 27,
+       "error_mechanisms": 1159,
+       "decode_calls": 138
+      },
+      {
+       "s_gate_schedule": "001",
+       "num_leading_blocks": 0,
+       "detectors": 36,
+       "error_mechanisms": 1577,
+       "decode_calls": 79
+      },
+      {
+       "s_gate_schedule": "0010",
+       "num_leading_blocks": 1,
+       "detectors": 36,
+       "error_mechanisms": 1577,
+       "decode_calls": 34
+      },
+      {
+       "s_gate_schedule": "00101",
+       "num_leading_blocks": 2,
+       "detectors": 36,
+       "error_mechanisms": 1577,
+       "decode_calls": 5643
+      },
+      {
+       "s_gate_schedule": "01011",
+       "num_leading_blocks": 2,
+       "detectors": 36,
+       "error_mechanisms": 1577,
+       "decode_calls": 5441
+      },
+      {
+       "s_gate_schedule": "00111",
+       "num_leading_blocks": 2,
+       "detectors": 36,
+       "error_mechanisms": 1577,
+       "decode_calls": 5481
+      },
+      {
+       "s_gate_schedule": "01111",
+       "num_leading_blocks": 2,
+       "detectors": 36,
+       "error_mechanisms": 1577,
+       "decode_calls": 5271
+      },
+      {
+       "s_gate_schedule": "01110",
+       "num_leading_blocks": 2,
+       "detectors": 36,
+       "error_mechanisms": 1577,
+       "decode_calls": 5462
+      },
+      {
+       "s_gate_schedule": "01100",
+       "num_leading_blocks": 2,
+       "detectors": 36,
+       "error_mechanisms": 1577,
+       "decode_calls": 5462
+      },
+      {
+       "s_gate_schedule": "01000",
+       "num_leading_blocks": 2,
+       "detectors": 36,
+       "error_mechanisms": 1577,
+       "decode_calls": 5473
+      },
+      {
+       "s_gate_schedule": "00001",
+       "num_leading_blocks": 2,
+       "detectors": 36,
+       "error_mechanisms": 1577,
+       "decode_calls": 5489
+      },
+      {
+       "s_gate_schedule": "00010",
+       "num_leading_blocks": 2,
+       "detectors": 36,
+       "error_mechanisms": 1577,
+       "decode_calls": 5602
+      },
+      {
+       "s_gate_schedule": "00100",
+       "num_leading_blocks": 2,
+       "detectors": 36,
+       "error_mechanisms": 1577,
+       "decode_calls": 5651
+      },
+      {
+       "s_gate_schedule": "01001",
+       "num_leading_blocks": 2,
+       "detectors": 36,
+       "error_mechanisms": 1577,
+       "decode_calls": 5624
+      },
+      {
+       "s_gate_schedule": "00000",
+       "num_leading_blocks": 2,
+       "detectors": 36,
+       "error_mechanisms": 1577,
+       "decode_calls": 5375
+      },
+      {
+       "s_gate_schedule": "00011",
+       "num_leading_blocks": 2,
+       "detectors": 36,
+       "error_mechanisms": 1577,
+       "decode_calls": 5529
+      },
+      {
+       "s_gate_schedule": "01101",
+       "num_leading_blocks": 2,
+       "detectors": 36,
+       "error_mechanisms": 1577,
+       "decode_calls": 5490
+      },
+      {
+       "s_gate_schedule": "01010",
+       "num_leading_blocks": 2,
+       "detectors": 36,
+       "error_mechanisms": 1577,
+       "decode_calls": 5675
+      },
+      {
+       "s_gate_schedule": "00110",
+       "num_leading_blocks": 2,
+       "detectors": 36,
+       "error_mechanisms": 1577,
+       "decode_calls": 5514
+      },
+      {
+       "s_gate_schedule": "0011",
+       "num_leading_blocks": 1,
+       "detectors": 36,
+       "error_mechanisms": 1577,
+       "decode_calls": 45
+      },
+      {
+       "s_gate_schedule": "000",
+       "num_leading_blocks": 0,
+       "detectors": 36,
+       "error_mechanisms": 1577,
+       "decode_calls": 59
+      },
+      {
+       "s_gate_schedule": "0001",
+       "num_leading_blocks": 1,
+       "detectors": 36,
+       "error_mechanisms": 1577,
+       "decode_calls": 32
+      },
+      {
+       "s_gate_schedule": "0000",
+       "num_leading_blocks": 1,
+       "detectors": 36,
+       "error_mechanisms": 1577,
+       "decode_calls": 27
+      }
+     ],
+     "rust_processes": 105,
+     "committee_build_ms_range": [
+      0.03075,
+      2.727625
+     ],
+     "replay_wall_s": 364.44900729099754
+    }
+   }
+  }
+ }
+}
